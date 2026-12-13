@@ -15,3 +15,7 @@
 - 112: se elimina la errata en «María Magdalena».
 - 352: se conserva la primera versión; no se incorpora la duplicada ni se cambia el distractor Natanael.
 - Se mantiene el total de 258 preguntas y sus claves originales. En pantalla se barajan las opciones por pregunta, conservando los índices originales para validar y descartar.
+
+## Beta 0.5.0
+
+- 352: se sustituye Natanael por Simón el Celote como distractor, tal como solicitó el autor. Se conserva Simón de Cirene como respuesta correcta y el total de 258 preguntas.
