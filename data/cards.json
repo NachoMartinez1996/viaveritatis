@@ -1,0 +1,158 @@
+{
+  "providencia": [
+    {
+      "id": "balsamo",
+      "title": "Bálsamo para el Sufrimiento",
+      "text": "Visitaste a un enfermo para ser luz en su dolor; llevaste consuelo a quien sufre y aliviaste su soledad. Avanzá tres casillas.",
+      "effect": "move",
+      "value": 3,
+      "image": "assets/providencia/balsamo.webp"
+    },
+    {
+      "id": "amistad",
+      "title": "Amistad Fiel",
+      "text": "Le diste una mano a un amigo necesitado. Ganás un comodín Pasa-pregunta.",
+      "effect": "joker",
+      "value": "pasa-pregunta",
+      "image": "assets/providencia/amistad.webp"
+    },
+    {
+      "id": "aprendiz",
+      "title": "Aprendiz de la Palabra",
+      "text": "Leíste la Biblia y aprendiste una lección importante. Avanzá dos casillas.",
+      "effect": "move",
+      "value": 2,
+      "image": "assets/providencia/aprendiz.webp"
+    },
+    {
+      "id": "asombro",
+      "title": "Asombro por el Creador",
+      "text": "Te quedaste tanto admirando la belleza de la creación, que te olvidaste de contestar la pregunta. (El turno pasa directamente al siguiente jugador).",
+      "effect": "endTurn",
+      "image": "assets/providencia/asombro.webp"
+    },
+    {
+      "id": "bendicion",
+      "title": "Bendición Inesperada",
+      "text": "Sentís la gracia divina. Avanzá una casilla.",
+      "effect": "move",
+      "value": 1,
+      "image": "assets/providencia/bendicion.webp"
+    },
+    {
+      "id": "sirenas",
+      "title": "Canto de las Sirenas",
+      "text": "Tu voluntad flaquea y te apartás de la senda. Retrocedé dos casillas.",
+      "effect": "move",
+      "value": -2,
+      "image": "assets/providencia/sirenas.webp"
+    },
+    {
+      "id": "confianza",
+      "title": "Confianza en la Prueba",
+      "text": "Tenés un problema, pero creés en el sostén del Buen Pastor. Si contestaras bien tu próxima pregunta, avanzarías un casillero extra de lo que corresponda.",
+      "effect": "nextCorrect",
+      "value": 1,
+      "image": "assets/providencia/confianza.webp"
+    },
+    {
+      "id": "discernimiento",
+      "title": "Discernimiento en la Tirada",
+      "text": "En tu próximo turno, si el resultado de tu segundo dado es impar, recibís un comodín a elección. Si es par, robás un comodín a otro jugador. En caso de que este posea varias copias del mismo, solo podrás llevarte una, dejando el resto en su poder.",
+      "effect": "nextSecondRoll",
+      "image": "assets/providencia/discernimiento.webp"
+    },
+    {
+      "id": "don",
+      "title": "Don Generoso",
+      "text": "Donaste a los pobres. Avanzá dos casillas.",
+      "effect": "move",
+      "value": 2,
+      "image": "assets/providencia/don.webp"
+    },
+    {
+      "id": "examen",
+      "title": "Examen de Conciencia",
+      "text": "Reflexionaste sobre tus acciones. Ganás un comodín Descarta-dos.",
+      "effect": "joker",
+      "value": "descarta-dos",
+      "image": "assets/providencia/examen.webp"
+    },
+    {
+      "id": "generosidad",
+      "title": "Generosidad Compartida",
+      "text": "Cedés un comodín a otro jugador y recibís un turno extra. Si no tenés comodines, ganás uno a elección.",
+      "effect": "giveForTurn",
+      "image": "assets/providencia/generosidad.webp"
+    },
+    {
+      "id": "gesto",
+      "title": "Gesto Solidario",
+      "text": "Colaboraste en una obra de caridad, movido por el Espíritu Santo. Avanzá una casilla.",
+      "effect": "move",
+      "value": 1,
+      "image": "assets/providencia/gesto.webp"
+    },
+    {
+      "id": "gracia",
+      "title": "Gracia que Sostiene",
+      "text": "La próxima vez que debas retroceder o perder un turno por otra tarjeta, no lo harás.",
+      "effect": "protectCardPenalty",
+      "image": "assets/providencia/gracia.webp"
+    },
+    {
+      "id": "mano",
+      "title": "Mano Fraterna",
+      "text": "Ayudaste a un anciano a cruzar la calle. Ganás un turno extra.",
+      "effect": "extraTurn",
+      "image": "assets/providencia/mano.webp"
+    },
+    {
+      "id": "eucaristia",
+      "title": "Participación en la Eucaristía",
+      "text": "Viviste una misa. Avanzá cuatro casillas.",
+      "effect": "move",
+      "value": 4,
+      "image": "assets/providencia/eucaristia.webp"
+    },
+    {
+      "id": "arrepentimiento",
+      "title": "Tiempo de Arrepentimiento",
+      "text": "Cometiste un pecado que detiene tu andar. Deberás guardar silencio y reflexión durante la próxima ronda (perdés tu siguiente turno).",
+      "effect": "skipNext",
+      "image": "assets/providencia/arrepentimiento.webp"
+    }
+  ],
+  "comodines": [
+    {
+      "id": "descarta-dos",
+      "title": "Descarta-dos",
+      "text": "Elimina la mitad de las opciones.",
+      "image": "assets/comodines/descarta-dos.webp"
+    },
+    {
+      "id": "martirio",
+      "title": "Martirio",
+      "text": "Debe declararse antes de escuchar la pregunta. Si se acierta, se avanza 1 casilla extra; si se falla, se retrocederá 1 casilla.",
+      "image": "assets/comodines/martirio.webp"
+    },
+    {
+      "id": "pasa-pregunta",
+      "title": "Pasa-pregunta",
+      "text": "Cambia la pregunta.",
+      "image": "assets/comodines/pasa-pregunta.webp"
+    },
+    {
+      "id": "pasa-respuesta",
+      "title": "Pasa-respuesta",
+      "text": "Pasa la respuesta a un jugador de tu elección. Si responde bien, avanza un casillero. Si se equivoca, avanzás vos.",
+      "image": "assets/comodines/pasa-respuesta.webp"
+    },
+    {
+      "id": "tiempo-extra",
+      "title": "Tiempo Extra",
+      "text": "Duplica el tiempo de respuesta girando el reloj de arena una segunda vez.",
+      "image": "assets/comodines/tiempo-extra.webp"
+    }
+  ]
+}
