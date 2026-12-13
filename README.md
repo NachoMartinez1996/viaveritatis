@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.9.9 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.10.0 para 2 a 6 jugadores locales.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -34,3 +34,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.9.9 para 2 a 6 jugadores l
 - v0.9.8: búsqueda manual siempre visible y comprobación automática al abrir, recuperar foco, reconectarse y cada minuto visible; precarga sin reutilizar caché HTTP, validación de versión y activación explícita. Puente de migración automático para cachés 0.9.0–0.9.7; se conservan partidas y preferencias. Compartir muestra siempre dos acciones (URL sola o invitación con URL), con alternativa de copia. QR regenerado y comprobado con lector.
 
 - v0.9.9: desplegable de inicio «El significado de los peones», adaptado de la nota al pie del cuadernillo original de Via Veritatis; conserva los seis colores, aclara los no representados y el carácter particular del uso litúrgico del azul. Disponible sin conexión. No cambia el motor ni la asignación de peones.
+
+- v0.10.0: nuevo desplegable sobre el sentido del Valle, el Buen Pastor y el Cielo (Sal 84, Sal 23, Salve Regina y CIC 1023-1026). Se amplía la explicación cromática con negro, dorado y plateado, distinguiéndolos de los seis peones disponibles (IGMR 346 y Redemptionis Sacramentum 127). Sin cambios en el motor, asignación de peones ni partidas guardadas.

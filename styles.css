@@ -139,3 +139,6 @@ body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;fon
 
 /* 0.9.9 · Significado catequístico de los peones */
 .pawn-meaning-list{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:.65rem}.pawn-meaning-list li{display:flex;align-items:flex-start;gap:.8rem;padding:.7rem;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.pawn-meaning-list li>div{flex:1;min-width:0}.pawn-meaning-list strong{color:var(--ink)}.pawn-meaning-list li p{margin:.3rem 0 0;line-height:1.5}.pawn-meaning-list .meaning-pawn{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;background:var(--pawn);color:#201831;border:1px solid #74677c;font-weight:800}.meaning-source{font-size:.8rem}.meaning-source a{color:var(--ink);text-decoration:underline}
+
+/* 0.10.0 · Catequesis del tablero y colores no jugables */
+.board-meaning p{line-height:1.55}.board-meaning a{color:var(--ink);text-decoration:underline}.unused-colors-title{font-size:.95rem;margin:1.15rem 0 .4rem;color:var(--ink)}.color-sample{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--pawn);border:1px solid #74677c}.unused-colors li{border-style:dashed}
