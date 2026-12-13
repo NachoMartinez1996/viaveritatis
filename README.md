@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.7.1 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.8.0 para 2 a 6 jugadores locales.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -11,3 +11,6 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.7.1 para 2 a 6 jugadores l
 - Pendiente de pruebas de partida reales, revisión de interacciones y publicación Pages. No es una versión final.
 
 - Pruebas de regresión: `node tests/regression.cjs`.
+
+- Las tarjetas se revelan antes de ejecutar sus efectos. Diálogos propios con opciones pulsables, estado pendiente persistente y reloj detenido durante selección de destinatario o confirmación de abandono. Martirio se sugiere solo si está disponible.
+- Se aplicaron las 12 precisiones editoriales registradas en REVISION-PREGUNTAS.md.

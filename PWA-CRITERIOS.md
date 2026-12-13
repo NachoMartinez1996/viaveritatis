@@ -1,0 +1,3 @@
+# Criterio de interfaz para las PWA de Ignacio
+
+Usar diálogos propios de la aplicación (elemento HTML dialog o equivalente accesible) para avisos, confirmaciones y elecciones internas. Evitar alert(), confirm() y prompt(). Usar botones con nombres claros, no pedir números para elegir opciones; respetar tema claro/oscuro, navegación por teclado, foco, tamaños móviles y funcionamiento offline. Los diálogos de instalación, permisos y otras funciones controladas por el navegador son excepciones. En juegos, mostrar la causa antes de pedir una decisión, pausar el reloj cuando corresponda y guardar estados pendientes para reanudar tras una recarga.

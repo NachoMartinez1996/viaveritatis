@@ -519,7 +519,7 @@
   },
   {
     "id": "212",
-    "text": "¿Quién era el apóstol más joven?",
+    "text": "Según la tradición, ¿quién era el apóstol más joven?",
     "options": [
       "Judas",
       "Juan",
@@ -771,7 +771,7 @@
   },
   {
     "id": "242",
-    "text": "¿Cómo se llamaba el Procurador romano en tiempos de Jesús?",
+    "text": "¿Cómo se llamaba el prefecto romano de Judea que juzgó a Jesús?",
     "options": [
       "Anás",
       "Caifás",
@@ -855,10 +855,10 @@
   },
   {
     "id": "252",
-    "text": "¿En qué lugar autoriza Jesús a que los demonios se metan en unos cerdos?",
+    "text": "Según Marcos 5,1 (El Libro del Pueblo de Dios), ¿en qué región ocurrió el episodio de los demonios y los cerdos?",
     "options": [
       "Betania",
-      "Gerasa",
+      "La región de los gerasenos (Gerasa)",
       "Cafarnaúm",
       "Tiro"
     ],
@@ -1989,7 +1989,7 @@
   },
   {
     "id": "465",
-    "text": "¿Quién fue el último apóstol en morir?",
+    "text": "Según la tradición, ¿quién fue el último de los Doce apóstoles en morir?",
     "options": [
       "Pedro",
       "Juan",
@@ -2059,7 +2059,7 @@
   },
   {
     "id": "514",
-    "text": "De los siguientes apóstoles, ¿quién escribió alguna carta que aparece en la Biblia?",
+    "text": "¿Cuál de estos nombres corresponde al autor que se presenta al comienzo de una carta del Nuevo Testamento?",
     "options": [
       "Felipe",
       "Andrés",
@@ -2068,12 +2068,12 @@
     ],
     "mode": null,
     "correct": 2,
-    "reference": "Sant 1,1; CIC 120",
+    "reference": "Sant 1,1; CIC 120; Benedicto XVI, audiencia del 28/6/2006.",
     "explanation": "La carta de Santiago se presenta con ese nombre, pero no especifica inequívocamente cuál de los personajes llamados Santiago es su autor. Su atribución histórica merece distinguirse del dato canónico."
   },
   {
     "id": "515",
-    "text": "¿Cómo se llama el hombre rico en la parábola del pobre Lázaro?",
+    "text": "¿Con qué denominación tradicional se conoce al rico de la parábola del pobre Lázaro?",
     "options": [
       "Matatías",
       "Magno",
@@ -2591,7 +2591,7 @@
   },
   {
     "id": "616",
-    "text": "Según lo narrado en los Evangelios, ¿a quién se le aparece primero Jesús después de su resurrección?",
+    "text": "Según el Evangelio de san Juan, ¿a quién se le aparece primero Jesús después de su resurrección?",
     "options": [
       "A Pedro",
       "A María Magdalena",
@@ -2927,7 +2927,7 @@
   },
   {
     "id": "656",
-    "text": "¿Quién fue el primer apóstol en morir?",
+    "text": "¿Qué apóstol de los Doce fue el primero cuyo martirio narra el libro de los Hechos?",
     "options": [
       "Pedro",
       "Santiago",
@@ -3011,7 +3011,7 @@
   },
   {
     "id": "666",
-    "text": "Alrededor de qué hora conocieron Juan y Andrés a Jesús?",
+    "text": "Según el Evangelio de san Juan, ¿a qué hora se encontraron Andrés y otro discípulo de Juan Bautista con Jesús?",
     "options": [
       "A la hora sexta",
       "A la hora nona",
@@ -3347,7 +3347,7 @@
   },
   {
     "id": "A24",
-    "text": "Estando la Sagrada Familia en Egipto, murió Herodes. ¿Quién lo sucedió como rey?",
+    "text": "Tras la muerte de Herodes el Grande, ¿quién quedó al frente de Judea como etnarca?",
     "options": [
       "Abdías",
       "Ananías",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "A25",
-    "text": "¿A qué hora crucificaron a Jesús?",
+    "text": "Según el Evangelio de san Marcos, ¿a qué hora crucificaron a Jesús?",
     "options": [
       "A la hora nona",
       "A la hora sexta",
@@ -3585,7 +3585,7 @@
   },
   {
     "id": "A41",
-    "text": "¿Quién era Herodías?",
+    "text": "Según Mateo 14,3, ¿de quién era esposa Herodías antes de unirse a Herodes Antipas?",
     "options": [
       "La esposa de Herodes",
       "La esposa de Salomón",
@@ -3595,7 +3595,7 @@
     "mode": null,
     "correct": 2,
     "reference": "Mc 6,17-29; Mt 14,3-12; Flavio Josefo, Antigüedades judías XVIII,5,4",
-    "explanation": "Los evangelios identifican a Herodías como esposa del hermano de Antipas, llamado Felipe en esos relatos. Josefo lo identifica como otro Herodes; el Felipe tetrarca se casó con Salomé. Conviene distinguir ambos testimonios."
+    "explanation": "Mateo 14,3 llama Filipo al hermano de Herodes Antipas. Flavio Josefo identifica al primer esposo de Herodías como otro Herodes, hijo de Herodes el Grande; distingue de él al tetrarca Felipe, esposo de Salomé. La respuesta sigue el relato de Mateo, no identifica a ese Filipo con el tetrarca."
   },
   {
     "id": "A42",

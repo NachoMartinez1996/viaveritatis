@@ -44,3 +44,20 @@ Se añadieron 252 notas nuevas, con referencias para las 258 preguntas. Se prese
 - 514: la carta de Santiago no permite identificar inequívocamente a su autor entre los homónimos del Nuevo Testamento.
 
 Fuentes consultadas para algunas notas: Catecismo de la Iglesia Católica (https://www.vatican.va/archive/catechism_sp/index_sp.html), Francisco sobre san José (https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html), Juan Pablo II sobre Joaquín y Ana (https://www.vatican.va/content/john-paul-ii/es/angelus/1999/documents/hf_jp-ii_ang_25071999.html), Benedicto XVI sobre Pedro y Pablo (https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060629_sts-peter-paul.html).
+
+## Beta 0.8.0: precisiones aplicadas
+
+- 212: Según la tradición, ¿quién era el apóstol más joven?
+- 242: ¿Cómo se llamaba el prefecto romano de Judea que juzgó a Jesús?
+- 252: Según Marcos 5,1 (El Libro del Pueblo de Dios), ¿en qué región ocurrió el episodio de los demonios y los cerdos?
+- 465: Según la tradición, ¿quién fue el último de los Doce apóstoles en morir?
+- 514: ¿Cuál de estos nombres corresponde al autor que se presenta al comienzo de una carta del Nuevo Testamento?
+- 515: ¿Con qué denominación tradicional se conoce al rico de la parábola del pobre Lázaro?
+- 616: Según el Evangelio de san Juan, ¿a quién se le aparece primero Jesús después de su resurrección?
+- 656: ¿Qué apóstol de los Doce fue el primero cuyo martirio narra el libro de los Hechos?
+- 666: Según el Evangelio de san Juan, ¿a qué hora se encontraron Andrés y otro discípulo de Juan Bautista con Jesús?
+- A24: Tras la muerte de Herodes el Grande, ¿quién quedó al frente de Judea como etnarca?
+- A25: Según el Evangelio de san Marcos, ¿a qué hora crucificaron a Jesús?
+- A41: Según Mateo 14,3, ¿de quién era esposa Herodías antes de unirse a Herodes Antipas?
+
+252: se especifica la región de los gerasenos según Marcos en El Libro del Pueblo de Dios. 514: se pregunta por el nombre del autor que se presenta en la carta, sin afirmar una identidad discutida. A41: se distingue el texto de Mateo del testimonio de Josefo. Se conservan las 258 claves. Fuentes: https://press.vatican.va/archive/ESL0506/_PV7.HTM ; https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060628.html ; https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/matteo/capitolo-14.index.html .
