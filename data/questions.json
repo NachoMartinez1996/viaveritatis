@@ -1521,7 +1521,9 @@
       "Juan, Santiago y Andrés"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 14,32-42",
+    "explanation": "Los mismos tres discípulos que contemplaron la Transfiguración acompañan a Jesús en su angustia. Él les pide que velen y oren."
   },
   {
     "id": "412",
@@ -1533,7 +1535,9 @@
       "Que dejen crecer a la cizaña y al trigo hasta la siega"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 13,24-30.36-43",
+    "explanation": "Arrancar prematuramente la cizaña podría dañar el trigo. La parábola invita a la paciencia y recuerda que el juicio definitivo pertenece a Dios."
   },
   {
     "id": "413",
@@ -1545,7 +1549,9 @@
       "Lugar de muerte"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 19,17; Lc 23,33",
+    "explanation": "Gólgota es el nombre semítico del lugar de la Calavera. Calvario procede del latín calvaria, con el mismo significado."
   },
   {
     "id": "414",
@@ -1557,7 +1563,9 @@
       "Vender todo, darlo a los pobres y seguirlo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 19,1-10",
+    "explanation": "Zaqueo también promete restituir cuatro veces lo defraudado. Su conversión se expresa mediante la justicia y la generosidad concreta."
   },
   {
     "id": "415",
@@ -1569,7 +1577,9 @@
       "Abraham y Moisés"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 17,1-8; Lc 9,28-36",
+    "explanation": "Moisés y Elías evocan la Ley y los Profetas. Lucas señala que conversan sobre la partida de Jesús que se cumplirá en Jerusalén."
   },
   {
     "id": "416",
@@ -1581,7 +1591,9 @@
       "Tadeo"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 9,9-13; Mc 2,13-17",
+    "explanation": "Jesús llama a un hombre sentado en el puesto de impuestos y luego comparte la mesa con publicanos. El encuentro manifiesta su llamada a los pecadores."
   },
   {
     "id": "421",
@@ -1593,7 +1605,9 @@
       "A Juan"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 16,21-23",
+    "explanation": "Pedro acaba de confesar a Jesús como Mesías, pero rechaza el anuncio de la Pasión. Jesús le exige abandonar una comprensión meramente humana de su misión."
   },
   {
     "id": "422",
@@ -1605,7 +1619,9 @@
       "Escritos de los Santos Padres, especialmente del I siglo"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Dei Verbum 8-10; CIC 75-83",
+    "explanation": "La Tradición apostólica transmite la fe recibida de Cristo y del Espíritu Santo. No debe confundirse con todas las costumbres históricas o devocionales de la Iglesia."
   },
   {
     "id": "423",
@@ -1617,7 +1633,9 @@
       "Mateo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 18,21-35",
+    "explanation": "La expresión setenta veces siete, traducida también como setenta y siete veces, invita a un perdón sin contabilidad. Jesús la desarrolla con la parábola del siervo despiadado."
   },
   {
     "id": "424",
@@ -1629,7 +1647,9 @@
       "San Marcos"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 19,25-27",
+    "explanation": "Juan presenta al discípulo amado junto a María y otras mujeres. La tradición lo identifica con Juan; el texto no lo menciona allí por nombre."
   },
   {
     "id": "425",
@@ -1641,7 +1661,9 @@
       "Decapitado"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 6,17-29",
+    "explanation": "Juan denuncia la situación matrimonial de Herodes Antipas. Su muerte testimonia el costo de permanecer fiel a la verdad frente al poder."
   },
   {
     "id": "426",
@@ -1653,7 +1675,9 @@
       "Recaudador de impuestos"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 9,9-13",
+    "explanation": "Los recaudadores de impuestos eran mal vistos por muchos contemporáneos. La llamada de Mateo recuerda que Jesús no excluye a nadie de la posibilidad de conversión."
   },
   {
     "id": "431",
@@ -1665,7 +1689,9 @@
       "Felipe y Natanael"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 20,1-10",
+    "explanation": "Juan distingue la llegada del discípulo amado y la entrada de Pedro en el sepulcro. Ambos encuentran los lienzos, pero no el cuerpo de Jesús."
   },
   {
     "id": "432",
@@ -1677,7 +1703,9 @@
       "Los niños asesinados por Herodes"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 2,16-18",
+    "explanation": "Mateo narra la muerte de niños de Belén por orden de Herodes. La Iglesia celebra a los Santos Inocentes el 28 de diciembre y recuerda a las víctimas de la violencia."
   },
   {
     "id": "433",
@@ -1689,7 +1717,9 @@
       "Un grupo sacerdotal judío"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "CIC 285.465; Ireneo, Contra las herejías",
+    "explanation": "El gnosticismo designa diversas corrientes antiguas, no una única secta. Algunas proponían un conocimiento reservado para alcanzar la salvación y negaban la bondad de la materia o la verdadera humanidad de Cristo."
   },
   {
     "id": "434",
@@ -1701,7 +1731,9 @@
       "En los Evangelios"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Dei Verbum 9-10; CIC 80-82",
+    "explanation": "Escritura y Tradición proceden de una misma fuente divina y forman un único depósito de la fe. El Magisterio está al servicio de su interpretación auténtica."
   },
   {
     "id": "435",
@@ -1713,7 +1745,9 @@
       "Adviento"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 2,1-13; Lv 23,15-21",
+    "explanation": "Pentecostés era una fiesta judía celebrada cincuenta días después de la Pascua en su cómputo festivo. En la liturgia cristiana celebra la efusión del Espíritu Santo."
   },
   {
     "id": "436",
@@ -1725,7 +1759,9 @@
       "Poncio Pilato"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mc 6,21-29",
+    "explanation": "El responsable es Herodes Antipas, hijo de Herodes el Grande. No se trata del mismo gobernante que aparece en el relato de la infancia de Jesús."
   },
   {
     "id": "441",
@@ -1737,7 +1773,9 @@
       "«Señor, ¿cuántas veces he de perdonar a mi hermano las ofensas que me haga?»"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 5,1-11",
+    "explanation": "Pedro reconoce su indignidad ante la pesca extraordinaria. Jesús lo anima a no temer y le encomienda una misión nueva."
   },
   {
     "id": "442",
@@ -1749,7 +1787,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 5,10-12; CIC 1716-1717",
+    "explanation": "Jesús promete el Reino a quienes sufren por la justicia. La bienaventuranza no glorifica el sufrimiento por sí mismo, sino la fidelidad al bien."
   },
   {
     "id": "443",
@@ -1761,7 +1801,9 @@
       "Cafarnaúm"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 11,18-44",
+    "explanation": "Betania se encontraba a unos quince estadios de Jerusalén. La resurrección de Lázaro prepara el relato de la Pasión y manifiesta el poder vivificante de Jesús."
   },
   {
     "id": "444",
@@ -1773,7 +1815,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 5,4; CIC 1716",
+    "explanation": "El consuelo prometido no niega la realidad del dolor. La esperanza cristiana afirma que el sufrimiento no tiene la última palabra."
   },
   {
     "id": "445",
@@ -1785,7 +1829,9 @@
       "…ellos serán saciados"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 5,7; Lc 6,36",
+    "explanation": "La misericordia recibida de Dios se convierte en una llamada a la misericordia con los demás. Incluye compasión, perdón y ayuda efectiva."
   },
   {
     "id": "446",
@@ -1797,7 +1843,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 5,8; CIC 2518-2519",
+    "explanation": "La pureza de corazón se relaciona con la verdad, la caridad y la integridad interior. La visión de Dios constituye su promesa definitiva."
   },
   {
     "id": "451",
@@ -1809,7 +1857,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 5,6; CIC 1716-1717",
+    "explanation": "El hambre y la sed expresan un deseo profundo de la justicia querida por Dios. No se reducen a una búsqueda de prestigio moral personal."
   },
   {
     "id": "452",
@@ -1821,7 +1871,9 @@
       "…Nube"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 1,9-11; CIC 701",
+    "explanation": "La paloma es un símbolo bíblico del Espíritu, no una descripción de su naturaleza. En el bautismo se manifiestan el Hijo, el Espíritu y la voz del Padre."
   },
   {
     "id": "453",
@@ -1833,7 +1885,9 @@
       "Simón"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 19,1-10",
+    "explanation": "Zaqueo sube a un sicómoro porque no puede ver por encima de la multitud. Jesús toma la iniciativa de alojarse en su casa."
   },
   {
     "id": "454",
@@ -1845,7 +1899,9 @@
       "La suegra de Pedro"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 1,29-31; Lc 7,11-17; Jn 11,1-44",
+    "explanation": "La suegra de Pedro fue curada de una fiebre; no había muerto. Después de sanar se pone a servir, un gesto de disponibilidad."
   },
   {
     "id": "455",
@@ -1857,7 +1913,9 @@
       "Dios con nosotros"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Is 7,14; Mt 1,22-23",
+    "explanation": "Mateo aplica a Jesús el signo anunciado por Isaías. Emmanuel expresa la presencia de Dios junto a su pueblo."
   },
   {
     "id": "456",
@@ -1869,7 +1927,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 5,3; CIC 2544-2547",
+    "explanation": "La pobreza de espíritu implica humildad y libertad frente a los bienes. Reconoce la necesidad de Dios sin idealizar la miseria material."
   },
   {
     "id": "461",
@@ -1881,7 +1941,9 @@
       "Que resucite a su hija"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 15,21-28; Mc 7,24-30",
+    "explanation": "Mateo llama cananea a la mujer y Marcos la describe como sirofenicia. Su perseverancia manifiesta una fe que supera las fronteras étnicas."
   },
   {
     "id": "462",
@@ -1893,7 +1955,9 @@
       "«Eres el Padre de la mentira»"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 4,5-7; Dt 6,16",
+    "explanation": "El tentador utiliza incluso una cita de la Escritura. Jesús rechaza convertir la confianza en Dios en una exigencia de prodigios."
   },
   {
     "id": "463",
@@ -1905,7 +1969,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 5,9; CIC 2304",
+    "explanation": "La paz cristiana no es solo ausencia de conflictos. Implica justicia, respeto de la dignidad y reconciliación."
   },
   {
     "id": "464",
@@ -1917,7 +1983,9 @@
       "Diez mil denarios"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 18,23-35",
+    "explanation": "Los diez mil talentos representan una deuda desmesurada frente a los cien denarios que otro siervo debía. El contraste destaca la gratuidad del perdón recibido."
   },
   {
     "id": "465",
@@ -1929,7 +1997,9 @@
       "Pablo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 21,20-23; Ireneo, Contra las herejías II,22,5",
+    "explanation": "La tradición presenta a Juan como un apóstol de larga vida. No disponemos de una cronología bíblica completa de la muerte de todos los Doce."
   },
   {
     "id": "466",
@@ -1941,7 +2011,9 @@
       "Nínive"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Gn 13,10-13; 19,1-29",
+    "explanation": "Lot eligió la fértil región del Jordán y se estableció cerca de Sodoma. El relato posterior contrapone hospitalidad y violencia."
   },
   {
     "id": "511",
@@ -1953,7 +2025,9 @@
       "Griego"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mc 5,41; 7,34; 15,34",
+    "explanation": "Los evangelios conservan expresiones arameas de Jesús como talitá kum y effatá. El contexto lingüístico incluía también hebreo y griego; no puede determinarse con certeza su dominio de todas esas lenguas."
   },
   {
     "id": "512",
@@ -1979,7 +2053,9 @@
       "Ana y María"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 11,1-5; 12,1-3",
+    "explanation": "Juan destaca el afecto de Jesús por los tres hermanos. Marta confiesa su fe en Cristo y María aparece ungiendo sus pies."
   },
   {
     "id": "514",
@@ -1991,7 +2067,9 @@
       "Bartolomé"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Sant 1,1; CIC 120",
+    "explanation": "La carta de Santiago se presenta con ese nombre, pero no especifica inequívocamente cuál de los personajes llamados Santiago es su autor. Su atribución histórica merece distinguirse del dato canónico."
   },
   {
     "id": "515",
@@ -2003,7 +2081,9 @@
       "Herodes"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 16,19-31; Francisco, audiencia del 18/5/2016",
+    "explanation": "Epulón es una denominación tradicional que significa hombre dado a los banquetes, no un nombre propio indicado por Lucas. El rico permanece anónimo, mientras que el pobre sí tiene nombre: Lázaro."
   },
   {
     "id": "516",
@@ -2015,7 +2095,9 @@
       "Porque predicó a los no judíos"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Gál 2,7-9; Rom 11,13",
+    "explanation": "Gentiles designa aquí a los pueblos no judíos. Pablo defendió que podían incorporarse a la Iglesia sin convertirse previamente al judaísmo."
   },
   {
     "id": "521",
@@ -2027,7 +2109,9 @@
       "Bernabé"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 1,40-42; Mt 4,18-20",
+    "explanation": "Andrés conduce a su hermano Simón hacia Jesús en el relato de Juan. Es un ejemplo de cómo el encuentro personal puede convertirse en anuncio."
   },
   {
     "id": "522",
@@ -2039,7 +2123,9 @@
       "Cuatro"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 5,1-11; Jn 21,1-14",
+    "explanation": "Lucas narra una pesca al comienzo del ministerio y Juan otra después de la resurrección. Son dos relatos situados en momentos distintos."
   },
   {
     "id": "523",
@@ -2051,7 +2137,9 @@
       "Chipre"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Hch 9,1-19; 22,6-16; 26,12-18",
+    "explanation": "Hechos ofrece tres relatos del encuentro de Saulo con Jesús camino de Damasco. Cada uno destaca aspectos de su conversión y misión."
   },
   {
     "id": "524",
@@ -2063,7 +2151,9 @@
       "De Felipe y Andrés"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 20,20-28; Mc 10,35-45",
+    "explanation": "Mateo presenta la petición de la madre de los hijos de Zebedeo; Marcos la atribuye directamente a los hermanos. Jesús responde enseñando el servicio."
   },
   {
     "id": "525",
@@ -2075,7 +2165,9 @@
       "…Cincuenta monedas de plata"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 26,14-16; Zac 11,12-13",
+    "explanation": "Mateo es el evangelista que especifica la cantidad de treinta monedas. El motivo de la plata reaparece cuando Judas intenta devolverla."
   },
   {
     "id": "526",
@@ -2087,7 +2179,9 @@
       "A Juan y Santiago"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 3,17",
+    "explanation": "Marcos conserva el sobrenombre Boanerges y lo traduce como hijos del trueno. No explica expresamente el motivo por el que Jesús se lo dio."
   },
   {
     "id": "531",
@@ -2099,7 +2193,9 @@
       "Apedreado"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 21,18-19; Juan Pablo II, audiencia del 27/6/1979",
+    "explanation": "La crucifixión cabeza abajo pertenece a la tradición sobre el martirio de Pedro en Roma. El Evangelio de Juan alude a su muerte, sin describir esa postura."
   },
   {
     "id": "532",
@@ -2111,7 +2207,9 @@
       "Andrés"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 20,24-29",
+    "explanation": "Tomás pasa de la duda a una confesión explícita de fe en Jesús como Señor y Dios. Su encuentro invita a creer más allá de la evidencia sensible."
   },
   {
     "id": "533",
@@ -2123,7 +2221,9 @@
       "Dios la convirtió en estatua de sal"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Gn 19,15-26; Lc 17,32",
+    "explanation": "Génesis relata que la mujer de Lot miró atrás y se convirtió en una columna de sal. Jesús evoca su historia al hablar de la necesidad de estar preparados."
   },
   {
     "id": "534",
@@ -2135,7 +2235,9 @@
       "Un libro no conocido del Evangelio"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Ireneo, Contra las herejías I,31,1",
+    "explanation": "El Evangelio de Judas es un escrito apócrifo asociado a corrientes gnósticas antiguas. No pertenece al canon ni es un testimonio directo escrito por Judas Iscariote."
   },
   {
     "id": "535",
@@ -2147,7 +2249,9 @@
       "Juan"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 16,13-20",
+    "explanation": "La confesión de Pedro nace de una revelación del Padre, según Jesús. Mateo vincula este episodio con la promesa de edificar la Iglesia."
   },
   {
     "id": "536",
@@ -2159,7 +2263,9 @@
       "Por la santidad de los candidatos"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 1,23-26",
+    "explanation": "La comunidad presenta a José Barsabás y Matías, ora y echa suertes. El procedimiento expresa la búsqueda de la voluntad de Dios, no una regla obligatoria para todas las elecciones eclesiales."
   },
   {
     "id": "541",
@@ -2171,7 +2277,9 @@
       "Andrés"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 12,1-19",
+    "explanation": "Pedro es liberado mientras la comunidad ora por él. Al llegar a la casa de María, madre de Juan Marcos, cuesta creer que realmente esté allí."
   },
   {
     "id": "542",
@@ -2183,7 +2291,9 @@
       "Le pidió a Pedro que vaya al mar y pesque un pez"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 17,24-27",
+    "explanation": "La didracma era el tributo del Templo, no el impuesto al César. Jesús manda a Pedro pagar por ambos con una moneda hallada en un pez."
   },
   {
     "id": "543",
@@ -2195,7 +2305,9 @@
       "Ninivitas"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jon 3,1-10; Mt 12,41",
+    "explanation": "Los habitantes de Nínive responden a la predicación de Jonás con penitencia. Jesús contrasta su conversión con la resistencia de sus oyentes."
   },
   {
     "id": "544",
@@ -2207,7 +2319,9 @@
       "Zelotes"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 11,16; 20,24",
+    "explanation": "Dídimo significa gemelo en griego, al igual que Tomás en su origen semítico. Juan utiliza ambos nombres para identificar al mismo apóstol."
   },
   {
     "id": "545",
@@ -2219,7 +2333,9 @@
       "Nicodemo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 1,45-51",
+    "explanation": "Jesús afirma haber visto a Natanael antes de que Felipe lo llamara. El encuentro conduce a una confesión de fe y a la promesa de una revelación mayor."
   },
   {
     "id": "546",
@@ -2231,7 +2347,9 @@
       "El padre de San Juan Bautista"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 19,1-10",
+    "explanation": "Zaqueo era jefe de publicanos y rico. Su estatura explica que suba al árbol, pero el encuentro transforma sobre todo su relación con los bienes."
   },
   {
     "id": "551",
@@ -2243,7 +2361,9 @@
       "Porque se daba cuenta de que era inocente"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 27,19",
+    "explanation": "Mateo es el único evangelista que menciona el sueño de la esposa de Pilato. El texto no proporciona su nombre."
   },
   {
     "id": "552",
@@ -2255,7 +2375,9 @@
       "José de Arimatea"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 3,1-21; 7,50-52; 19,39",
+    "explanation": "Nicodemo aparece como fariseo y miembro de las autoridades judías. Más adelante interviene en defensa de Jesús y participa en su sepultura."
   },
   {
     "id": "553",
@@ -2267,7 +2389,9 @@
       "Natanael"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 1,43-51",
+    "explanation": "Felipe invita a Natanael a comprobar por sí mismo quién es Jesús. La escena presenta el anuncio cristiano como invitación al encuentro."
   },
   {
     "id": "554",
@@ -2279,7 +2403,9 @@
       "Un centurión romano"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 8,5-13; Lc 7,1-10",
+    "explanation": "El centurión confía en la autoridad de la palabra de Jesús. Su petición inspira la oración que los católicos pronuncian antes de comulgar."
   },
   {
     "id": "555",
@@ -2291,7 +2417,9 @@
       "Evangelio según San Juan"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 16,19; Lc 24,50-53; Hch 1,6-11; Jn 20,17",
+    "explanation": "Juan alude a la subida de Jesús al Padre, pero no narra una escena de Ascensión como Lucas y Hechos. Marcos la menciona en su final largo."
   },
   {
     "id": "556",
@@ -2303,7 +2431,9 @@
       "Cristo vive"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 1,21; CIC 430-435",
+    "explanation": "El nombre Jesús expresa la acción salvadora de Dios. Mateo lo relaciona explícitamente con la liberación de los pecados."
   },
   {
     "id": "561",
@@ -2315,7 +2445,9 @@
       "Leví"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Gn 49,8-10; Miq 5,1; Mt 2,6",
+    "explanation": "Belén de Judá es la ciudad de David. La esperanza mesiánica la vincula con la promesa de un pastor para Israel."
   },
   {
     "id": "562",
@@ -2327,7 +2459,9 @@
       "De anciano"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Benedicto XVI, Ángelus del 29/6/2006",
+    "explanation": "La tradición sitúa la decapitación de Pablo en Roma. Hechos termina antes de narrar su muerte."
   },
   {
     "id": "563",
@@ -2339,7 +2473,9 @@
       "Sábado"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Gn 2,1-3; Ex 20,8-11",
+    "explanation": "El descanso del séptimo día expresa la culminación y bendición de la creación, no cansancio de Dios. Es fundamento bíblico del sábado."
   },
   {
     "id": "564",
@@ -2351,7 +2487,9 @@
       "Mesías o Ungido"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 1,41; CIC 436-440",
+    "explanation": "Cristo es la traducción griega del término Mesías, el ungido. En Israel la unción señalaba una misión recibida de Dios."
   },
   {
     "id": "565",
@@ -2363,7 +2501,9 @@
       "Judith"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 1,5-25.39-45",
+    "explanation": "Isabel pertenece a la familia sacerdotal de Aarón. Al recibir la visita de María reconoce la bendición de Dios y la maternidad de su parienta."
   },
   {
     "id": "566",
@@ -2375,7 +2515,9 @@
       "Ninguna"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Tradición del viacrucis, estaciones III, VII y IX",
+    "explanation": "Las tres caídas pertenecen a la meditación tradicional del viacrucis. Los evangelios no especifican un número de caídas de Jesús."
   },
   {
     "id": "611",
@@ -2387,7 +2529,9 @@
       "Manasés"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 1,5-25.57-79",
+    "explanation": "Zacarías era sacerdote. Después del nacimiento de Juan recupera el habla y proclama el cántico conocido como Benedictus."
   },
   {
     "id": "612",
@@ -2399,7 +2543,9 @@
       "Simón"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 5,21-43",
+    "explanation": "Jairo era uno de los jefes de la sinagoga. Jesús toma de la mano a su hija y le devuelve la vida."
   },
   {
     "id": "613",
@@ -2411,7 +2557,9 @@
       "Gamaliel"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Hch 5,17-42",
+    "explanation": "Gamaliel aconseja prudencia al Sanedrín ante los apóstoles. Su argumento es que una obra de Dios no puede ser destruida por los hombres."
   },
   {
     "id": "614",
@@ -2423,7 +2571,9 @@
       "José"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 24,13-35",
+    "explanation": "Lucas identifica a uno de los caminantes como Cleofás y deja al otro sin nombre. No debe confundirse sin más con otros personajes de nombre semejante."
   },
   {
     "id": "615",
@@ -2435,7 +2585,9 @@
       "Samaria"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 4,12-17",
+    "explanation": "Mateo vincula la instalación de Jesús en Cafarnaúm con una profecía de Isaías sobre la luz en Galilea. La localidad se convierte en un centro de su ministerio."
   },
   {
     "id": "616",
@@ -2447,7 +2599,9 @@
       "A los discípulos de Emaús"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 20,11-18; Mt 28,1-10; Lc 24,34",
+    "explanation": "Juan narra la aparición a María Magdalena junto al sepulcro y su envío a los discípulos. Los evangelios ofrecen secuencias distintas de apariciones; no establecen una cronología única."
   },
   {
     "id": "621",
@@ -2459,7 +2613,9 @@
       "…ellos serán consolados"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 5,5; Sal 37,11",
+    "explanation": "La mansedumbre no equivale a pasividad ante la injusticia. Expresa fortaleza sin violencia y confianza en Dios."
   },
   {
     "id": "622",
@@ -2471,7 +2627,9 @@
       "Dimas"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 23,39-43; tradición cristiana",
+    "explanation": "El nombre Dimas procede de la tradición apócrifa; Lucas no identifica por nombre a los malhechores. Su diálogo con Jesús destaca la misericordia hasta el último momento."
   },
   {
     "id": "623",
@@ -2483,7 +2641,9 @@
       "José"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Juan Pablo II, Ángelus del 25/7/1999; Protoevangelio de Santiago",
+    "explanation": "Los nombres Joaquín y Ana proceden de una tradición antigua, no de los evangelios canónicos. La Iglesia celebra juntos a los padres de María el 26 de julio."
   },
   {
     "id": "624",
@@ -2495,7 +2655,9 @@
       "Encontraron a alguien que no había sido invitado"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 22,1-14",
+    "explanation": "La invitación a las bodas se extiende a personas encontradas en los caminos. El traje de fiesta recuerda que acoger la llamada requiere una respuesta coherente."
   },
   {
     "id": "625",
@@ -2507,7 +2669,9 @@
       "Santiago"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 6,15; Hch 1,13; Mt 10,4",
+    "explanation": "Lucas llama Zelote a Simón y Mateo utiliza una forma equivalente de origen semítico. El sobrenombre expresa celo; no demuestra por sí solo militancia en un grupo político concreto."
   },
   {
     "id": "626",
@@ -2519,7 +2683,9 @@
       "Tadeo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 9,9; Mc 2,14; Lc 5,27",
+    "explanation": "La tradición identifica al Mateo llamado en el puesto de impuestos con el Leví de Marcos y Lucas. Los relatos presentan una misma escena de vocación."
   },
   {
     "id": "631",
@@ -2531,7 +2697,9 @@
       "Anás"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 19,38-42; Mc 15,43-46",
+    "explanation": "José de Arimatea se atreve a solicitar el cuerpo de Jesús a Pilato. Juan añade que Nicodemo colaboró en la sepultura."
   },
   {
     "id": "632",
@@ -2543,7 +2711,9 @@
       "En el Cenáculo el día de su Resurrección"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 6,48-59; CIC 1338",
+    "explanation": "Juan sitúa el discurso del pan de vida en la sinagoga de Cafarnaúm. La Iglesia lo lee en relación con el misterio eucarístico."
   },
   {
     "id": "633",
@@ -2555,7 +2725,9 @@
       "Malco"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 18,10-11; Lc 22,50-51",
+    "explanation": "Juan proporciona los nombres de Pedro y Malco. Lucas añade que Jesús curó la oreja del herido, mostrando misericordia incluso durante el arresto."
   },
   {
     "id": "634",
@@ -2567,7 +2739,9 @@
       "Arimatea"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 1,44; 12,21",
+    "explanation": "Betsaida era también la ciudad de Andrés y Pedro según Juan. Felipe aparece como intermediario de los griegos que desean conocer a Jesús."
   },
   {
     "id": "635",
@@ -2579,7 +2753,9 @@
       "Cesarea"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Hch 21,39; 22,3",
+    "explanation": "Tarso estaba en Cilicia. Pablo se presenta como judío nacido allí y educado en Jerusalén a los pies de Gamaliel."
   },
   {
     "id": "636",
@@ -2591,7 +2767,9 @@
       "Sobornaron a los guardias romanos"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 27,3-10",
+    "explanation": "Mateo narra la compra del campo del alfarero con el dinero devuelto por Judas. Hechos presenta una versión distinta de la tradición sobre el Campo de Sangre."
   },
   {
     "id": "641",
@@ -2603,7 +2781,9 @@
       "Samaria"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 7,11-17",
+    "explanation": "Jesús se conmueve al ver a una viuda que ha perdido a su único hijo. La multitud interpreta el signo como una visita de Dios a su pueblo."
   },
   {
     "id": "642",
@@ -2615,7 +2795,9 @@
       "Cerca de Galilea"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 24,50-53; Hch 1,9-12",
+    "explanation": "Lucas sitúa la despedida cerca de Betania; Hechos relaciona el regreso de los discípulos con el monte de los Olivos. La Ascensión expresa la glorificación del Señor."
   },
   {
     "id": "643",
@@ -2627,7 +2809,9 @@
       "Era pescador"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 18,1-3; 1 Tes 2,9",
+    "explanation": "Pablo comparte el oficio de fabricación de tiendas con Áquila y Priscila. Su trabajo le permite sostenerse mientras anuncia el Evangelio."
   },
   {
     "id": "644",
@@ -2639,7 +2823,9 @@
       "Satanás"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 5,1-20; Lc 8,26-39",
+    "explanation": "El nombre Legión expresa una multitud en el relato. El hombre liberado recibe la misión de anunciar lo que el Señor ha hecho por él."
   },
   {
     "id": "645",
@@ -2651,7 +2837,9 @@
       "Salomón es padre de David"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "2 Sm 12,24-25; 1 Re 1,28-40",
+    "explanation": "Salomón es hijo de David y Betsabé. Sucede a su padre en el trono y se lo vincula con la construcción del primer Templo."
   },
   {
     "id": "646",
@@ -2677,7 +2865,9 @@
       "Romanos"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 12,12-26",
+    "explanation": "Juan relata que unos griegos buscan a Felipe después de la entrada de Jesús en Jerusalén. Jesús responde anunciando la hora de su glorificación mediante la imagen del grano de trigo."
   },
   {
     "id": "652",
@@ -2689,7 +2879,9 @@
       "Porque criticaba la política injusta del rey"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 6,17-20; Mt 14,3-5",
+    "explanation": "Juan denuncia la unión de Herodes Antipas con Herodías, esposa de su hermano. El relato manifiesta la libertad profética frente al poder."
   },
   {
     "id": "653",
@@ -2701,7 +2893,9 @@
       "Simón"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mc 10,46-52",
+    "explanation": "Marcos identifica al ciego como Bartimeo, hijo de Timeo. Después de recobrar la vista, sigue a Jesús por el camino."
   },
   {
     "id": "654",
@@ -2713,7 +2907,9 @@
       "163"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 21,1-14",
+    "explanation": "Juan especifica ciento cincuenta y tres peces grandes y destaca que la red no se rompe. Las interpretaciones simbólicas de esa cifra son diversas, no una explicación bíblica explícita."
   },
   {
     "id": "655",
@@ -2725,7 +2921,9 @@
       "Tolomeo"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 1,19-20; Mt 4,21-22",
+    "explanation": "Zebedeo aparece en la escena de vocación de sus hijos mientras reparan las redes. Santiago y Juan dejan la barca para seguir a Jesús."
   },
   {
     "id": "656",
@@ -2737,7 +2935,9 @@
       "Pablo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Hch 12,1-2; Mt 27,3-5",
+    "explanation": "Santiago, hijo de Zebedeo, es el primero de los Doce cuyo martirio narra Hechos. Si se habla simplemente de muerte, Judas había muerto antes; la distinción es importante."
   },
   {
     "id": "661",
@@ -2749,7 +2949,9 @@
       "Corinto"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 15,1-35; Gál 2,1-10",
+    "explanation": "La reunión de Jerusalén discernió la incorporación de gentiles sin exigirles toda la Ley de Moisés. Se la suele llamar concilio apostólico, distinto del primer concilio ecuménico de Nicea."
   },
   {
     "id": "662",
@@ -2761,7 +2963,9 @@
       "De la Virgen"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 27,57-60; Jn 19,38-42",
+    "explanation": "Mateo precisa que José de Arimatea depositó a Jesús en su propio sepulcro nuevo. La sepultura manifiesta la realidad de su muerte."
   },
   {
     "id": "663",
@@ -2773,7 +2977,9 @@
       "Que le diera de beber"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 4,5-42",
+    "explanation": "La petición de agua inicia un diálogo que llega a la promesa del agua viva. La mujer termina anunciando su encuentro a los habitantes del pueblo."
   },
   {
     "id": "664",
@@ -2785,7 +2991,9 @@
       "Ocho"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 5,3-12; Lc 6,20-26; CIC 1716",
+    "explanation": "La enumeración catequética habitual cuenta ocho bienaventuranzas en Mateo; la última exhortación desarrolla la persecución. Lucas presenta cuatro bienaventuranzas y cuatro advertencias."
   },
   {
     "id": "665",
@@ -2797,7 +3005,9 @@
       "Judith"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 2,36-38",
+    "explanation": "Ana era una viuda de edad avanzada que servía a Dios con ayuno y oración. Reconoce al niño y anuncia su venida a quienes esperan la redención."
   },
   {
     "id": "666",
@@ -2809,7 +3019,9 @@
       "A la hora décima"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 1,35-42",
+    "explanation": "Juan señala la hora décima, aproximadamente las cuatro de la tarde según el cómputo habitual. Uno de los discípulos es Andrés; el otro no recibe nombre en el texto."
   },
   {
     "id": "A1",
@@ -2821,7 +3033,9 @@
       "El Limbo"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 16,22-26; CIC 632-637",
+    "explanation": "Los infiernos del Credo designan la morada de los muertos, no el infierno de los condenados. Cristo libera a los justos que esperaban la salvación, representados por el seno de Abraham."
   },
   {
     "id": "A2",
@@ -2833,7 +3047,9 @@
       "Dios añadirá"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Gn 17,1-8",
+    "explanation": "Génesis relaciona el nuevo nombre de Abrán con la promesa de ser padre de una multitud de naciones. Es una explicación narrativa y teológica del nombre."
   },
   {
     "id": "A3",
@@ -2845,7 +3061,9 @@
       "Cisjordania"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 1,26; Mt 2,22-23",
+    "explanation": "Nazaret se encuentra en Galilea, al norte de la región de Judea. Los evangelios la vinculan con la infancia y vida oculta de Jesús."
   },
   {
     "id": "A4",
@@ -2857,7 +3075,9 @@
       "A la hora tercia"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 15,33-37; Mt 27,45-50; Lc 23,44-46",
+    "explanation": "Los sinópticos sitúan la muerte de Jesús en torno a la hora nona, aproximadamente las tres de la tarde. La liturgia recuerda especialmente ese momento el Viernes Santo."
   },
   {
     "id": "A5",
@@ -2869,7 +3089,9 @@
       "Libros sobre Cristo, pero no reconocidos como revelados"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "CIC 120; Dei Verbum 11",
+    "explanation": "Apócrifo designa aquí escritos que no forman parte del canon bíblico. Algunos transmiten tradiciones antiguas, pero no poseen la autoridad de los evangelios inspirados."
   },
   {
     "id": "A6",
@@ -2881,7 +3103,9 @@
       "Una mujer lo ungió con un perfume caro"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 26,6-13; Mc 14,3-9; Jn 12,1-8",
+    "explanation": "Mateo y Marcos sitúan la unción en casa de Simón el leproso y no nombran a la mujer. Juan narra una unción en Betania realizada por María; conviene distinguir los detalles de cada relato."
   },
   {
     "id": "A7",
@@ -2893,7 +3117,9 @@
       "Nueve meses"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 1,26.36.56-57",
+    "explanation": "Gabriel anuncia a María que Isabel está en su sexto mes de embarazo. La diferencia aproximada explica la celebración del nacimiento de Juan seis meses antes de Navidad."
   },
   {
     "id": "A8",
@@ -2905,7 +3131,9 @@
       "12"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 5,1-18",
+    "explanation": "El hombre llevaba treinta y ocho años enfermo. La curación junto a la piscina llamada Betesda suscita una controversia sobre el sábado."
   },
   {
     "id": "A9",
@@ -2917,7 +3145,9 @@
       "Nicolás"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Hch 6,8-15; 7,54-60",
+    "explanation": "Esteban es recordado como protomártir cristiano. Antes de morir ora por quienes lo apedrean, siguiendo el ejemplo de Jesús."
   },
   {
     "id": "A10",
@@ -2929,7 +3159,9 @@
       "Ocho años"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 5,25-34; Lc 8,43-48",
+    "explanation": "Los doce años de sufrimiento muestran la prolongación de su enfermedad. Jesús no solo la cura, sino que la reconoce públicamente como hija."
   },
   {
     "id": "A11",
@@ -2941,7 +3173,9 @@
       "Salomón"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "1 Sm 9–10",
+    "explanation": "Saúl es ungido por Samuel en el contexto de la petición de un rey por parte de Israel. La monarquía queda sometida a la fidelidad a Dios."
   },
   {
     "id": "A12",
@@ -2953,7 +3187,9 @@
       "Saúl"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "1 Re 1,28-40; 3,5-14",
+    "explanation": "Salomón sucede a David y pide sabiduría para gobernar. El relato destaca la importancia del discernimiento en el ejercicio de la autoridad."
   },
   {
     "id": "A13",
@@ -2965,7 +3201,9 @@
       "Sardes"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Ap 3,1-6",
+    "explanation": "La comunidad de Sardes recibe una llamada a despertar y fortalecer lo que queda. La apariencia exterior de vitalidad no sustituye la fidelidad efectiva."
   },
   {
     "id": "A14",
@@ -2977,7 +3215,9 @@
       "Laodicea"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Ap 1,4.11",
+    "explanation": "Las siete comunidades son Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadelfia y Laodicea. Corinto es destinataria de cartas paulinas, no de estas siete cartas."
   },
   {
     "id": "A15",
@@ -2989,7 +3229,9 @@
       "Cornelio y Safira"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Hch 5,1-11",
+    "explanation": "El problema de Ananías y Safira no es conservar parte del dinero, sino mentir acerca de su donación. Pedro recuerda que podían disponer libremente de sus bienes."
   },
   {
     "id": "A16",
@@ -3001,7 +3243,9 @@
       "Simón"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Hch 8,9-24; CIC 2121",
+    "explanation": "Simón intenta comprar la capacidad de comunicar el Espíritu mediante la imposición de manos. De su nombre procede el término simonía."
   },
   {
     "id": "A17",
@@ -3013,7 +3257,9 @@
       "En el año vigésimo del imperio de Tiberio César"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 3,1-6",
+    "explanation": "Lucas sitúa la predicación de Juan mediante autoridades civiles y religiosas de su época. El año decimoquinto de Tiberio suele situarse hacia el 28-29 d. C., según el cómputo."
   },
   {
     "id": "A18",
@@ -3025,7 +3271,9 @@
       "Antioquía"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Hch 27,39–28,6",
+    "explanation": "Después del naufragio, Pablo llega a Malta. Los habitantes cambian su interpretación al ver que la mordedura no le produce daño."
   },
   {
     "id": "A19",
@@ -3037,7 +3285,9 @@
       "Esteban"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Hch 9,10-19",
+    "explanation": "Ananías supera su temor ante Saulo y lo recibe como hermano. Su intervención permite que Saulo recobre la vista y sea bautizado."
   },
   {
     "id": "A20",
@@ -3049,7 +3299,9 @@
       "Salomé"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 8,1-3; 24,10",
+    "explanation": "Juana formaba parte de las mujeres que acompañaban y sostenían a Jesús. Lucas también la menciona entre las anunciadoras del sepulcro vacío."
   },
   {
     "id": "A21",
@@ -3061,7 +3313,9 @@
       "Diez"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 15,32-39; Mc 8,1-10",
+    "explanation": "En la segunda multiplicación se recogen siete canastas y se alimenta a unos cuatro mil hombres. La primera deja doce canastos."
   },
   {
     "id": "A22",
@@ -3073,7 +3327,9 @@
       "Corinto"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Hch 18,1-11",
+    "explanation": "En Corinto Pablo conoce a Áquila y Priscila y permanece un año y seis meses enseñando. La ciudad será destinataria de su correspondencia."
   },
   {
     "id": "A23",
@@ -3085,7 +3341,9 @@
       "Proclo"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 25,1-12",
+    "explanation": "Porcio Festo sucede a Félix en el gobierno de Judea. Pablo, ciudadano romano, apela al César para que su causa sea juzgada."
   },
   {
     "id": "A24",
@@ -3097,7 +3355,9 @@
       "Absalón"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 2,19-23",
+    "explanation": "Arquelao gobernaba Judea tras la muerte de su padre, Herodes el Grande; históricamente recibió el título de etnarca, no el de rey. José se dirige por ello a Galilea."
   },
   {
     "id": "A25",
@@ -3109,7 +3369,9 @@
       "A la hora décima"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mc 15,25; Jn 19,14-16",
+    "explanation": "Marcos sitúa la crucifixión en la hora tercia, aproximadamente las nueve de la mañana. Juan sitúa todavía el juicio ante Pilato hacia la hora sexta; las cronologías no coinciden literalmente."
   },
   {
     "id": "A26",
@@ -3121,7 +3383,9 @@
       "Teresa"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Gn 24,1-67; 25,19-26",
+    "explanation": "Rebeca acepta viajar para casarse con Isaac. Será madre de los gemelos Esaú y Jacob, protagonistas de la historia patriarcal."
   },
   {
     "id": "A27",
@@ -3133,7 +3397,9 @@
       "Aurelio"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 10,1-48",
+    "explanation": "Cornelio recibe el Espíritu Santo junto a quienes escuchan a Pedro. El episodio abre el camino para reconocer la incorporación de los gentiles a la comunidad."
   },
   {
     "id": "A28",
@@ -3145,7 +3411,9 @@
       "Jeremías"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "2 Re 18–20; Is 36–39",
+    "explanation": "Ezequías fue rey de Judá y contemporáneo de Isaías. No debe confundirse con Ezequiel, uno de los profetas mayores."
   },
   {
     "id": "A29",
@@ -3157,7 +3425,9 @@
       "Ismael"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Gn 16,1-16; 21,1-21",
+    "explanation": "Ismael nació de Agar antes que Isaac. Dios escucha la aflicción de Agar y promete también a su hijo una descendencia numerosa."
   },
   {
     "id": "A30",
@@ -3169,7 +3439,9 @@
       "Salomé"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "2 Sm 11–12; 1 Re 1,11-31",
+    "explanation": "Betsabé interviene en la sucesión de David a favor de Salomón. Su historia incluye la denuncia profética del pecado de David por Natán."
   },
   {
     "id": "A31",
@@ -3181,7 +3453,9 @@
       "María de Betania"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 16,1; Lc 24,10; Jn 20,1",
+    "explanation": "Los evangelios no ofrecen listas idénticas de las mujeres del sepulcro. María de Betania no es nombrada expresamente entre ellas en estos relatos."
   },
   {
     "id": "A32",
@@ -3193,7 +3467,9 @@
       "Rubén"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mc 15,21",
+    "explanation": "Marcos menciona a Alejandro y Rufo al identificar a Simón de Cirene. El Rufo saludado por Pablo en Romanos 16,13 podría ser el mismo, pero no puede asegurarse."
   },
   {
     "id": "A33",
@@ -3205,7 +3481,9 @@
       "Pablo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Hch 1,23-26",
+    "explanation": "El candidato no elegido se llamaba José, apodado Barsabás y conocido como Justo. Tras la oración de la comunidad, la suerte recae sobre Matías."
   },
   {
     "id": "A34",
@@ -3217,7 +3495,9 @@
       "En Bitinia"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Hch 16,6-12",
+    "explanation": "En Tróade Pablo tiene una visión de un macedonio que pide ayuda. La comunidad interpreta el llamado como una invitación a anunciar el Evangelio en Macedonia."
   },
   {
     "id": "A35",
@@ -3229,7 +3509,9 @@
       "Unas siete mil almas"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 2,37-47",
+    "explanation": "Hechos refiere unas tres mil personas incorporadas aquel día. Describe luego su perseverancia en la enseñanza apostólica, la comunión, la fracción del pan y la oración."
   },
   {
     "id": "A36",
@@ -3241,7 +3523,9 @@
       "Salomón"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "2 Sm 5,1-5; 7,12-16",
+    "explanation": "David reina primero en Hebrón y luego en Jerusalén. La promesa hecha a su dinastía adquiere especial relevancia para la esperanza mesiánica."
   },
   {
     "id": "A37",
@@ -3253,7 +3537,9 @@
       "Lot"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Gn 11,27-31; 13,1-12",
+    "explanation": "Lot era hijo de Harán, hermano de Abraham. Ambos se separan para evitar conflictos entre sus pastores por la escasez de tierras."
   },
   {
     "id": "A38",
@@ -3265,7 +3551,9 @@
       "Jeremías"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jer 1,4-10; CIC 120",
+    "explanation": "Jeremías es llamado profeta mayor por la extensión y organización tradicional de su libro, no porque su mensaje sea más importante que el de los profetas menores."
   },
   {
     "id": "A39",
@@ -3277,7 +3565,9 @@
       "Doce"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 14,20; Mc 6,43; Lc 9,17; Jn 6,13",
+    "explanation": "Los cuatro relatos de la primera multiplicación mencionan doce canastos de sobras. La abundancia del don va acompañada del cuidado de no desperdiciarlo, subrayado por Juan."
   },
   {
     "id": "A40",
@@ -3289,7 +3579,9 @@
       "Caifás"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 26,57-68; Jn 18,12-24",
+    "explanation": "Caifás era sumo sacerdote; Juan narra también un interrogatorio ante Anás, su suegro. La Iglesia distingue las responsabilidades concretas de toda imputación colectiva al pueblo judío."
   },
   {
     "id": "A41",
@@ -3301,7 +3593,9 @@
       "La esposa de Pilato"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mc 6,17-29; Mt 14,3-12; Flavio Josefo, Antigüedades judías XVIII,5,4",
+    "explanation": "Los evangelios identifican a Herodías como esposa del hermano de Antipas, llamado Felipe en esos relatos. Josefo lo identifica como otro Herodes; el Felipe tetrarca se casó con Salomé. Conviene distinguir ambos testimonios."
   },
   {
     "id": "A42",
@@ -3313,6 +3607,8 @@
       "Samaria"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 8,26-40",
+    "explanation": "El funcionario de la reina Candace procedía del reino de Kush, llamado Etiopía en el contexto antiguo. Felipe le explica Isaías y lo bautiza, mostrando que el Evangelio atraviesa fronteras culturales."
   }
 ]
