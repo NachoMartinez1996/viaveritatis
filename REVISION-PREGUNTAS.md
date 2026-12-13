@@ -1,0 +1,9 @@
+# Cotejo de QBase (Mi amigo Jesús) y Via Veritatis.docx
+
+- 259 registros del archivo QBase, codificado en Windows-1252 con campos binarios de longitud explícita; 258 preguntas del Word. Alineación completa por orden al excluir el registro 123 de QBase, duplicado de la pregunta sobre Simón de Cirene (registro 98, pregunta 352).
+- 230 preguntas coinciden tras normalizar acentos, puntuación, espacios y mayúsculas en enunciado y cuatro opciones, incluida la letra correcta. Las otras 28 presentan variantes de redacción o de opciones. Las 258 tienen correspondencia en el archivo original. Las 257 claves por letra iguales y la única distinta (445: D en QBase, C en Word) señalan la misma respuesta semántica tras reordenar opciones. Se conserva el Word como fuente vigente.
+- 646 (registro 205): A y C = Siete panes y dos peces; B = Cinco panes y cinco peces; D = Cinco panes y dos peces. La duplicación es idéntica en ambas fuentes; no se modifica hasta decisión del autor.
+- 445: la respuesta correcta sigue siendo alcanzar misericordia; cambia de D a C.
+- 165: Hijo Pródigo → Padre Misericordioso; 215: reformulación de enunciado y opciones sobre transmisión bíblica.
+- A28: QBase dice «No es uno de los profetas»; Word agrega «mayores». Clave A (Ezequías) en ambos. En la formulación nueva, B (Oseas) tampoco es profeta mayor; requiere revisión editorial. Se conserva sin cambio hasta decisión del autor.
+- 112: errata «Magdalenab» en Word frente a «Magdalena» en QBase. Se conserva el banco sin cambios en este commit.
