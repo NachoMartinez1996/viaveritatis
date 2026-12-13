@@ -1387,17 +1387,17 @@
   },
   {
     "id": "354",
-    "text": "¿Dónde bautizaba San Juan Bautista?",
+    "text": "¿En qué río bautizaba san Juan Bautista según el Evangelio de Marcos?",
     "options": [
-      "En el Mar de Galilea",
+      "En el río Nilo",
       "En el río Éufrates",
-      "En el Tiberíades",
+      "En el río Tigris",
       "En el río Jordán"
     ],
     "mode": null,
     "correct": 3,
-    "reference": "Mc 1,4-9; Mt 3,5-6",
-    "explanation": "Juan bautizaba en el Jordán como signo de conversión. Su bautismo preparaba la venida del que bautizaría con Espíritu Santo."
+    "reference": "Mt 3,5-6; Mc 1,4-9; Jn 1,28; 3,23.",
+    "explanation": "Juan bautizaba como signo de conversión, preparando la venida de Cristo. Aunque los sinópticos destacan el Jordán, el Evangelio de Juan menciona también Betania, al otro lado del Jordán, y Enón, cerca de Salim, donde había abundante agua."
   },
   {
     "id": "355",

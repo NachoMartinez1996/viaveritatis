@@ -79,3 +79,5 @@ const canonicalOption=s=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().
 assert.equal(Q.filter(q=>/^[1-6]{3}$/.test(q.id)).length,216);assert.equal(Q.filter(q=>/^A\d+$/.test(q.id)).length,42);assert.ok(Q.every(q=>new Set(q.options.map(canonicalOption)).size===4));
 assert.equal(Q.find(q=>q.id==="162").options[Q.find(q=>q.id==="162").correct],"Por nosotros los hombres y por nuestra salvación.");
 console.log("Banco revisado: 258 fichas, cuatro opciones diferenciadas y pregunta 162 aprobada.");
+
+const baptist354=Q.find(q=>q.id==="354");assert.equal(baptist354.options[baptist354.correct],"En el río Jordán");assert.ok(baptist354.text.includes("Marcos"));assert.equal(new Set(baptist354.options).size,4);assert.ok(baptist354.explanation.includes("Enón"));console.log("Pregunta 354: revisión y clave correctas.");

@@ -482,3 +482,13 @@ Fuentes consultadas directamente para casos destacados: [CIC 456-460](https://ww
 - Motivo: Distingue denominación antigua del Estado moderno.
 - Antes: El diácono Felipe, movido por el Espíritu Santo, convirtió a un eunuco. ¿De qué país era? — A. Etiopía [correcta] / B. Egipto / C. Líbano / D. Samaria
 - Ahora: Según Hch 8,26-40, ¿de qué región o reino procedía el funcionario de la reina Candace? — A. Etiopía (el antiguo reino de Kush) [correcta] / B. Egipto / C. Líbano / D. Samaria
+
+## Beta 0.11.6: pregunta 354
+
+- El autor observó que Juan Bautista bautizaba también en otros lugares. Jn 1,28 menciona Betania al otro lado del Jordán y Jn 3,23, Enón cerca de Salim.
+- Mar de Galilea y Tiberíades designan el mismo lago (Jn 6,1). Se sustituyen ambos distractores por Nilo y Tigris, se conserva Éufrates y se delimita el enunciado a Marcos.
+- Nueva pregunta: ¿En qué río bautizaba san Juan Bautista según el Evangelio de Marcos?
+- Opciones: En el río Nilo / En el río Éufrates / En el río Tigris / En el río Jordán. Correcta: En el río Jordán.
+- Explicación: Juan bautizaba como signo de conversión, preparando la venida de Cristo. Aunque los sinópticos destacan el Jordán, el Evangelio de Juan menciona también Betania, al otro lado del Jordán, y Enón, cerca de Salim, donde había abundante agua.
+- Referencias: Mt 3,5-6; Mc 1,4-9; Jn 1,28; 3,23.
+- Se conserva el ID, el índice correcto y las otras 257 preguntas.
