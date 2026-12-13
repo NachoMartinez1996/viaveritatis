@@ -76,3 +76,16 @@ body.in-game main{max-width:1400px;padding:.25rem .7rem}
 @media(max-width:760px){body.in-game main{padding:.15rem .5rem}.board-layout{display:flex;flex-direction:column;gap:.4rem}.board-sidebar{width:100%;padding:.2rem}.board-sidebar h3{display:none}.board-sidebar .player-list{flex-direction:row;justify-content:center;max-width:none;margin:0;gap:.25rem}.board-sidebar .player-chip{padding:.25rem .4rem;font-size:.74rem;min-height:32px}.stage-heading{margin:.2rem 0}.stage-heading h2{font-size:.92rem}#gameBoard{width:min(100%,calc((100dvh - 180px)*.6664),460px)}.turn-dialog{inset:auto 0 0;margin:0 auto;width:100%;max-width:100%;max-height:85dvh;border-radius:20px 20px 0 0;padding:.85rem .9rem max(1rem,env(safe-area-inset-bottom));scrollbar-gutter:auto}.turn-dialog::backdrop{background:#15102544}.turn-dialog .turn-tools{margin-bottom:.35rem}.die{width:43px;height:43px;font-size:2.25rem}.turn-pawn{width:35px;height:35px}.answer-choice,.review-option{min-height:48px;padding:.55rem .65rem}.question{margin:.3rem 0 .6rem}.turn-dialog .game-card img{width:70px}}
 @media(max-height:480px) and (max-width:760px){#gameBoard{width:min(100%,260px);min-width:180px}.turn-dialog{max-height:94dvh}}
 @media(prefers-reduced-motion:reduce){.clock-fill,.answer-choice{transition:none}}
+
+/* Arte definitivo del autor: capa original sin filtros ni rellenos sobre la ilustración. */
+.cover-logo{display:block;width:min(220px,60%);height:auto;max-height:220px;object-fit:contain;margin:.3rem auto 1rem;border-radius:14px;background:#fff}
+#gameBoard{background:linear-gradient(155deg,#c5a969,#49375e);isolation:isolate}
+.board-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:0;pointer-events:none}
+#gameBoard .spot{z-index:1}
+#gameBoard.illustrated .spot,#gameBoard.illustrated .spot.special{background:transparent;border-color:transparent;box-shadow:none}
+#gameBoard.illustrated .spot b{font-size:clamp(.58rem,1vw,.72rem);background:#211832a6;border-radius:3px;padding:0 3px;left:4px;top:3px;color:#fff}
+#gameBoard.illustrated .spot:first-of-type b,#gameBoard.illustrated .spot:last-of-type b{visibility:hidden}
+#gameBoard.illustrated .spot.special b{background:#211832bd;color:#ffe0a0}
+#gameBoard.illustrated .pawn{box-shadow:0 2px 6px #000c,0 0 0 1px #fffa}
+.dialog-card-image{max-height:46dvh;object-fit:contain;border-radius:9px}
+@media(max-width:760px){.dialog-card-image{max-height:40dvh}}

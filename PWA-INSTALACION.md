@@ -7,3 +7,7 @@
 - Manifest con rutas relativas, iconos de 192/512, maskable y favicon derivados del símbolo original (pendientes de subir desde assets).
 - Service worker con caché versionada y actualización a elección del usuario; conservar datos locales.
 - Pendiente: guardado de partida, pruebas offline, instalación real, splash del sistema y publicación GitHub Pages.
+
+## Actualización 0.9.1
+
+Los recursos definitivos ya están incluidos en el repositorio. No es necesario subir la carpeta manualmente. Actualizá desde la aplicación; la nueva caché incluye los 28 recursos además del código y los datos.
