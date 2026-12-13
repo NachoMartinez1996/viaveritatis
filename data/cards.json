@@ -127,7 +127,7 @@
     {
       "id": "descarta-dos",
       "title": "Descarta-dos",
-      "text": "Elimina la mitad de las opciones.",
+      "text": "Elimina dos opciones incorrectas. Solo se permite un Descarta-dos por pregunta, aunque cambie quien responde. Si se usa Pasa-pregunta, se habilita nuevamente para la nueva pregunta.",
       "image": "assets/comodines/descarta-dos.webp"
     },
     {
@@ -139,7 +139,7 @@
     {
       "id": "pasa-pregunta",
       "title": "Pasa-pregunta",
-      "text": "Cambia la pregunta. Las ayudas activadas se conservan y el reloj se reinicia.",
+      "text": "Cambia la pregunta y reinicia el reloj. Se conservan Tiempo Extra y Martirio si estaban activados; las opciones de la nueva pregunta se muestran completas y puede usarse otro Descarta-dos.",
       "image": "assets/comodines/pasa-pregunta.webp"
     },
     {
