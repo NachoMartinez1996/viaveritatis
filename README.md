@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.10.1 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.10.2 para 2 a 6 jugadores locales.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -38,3 +38,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.10.1 para 2 a 6 jugadores 
 - v0.10.0: nuevo desplegable sobre el sentido del Valle, el Buen Pastor y el Cielo (Sal 84, Sal 23, Salve Regina y CIC 1023-1026). Se amplía la explicación cromática con negro, dorado y plateado, distinguiéndolos de los seis peones disponibles (IGMR 346 y Redemptionis Sacramentum 127). Sin cambios en el motor, asignación de peones ni partidas guardadas.
 
 - v0.10.1: selección opcional de los seis peones litúrgicos. Colores predeterminados en el orden original, colores ocupados deshabilitados y opción explícita de intercambio (incluso con seis jugadores). Se conservan nombres y colores al ajustar la cantidad cuando sea posible, con restablecimiento opcional. El color se guarda por separado del ID del participante y no altera los turnos. Las partidas antiguas conservan su asignación original.
+
+- v0.10.2: con dos participantes se muestran los resultados de la tirada inicial y un único botón «Comenzar»; el orden alternado se determina automáticamente. Con tres a seis se mantiene la elección de sentido. Compatible con partidas guardadas en la pantalla de tirada inicial.
