@@ -1,6 +1,6 @@
 const assert=require("node:assert/strict");const fs=require("node:fs");const path=require("node:path");const root=path.resolve(__dirname,"..");const read=p=>fs.readFileSync(path.join(root,p),"utf8");const Q=JSON.parse(read("data/questions.json")),cards=JSON.parse(read("data/cards.json"));
 assert.equal(Q.length,258);assert.equal(new Set(Q.map(q=>q.id)).size,258);assert.ok(Q.every(q=>q.options.length===4&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<4&&q.explanation&&q.reference));
-const engine=new Function("document","localStorage","prompt","confirm","questions","cards",read("game.js").split("(async()=>{try{const [q,c]")[0]+ "Q=questions;C=cards.providencia;J=cards.comodines;return {set:s=>S=s,begin,startAnswer,jokerAction,canUseJoker,answer,resolvePending,pending,draw,discern,next,reviewRows,unusedAnnex,movementMessages};")({getElementById:()=>({})},{},()=>"1",()=>true,Q,cards);
+const engine=new Function("document","localStorage","prompt","confirm","questions","cards",read("game.js").split("(async()=>{try{const [q,c]")[0]+ "Q=questions;C=cards.providencia;J=cards.comodines;return {set:s=>S=s,begin,startAnswer,jokerAction,canUseJoker,answer,resolvePending,pending,draw,discern,next,reviewRows,unusedAnnex,movementMessages,playerColorIndex,playerColor,normalizeColors,chooseColor,swapColors};")({getElementById:()=>({})},{},()=>"1",()=>true,Q,cards);
 function ready(){let s={players:[0,1].map(id=>({id,name:"P"+id,pos:1,jokers:["descarta-dos","descarta-dos","pasa-pregunta","pasa-respuesta","tiempo-extra","tiempo-extra","martirio"],held:[],skip:0,extra:0})),order:[0,1],index:0,round:1,winners:[],used:[],deck:cards.providencia.map(x=>x.id),log:[],seconds:60};engine.set(s);engine.begin();s.qid="111";engine.startAnswer();return s}
 let s=ready();assert.ok(engine.jokerAction("descarta-dos"));assert.equal(s.hidden.length,2);assert.ok(!s.hidden.includes(Q.find(q=>q.id==="111").correct));assert.ok(!engine.jokerAction("descarta-dos"));assert.equal(s.players[0].jokers.filter(x=>x==="descarta-dos").length,1);
 engine.jokerAction("tiempo-extra");engine.jokerAction("tiempo-extra");engine.jokerAction("pasa-pregunta");s.qid="112";engine.startAnswer();assert.equal(s.hidden.length,0);assert.ok(s.deadline-Date.now()>179000);assert.ok(engine.jokerAction("descarta-dos"));assert.equal(s.hidden.length,2);assert.ok(!s.hidden.includes(Q.find(q=>q.id==="112").correct));const hidden=s.hidden.join();assert.ok(engine.jokerAction("pasa-respuesta"));assert.ok(engine.resolvePending(1));assert.equal(s.hidden.join(),hidden);assert.ok(!engine.jokerAction("descarta-dos"));assert.ok(!engine.jokerAction("pasa-respuesta"));
@@ -31,3 +31,13 @@ s=ready();engine.begin();engine.jokerAction("martirio");s.qid="111";engine.start
 s=ready();s.players[0].pos=21;s.players[0].held=["confianza"];engine.answer(true);assert.equal(engine.movementMessages(s.responseReview).join(),"Avanzaste 1 casillero.");
 s=ready();engine.jokerAction("pasa-respuesta");engine.resolvePending(1);engine.answer(false);assert.ok(engine.movementMessages(s.responseReview).includes("P0 avanzó 1 casillero."));
 console.log("Anexo sin repetición y desplazamiento real: pruebas satisfactorias.");
+
+// Colores: asignación, exclusividad, intercambio, reducción/ampliación y partidas antiguas.
+assert.equal(engine.normalizeColors([],6).join(),"0,1,2,3,4,5");
+assert.equal(engine.chooseColor([0,1],0,5).join(),"5,1");assert.equal(engine.chooseColor([0,1],0,1),null);
+assert.equal(engine.swapColors([0,1,2,3,4,5],0,5).join(),"5,1,2,3,4,0");
+assert.equal(engine.normalizeColors([5,1],4).join(),"5,1,2,3");
+assert.equal(new Set(engine.normalizeColors([5,5,7],6)).size,6);
+assert.equal(engine.playerColor({id:1}),"#e74b4b");assert.equal(engine.playerColor({id:0,colorIndex:5}),"#79bcff");
+assert.equal(engine.playerColorIndex(JSON.parse(JSON.stringify({id:0,colorIndex:5}))),5);
+console.log("Selección y persistencia de peones: pruebas satisfactorias.");

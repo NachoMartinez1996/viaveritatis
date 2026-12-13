@@ -142,3 +142,18 @@ body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;fon
 
 /* 0.10.0 · Catequesis del tablero y colores no jugables */
 .board-meaning p{line-height:1.55}.board-meaning a{color:var(--ink);text-decoration:underline}.unused-colors-title{font-size:.95rem;margin:1.15rem 0 .4rem;color:var(--ink)}.color-sample{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--pawn);border:1px solid #74677c}.unused-colors li{border-style:dashed}
+
+/* 0.10.1 · Elección opcional del peón, independiente del orden de turno */
+.setup-player{display:grid;gap:.6rem;min-width:0}
+.setup-player-label{flex-wrap:wrap}
+.setup-color-name{margin-left:auto;color:var(--muted);font-size:.8rem}
+.pawn-picker{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.18rem}
+.pawn-choice{display:grid;place-items:center;width:100%;min-width:0;min-height:44px;padding:2px;border:2px solid transparent;border-radius:9px;background:transparent}
+.pawn-choice .pawn-swatch{position:relative;display:block;width:clamp(20px,5vw,27px);height:clamp(20px,5vw,27px);border-radius:50%;border:1px solid #74677c;background:var(--pawn)}
+.pawn-choice.chosen{border-color:var(--accent);background:var(--panel)}
+.pawn-choice.chosen .pawn-swatch::after{content:"✓";display:grid;place-items:center;position:absolute;inset:0;font-weight:900;color:#201831}
+.pawn-choice.occupied{opacity:.45;cursor:not-allowed}
+.pawn-choice.occupied .pawn-swatch::after{content:"";position:absolute;left:2px;right:2px;top:50%;height:2px;background:#201831;transform:rotate(-45deg)}
+.pawn-choice:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.pawn-swap{font-size:.8rem;padding:.4rem;min-height:40px}
+.reset-colors{font-size:.85rem;margin:.6rem 0;min-height:44px}
