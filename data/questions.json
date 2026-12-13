@@ -51,7 +51,9 @@
       "Mirra"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 2,1-12; CIC 528",
+    "explanation": "Mateo menciona oro, incienso y mirra, pero no indica cuántos magos llegaron ni sus nombres. La tradición de los tres magos se relaciona con los tres dones."
   },
   {
     "id": "115",
@@ -63,7 +65,9 @@
       "Lucas"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "CIC 125-126; Mt 10,2-4",
+    "explanation": "Los cuatro evangelios canónicos se atribuyen a Mateo, Marcos, Lucas y Juan. Santiago es un nombre de varios personajes del Nuevo Testamento, no de un evangelista canónico."
   },
   {
     "id": "116",
@@ -75,7 +79,9 @@
       "San Pedro y San Pablo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 16,18; Hch 2,1-47; CIC 763-769",
+    "explanation": "Jesús reúne a sus discípulos y prepara la Iglesia mediante su predicación y su entrega pascual. Pentecostés manifiesta públicamente la comunidad animada por el Espíritu Santo."
   },
   {
     "id": "121",
@@ -87,7 +93,9 @@
       "Ninguno"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 18,9-14",
+    "explanation": "El publicano reconoce humildemente su pecado; el fariseo se compara con los demás. La parábola contrapone la confianza en la misericordia divina a la autosuficiencia religiosa."
   },
   {
     "id": "122",
@@ -99,7 +107,9 @@
       "Marcos"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 3,13-19; Hch 12,12.25",
+    "explanation": "Marcos no figura entre los Doce. La tradición identifica al evangelista con Juan Marcos, colaborador de la primera comunidad cristiana."
   },
   {
     "id": "123",
@@ -111,7 +121,9 @@
       "En Galilea"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 11,1.18; 12,1-3",
+    "explanation": "Betania estaba cerca de Jerusalén. Allí Jesús tuvo una relación de amistad con esta familia, que aparece también en el episodio de la unción."
   },
   {
     "id": "124",
@@ -123,7 +135,9 @@
       "No hurtarás"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Ex 20,15; CIC 2401-2402",
+    "explanation": "El séptimo mandamiento protege los bienes ajenos y exige justicia en su uso. La propiedad debe respetar también el destino universal de los bienes."
   },
   {
     "id": "125",
@@ -135,7 +149,9 @@
       "Comerciante"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 13,55; Mc 6,3; Francisco, audiencia del 12/1/2022",
+    "explanation": "El término griego téktōn puede designar a un artesano de la construcción, no exclusivamente a un carpintero. José santificó su vida cotidiana mediante el trabajo y el cuidado de su familia."
   },
   {
     "id": "126",
@@ -147,7 +163,9 @@
       "No levantarás falsos testimonios ni mentirás"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Ex 20,14; CIC 2331-2336",
+    "explanation": "La formulación catequética del sexto mandamiento desarrolla la prohibición bíblica del adulterio y remite a la integración de la sexualidad en una vida de amor y fidelidad."
   },
   {
     "id": "131",
@@ -159,7 +177,9 @@
       "Una imagen que es revelada"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Dei Verbum 2-4; CIC 50-53",
+    "explanation": "Dios no comunica solamente conocimientos: se da a conocer a sí mismo e invita al ser humano a participar de su vida. Cristo es la plenitud de esta Revelación."
   },
   {
     "id": "132",
@@ -171,7 +191,9 @@
       "Una escuela de sabios"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "2 Tm 3,16; Dei Verbum 11; CIC 105-106",
+    "explanation": "La inspiración divina no elimina la verdadera autoría humana. Los escritores sagrados emplearon sus capacidades, géneros literarios y circunstancias históricas."
   },
   {
     "id": "133",
@@ -183,7 +205,9 @@
       "Los Evangelios y los escritos de los profetas"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "CIC 101-104.120",
+    "explanation": "La Biblia es una biblioteca de escritos de épocas y géneros diversos. La Iglesia reconoce 73 libros en su canon: 46 del Antiguo Testamento y 27 del Nuevo."
   },
   {
     "id": "134",
@@ -195,7 +219,9 @@
       "el último Profeta"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 16,16; Mt 11,9-11; CIC 523.719",
+    "explanation": "Juan culmina la misión profética de la Antigua Alianza y señala directamente al Mesías. Esto no significa que el don de profecía desaparezca de la Iglesia."
   },
   {
     "id": "135",
@@ -207,7 +233,9 @@
       "Nazaret"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 2,39-52; Mt 4,13",
+    "explanation": "Los evangelios ofrecen pocos detalles sobre la vida oculta de Jesús. Lucas subraya su crecimiento humano y su vida familiar en Nazaret."
   },
   {
     "id": "136",
@@ -219,7 +247,9 @@
       "No levantarás falsos testimonios ni mentirás"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "CIC 2514-2520",
+    "explanation": "El noveno mandamiento se refiere a la dimensión interior de la castidad. La pureza de corazón no se reduce al comportamiento externo."
   },
   {
     "id": "141",
@@ -231,7 +261,9 @@
       "Dieciséis"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 2,41-52",
+    "explanation": "Jesús permaneció en el Templo entre los maestros. El episodio manifiesta su relación singular con el Padre, sin negar su obediencia a María y José."
   },
   {
     "id": "142",
@@ -243,7 +275,9 @@
       "Las autoridades de Belén"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 2,8-20",
+    "explanation": "En Lucas, los pastores reciben el anuncio del nacimiento y encuentran al niño acostado en un pesebre. Mateo narra en otro relato la visita de los magos."
   },
   {
     "id": "143",
@@ -255,7 +289,9 @@
       "Lucas"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 6,12-16; Col 4,14",
+    "explanation": "Lucas no integra la lista de los Doce. La tradición lo identifica con el colaborador de Pablo al que una carta llama médico querido."
   },
   {
     "id": "144",
@@ -267,7 +303,9 @@
       "Felipe"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 19,25-27",
+    "explanation": "El evangelio llama a este personaje el discípulo amado, tradicionalmente identificado con Juan. La Iglesia contempla también en la escena la maternidad espiritual de María."
   },
   {
     "id": "145",
@@ -279,7 +317,9 @@
       "Dios nos perdona"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 1,14; CIC 461-469",
+    "explanation": "La Encarnación significa que el Hijo eterno asumió una naturaleza humana verdadera sin dejar de ser Dios. No es una mezcla ni una apariencia de humanidad."
   },
   {
     "id": "146",
@@ -291,7 +331,9 @@
       "Era maestro"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 1,16-18; Lc 5,1-11",
+    "explanation": "Jesús llama a Simón mientras ejerce su oficio junto al lago. La imagen de pescar personas expresa su nueva misión al servicio del Evangelio."
   },
   {
     "id": "151",
@@ -303,7 +345,9 @@
       "No cometerás actos impuros"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Ex 20,16; CIC 2464-2470",
+    "explanation": "El octavo mandamiento llama a vivir en la verdad y a respetar la reputación del prójimo. Su alcance supera el falso testimonio judicial."
   },
   {
     "id": "152",
@@ -315,7 +359,9 @@
       "No levantarás falsos testimonios ni mentirás"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Ex 20,17; CIC 2534-2537",
+    "explanation": "La codicia nace del deseo desordenado de poseer. El décimo mandamiento invita a la libertad interior y a no hacer de los bienes materiales un absoluto."
   },
   {
     "id": "153",
@@ -327,7 +373,9 @@
       "Hacia Jerusalén"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 24,13-35",
+    "explanation": "Los caminantes escuchan la interpretación de las Escrituras y reconocen a Jesús al partir el pan. El relato une la Palabra y la mesa en una misma experiencia pascual."
   },
   {
     "id": "154",
@@ -339,7 +387,9 @@
       "Sábado"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 16,2; Jn 20,1; CIC 1166",
+    "explanation": "El primer día de la semana se convierte para los cristianos en el día del Señor. Celebra la resurrección y evoca el comienzo de una nueva creación."
   },
   {
     "id": "155",
@@ -351,7 +401,9 @@
       "Se puso a discutir con su hermano"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 15,25-32",
+    "explanation": "El hermano mayor considera injusta la fiesta. El padre sale también a buscarlo y lo invita a alegrarse por la recuperación de su hermano."
   },
   {
     "id": "156",
@@ -363,7 +415,9 @@
       "El Gloria"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 6,9-13; Lc 11,2-4; CIC 2759",
+    "explanation": "Mateo y Lucas transmiten formas del Padrenuestro con distinta extensión. La oración enseña a dirigirse a Dios como Padre y a pedir el pan, el perdón y la liberación del mal."
   },
   {
     "id": "161",
@@ -375,7 +429,9 @@
       "Corinto"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "CIC 880-882; Ireneo, Contra las herejías III,3,2",
+    "explanation": "La Iglesia de Roma conserva la memoria del ministerio y martirio de Pedro y Pablo. El obispo de Roma sucede a Pedro en su misión de unidad."
   },
   {
     "id": "162",
@@ -387,7 +443,9 @@
       "Porque quería ser nuestro modelo"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "CIC 456-460; 2 Co 5,18-19",
+    "explanation": "La reconciliación con Dios es una razón central de la Encarnación. El Hijo revela el amor del Padre y abre al ser humano la participación en la vida divina."
   },
   {
     "id": "163",
@@ -399,7 +457,9 @@
       "Belén"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 2,1-6; Lc 2,4-7; Miq 5,1",
+    "explanation": "Mateo y Lucas sitúan el nacimiento en Belén, ciudad vinculada a David. La tradición cristiana reconoce en este lugar el cumplimiento de la esperanza mesiánica."
   },
   {
     "id": "164",
@@ -411,7 +471,9 @@
       "La Confesión"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 26,26-29; 1 Co 11,23-26; CIC 1337",
+    "explanation": "En la Última Cena Jesús entrega sacramentalmente su cuerpo y su sangre y manda hacer memoria de él. La Eucaristía hace presente su sacrificio pascual."
   },
   {
     "id": "165",
@@ -423,7 +485,9 @@
       "La de los Talentos"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Lc 15,11-32",
+    "explanation": "El hijo menor llega a una situación de extrema necesidad y decide regresar. El centro del relato es la iniciativa misericordiosa del padre, que sale al encuentro de ambos hijos."
   },
   {
     "id": "166",
@@ -435,7 +499,9 @@
       "Pedro"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 26,14-16.47-50",
+    "explanation": "Judas Iscariote era uno de los Doce. Su historia recuerda que la cercanía exterior a Jesús no sustituye la fidelidad del corazón."
   },
   {
     "id": "211",
@@ -447,7 +513,9 @@
       "Santiago"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 22,54-62; Jn 21,15-19",
+    "explanation": "Pedro llora después de negar al Señor. Tras la resurrección, Jesús le confía nuevamente una misión pastoral mediante una triple pregunta sobre su amor."
   },
   {
     "id": "212",
@@ -459,7 +527,9 @@
       "Santiago"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 13,23; tradición iconográfica",
+    "explanation": "La tradición suele representar a Juan como el más joven de los Doce. Los evangelios no proporcionan las edades de los apóstoles, por lo que no es un dato cronológico demostrado."
   },
   {
     "id": "213",
@@ -471,7 +541,9 @@
       "Cinco"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "CIC 125-127",
+    "explanation": "Los cuatro evangelios canónicos presentan perspectivas complementarias del único Cristo. Son el núcleo del testimonio escrito sobre su vida y enseñanza."
   },
   {
     "id": "214",
@@ -483,7 +555,9 @@
       "No hurtarás"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Ex 20,7; CIC 2142-2146",
+    "explanation": "El segundo mandamiento exige respeto al nombre divino y a las realidades sagradas. La oración y el testimonio deben evitar utilizar a Dios para justificar la mentira."
   },
   {
     "id": "215",
@@ -495,7 +569,9 @@
       "A través de copias manuscritas y tradición de la Iglesia"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Dei Verbum 7-10; CIC 76-83",
+    "explanation": "Los textos bíblicos se conservaron y transmitieron mediante copias manuscritas, traducciones y la vida de las comunidades. No conservamos los manuscritos originales."
   },
   {
     "id": "216",
@@ -507,7 +583,9 @@
       "Aquí murió Jesús Nazareno"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 19,19-22",
+    "explanation": "INRI abrevia la expresión latina Iesus Nazarenus Rex Iudaeorum. Juan señala que la inscripción se escribió en hebreo, latín y griego."
   },
   {
     "id": "221",
@@ -519,7 +597,9 @@
       "Gestas"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 15,6-15",
+    "explanation": "Barrabás estaba preso por una insurrección en la que se había cometido un homicidio. El relato contrasta su liberación con la condena de Jesús."
   },
   {
     "id": "222",
@@ -531,7 +611,9 @@
       "La sortearon"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 19,23-24; Sal 22,19",
+    "explanation": "Juan distingue el reparto de los vestidos del sorteo de la túnica sin costuras. El evangelista relaciona el episodio con el Salmo 22."
   },
   {
     "id": "223",
@@ -543,7 +625,9 @@
       "Cuatro Evangelios y demás libros"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "CIC 120-123.128-130",
+    "explanation": "El Antiguo Testamento conserva su valor propio y prepara la venida de Cristo. La lectura cristiana reconoce una unidad entre ambas alianzas."
   },
   {
     "id": "224",
@@ -555,7 +639,9 @@
       "Dos"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 23,32-43",
+    "explanation": "Lucas recoge el diálogo de Jesús con dos malhechores. Uno reconoce su culpa y recibe la promesa de estar con él en el paraíso."
   },
   {
     "id": "225",
@@ -567,7 +653,9 @@
       "Honrarás a tu padre y a tu madre"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Ex 20,8-11; CIC 2174-2185",
+    "explanation": "Para los cristianos, el domingo celebra la resurrección. Santificarlo comprende la participación en la Eucaristía y el descanso que favorece la vida familiar y comunitaria."
   },
   {
     "id": "226",
@@ -579,7 +667,9 @@
       "Sábado"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 15,42; Jn 19,31; CIC 1168",
+    "explanation": "Los relatos sitúan la sepultura en la jornada de preparación anterior al sábado. La liturgia conmemora la Pasión en el Viernes Santo."
   },
   {
     "id": "231",
@@ -591,7 +681,9 @@
       "Pedro"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 16,18-19; Jn 21,15-17; CIC 881-882",
+    "explanation": "Pedro recibe una misión de confirmar y apacentar a sus hermanos. La tradición católica reconoce en el ministerio del obispo de Roma la continuidad de ese servicio."
   },
   {
     "id": "232",
@@ -603,7 +695,9 @@
       "En Betania"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 19,17-20; Heb 13,12",
+    "explanation": "Jesús fue crucificado cerca de Jerusalén, fuera de la puerta de la ciudad según Hebreos. El Gólgota forma parte de la memoria de la Pasión."
   },
   {
     "id": "233",
@@ -615,7 +709,9 @@
       "Poncio Pilato"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 19,12-16; CIC 597-598",
+    "explanation": "Pilato ejercía la autoridad romana que entregó a Jesús para la crucifixión. La Iglesia rechaza atribuir colectivamente su muerte al pueblo judío."
   },
   {
     "id": "234",
@@ -627,7 +723,9 @@
       "Jesús"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Dei Verbum 18-19; CIC 125-126",
+    "explanation": "La Iglesia recibe los cuatro evangelios como testimonio apostólico. Su formación incluye la predicación oral y el trabajo de los autores sagrados, cuyas atribuciones son tradicionales."
   },
   {
     "id": "235",
@@ -639,7 +737,9 @@
       "Egipto"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 2,13-15; Os 11,1",
+    "explanation": "José recibe en sueños el aviso de proteger al niño. Mateo interpreta el regreso de Egipto a la luz de la historia de Israel."
   },
   {
     "id": "236",
@@ -651,7 +751,9 @@
       "No cometerás actos impuros"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Ex 20,13; CIC 2258-2262",
+    "explanation": "La vida humana posee dignidad desde su origen. Jesús profundiza este mandamiento al exigir también la superación del odio y el deseo de venganza."
   },
   {
     "id": "241",
@@ -663,7 +765,9 @@
       "No levantarás falsos testimonios ni mentirás"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Ex 20,12; CIC 2197-2200.2214-2220",
+    "explanation": "El cuarto mandamiento promueve gratitud, respeto y responsabilidad entre generaciones. Incluye deberes de los padres hacia sus hijos."
   },
   {
     "id": "242",
@@ -675,7 +779,9 @@
       "Pilato"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 3,1; inscripción de Pilato (Cesarea Marítima)",
+    "explanation": "La inscripción hallada en Cesarea lo identifica como prefecto de Judea. Procurador es una denominación tradicional, aunque el título documentado para Pilato es prefecto."
   },
   {
     "id": "243",
@@ -687,7 +793,9 @@
       "Murió y Jesús consoló a sus hermanas"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Jn 11,1-44",
+    "explanation": "Lázaro llevaba cuatro días en el sepulcro. El relato muestra tanto el llanto de Jesús por su amigo como su proclamación de ser la resurrección y la vida."
   },
   {
     "id": "244",
@@ -699,7 +807,9 @@
       "Gabriel"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Lc 1,26-38",
+    "explanation": "Gabriel anuncia a María la concepción de Jesús por obra del Espíritu Santo. Su respuesta expresa una disponibilidad libre al proyecto de Dios."
   },
   {
     "id": "245",
@@ -711,7 +821,9 @@
       "Porque no era tiempo de higos"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 11,12-25; Mt 21,18-22",
+    "explanation": "Marcos aclara que no era tiempo de higos. El episodio funciona como signo profético y se relaciona con la purificación del Templo y la enseñanza sobre la fe."
   },
   {
     "id": "246",
@@ -723,7 +835,9 @@
       "Oír Misa entera domingos y fiestas de guardar"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Dt 6,4-5; Mt 22,37-40; CIC 2083",
+    "explanation": "El amor a Dios está unido al amor al prójimo. Jesús resume en estos dos mandamientos la Ley y los Profetas."
   },
   {
     "id": "251",
@@ -735,7 +849,9 @@
       "Lucas"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "CIC 120.125",
+    "explanation": "Judas da nombre a una carta del Nuevo Testamento, pero no a uno de los cuatro evangelios canónicos. El llamado Evangelio de Judas es un escrito apócrifo posterior."
   },
   {
     "id": "252",
@@ -747,7 +863,9 @@
       "Tiro"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 5,1-20; Lc 8,26-39; Mt 8,28-34",
+    "explanation": "Marcos y Lucas sitúan el episodio en la región de los gerasenos según muchas ediciones; Mateo habla de gadarenos. Hay variantes manuscritas en los topónimos."
   },
   {
     "id": "253",
@@ -759,7 +877,9 @@
       "Cinco"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 25,1-13",
+    "explanation": "Cinco jóvenes prudentes llevan aceite suficiente y cinco no. La espera del esposo se convierte en una llamada a la vigilancia y la perseverancia."
   },
   {
     "id": "254",
@@ -771,7 +891,9 @@
       "Que arreste a Jesús"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 6,17-29; Mt 14,3-12",
+    "explanation": "Los evangelios no dan el nombre de la hija de Herodías; Flavio Josefo permite identificarla tradicionalmente como Salomé. El relato denuncia el abuso de poder."
   },
   {
     "id": "255",
@@ -783,7 +905,9 @@
       "Juan"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 2,36-38",
+    "explanation": "Ana, profetisa de la tribu de Aser, sirve a Dios con ayunos y oraciones. Al ver al niño, habla de él a quienes esperan la liberación de Jerusalén."
   },
   {
     "id": "256",
@@ -795,7 +919,9 @@
       "La mujer hemorroísa"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 1,40-45",
+    "explanation": "Jesús toca al enfermo y lo purifica. El gesto manifiesta cercanía con quienes padecían exclusión religiosa y social."
   },
   {
     "id": "261",
@@ -807,7 +933,9 @@
       "Mateo"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Jn 20,30-31; 21,25",
+    "explanation": "Juan reconoce que no ha narrado todos los signos de Jesús. Explica que seleccionó los escritos para suscitar la fe y la vida en su nombre."
   },
   {
     "id": "262",
@@ -819,7 +947,9 @@
       "Que la gente notara nuestro ayuno"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 6,16-18",
+    "explanation": "Jesús no rechaza el ayuno, sino su utilización como espectáculo de piedad. Invita a realizarlo ante el Padre, que ve en lo secreto."
   },
   {
     "id": "263",
@@ -831,7 +961,9 @@
       "Zacarías"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 11,14; Lc 1,17; Jn 1,21",
+    "explanation": "Juan cumple una misión semejante a la de Elías, preparando al pueblo. No se trata de afirmar que sea literalmente Elías reencarnado."
   },
   {
     "id": "264",
@@ -843,7 +975,9 @@
       "El joven rico"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 19,16-22; Mc 10,17-22",
+    "explanation": "El encuentro con el joven rico se presenta como diálogo narrativo, no como parábola. Jesús lo invita a una libertad que supera el apego a sus posesiones."
   },
   {
     "id": "265",
@@ -855,7 +989,9 @@
       "Ocho"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 1,17",
+    "explanation": "Mateo organiza su genealogía en tres grupos de catorce generaciones. Es una construcción teológica que destaca la relación de Jesús con David y la historia de Israel."
   },
   {
     "id": "266",
@@ -867,7 +1003,9 @@
       "Esteban"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 1,42; 1 Co 1,12",
+    "explanation": "Cefas procede del arameo y significa piedra o roca; Pedro corresponde a su forma griega. Pablo utiliza también ese nombre en sus cartas."
   },
   {
     "id": "311",
@@ -879,7 +1017,9 @@
       "Marcos"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 2,1-12",
+    "explanation": "Mateo presenta a los magos como extranjeros que reconocen al rey recién nacido. La Epifanía celebra la manifestación de Cristo a las naciones."
   },
   {
     "id": "312",
@@ -891,7 +1031,9 @@
       "Que venía a darle cumplimiento"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 5,17-20",
+    "explanation": "Jesús no presenta su enseñanza como destrucción de la Ley, sino como su cumplimiento. El Sermón del Monte desarrolla su sentido profundo."
   },
   {
     "id": "313",
@@ -903,7 +1045,9 @@
       "Del centurión romano"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 11,7-15",
+    "explanation": "Jesús elogia la misión de Juan Bautista y a la vez señala la novedad del Reino. Juan es el mensajero que prepara el camino."
   },
   {
     "id": "314",
@@ -915,7 +1059,9 @@
       "Por la incredulidad de ellos"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 13,53-58; Mc 6,1-6",
+    "explanation": "Los habitantes de su tierra se escandalizan por la familiaridad con Jesús. El episodio invita a reconocer a Dios incluso en lo cercano y cotidiano."
   },
   {
     "id": "315",
@@ -927,7 +1073,9 @@
       "No hizo ninguna indicación especial"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 25,28-30",
+    "explanation": "El señor de la parábola confía bienes a sus servidores. El talento era una gran unidad de valor; la imagen invita a responder responsablemente a los dones recibidos."
   },
   {
     "id": "316",
@@ -939,7 +1087,9 @@
       "En el Sanedrín"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 22,39-46; Mt 26,36",
+    "explanation": "Lucas describe el sudor semejante a gotas de sangre en el monte de los Olivos; Mateo identifica el lugar como Getsemaní. Jesús enfrenta su angustia en oración."
   },
   {
     "id": "321",
@@ -951,7 +1101,9 @@
       "Se lo entregó al que recibió cinco"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 25,14-30",
+    "explanation": "El servidor esconde el talento por miedo a su señor. La parábola cuestiona una actitud paralizada que impide hacer fructificar lo recibido."
   },
   {
     "id": "322",
@@ -963,7 +1115,9 @@
       "El vestido de fiesta"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 25,3-13",
+    "explanation": "El aceite permite que las lámparas sigan encendidas durante la espera. La parábola exhorta a una preparación que no puede improvisarse a último momento."
   },
   {
     "id": "323",
@@ -975,7 +1129,9 @@
       "Convirtió el agua en vino"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 2,1-11",
+    "explanation": "Juan llama a Caná el comienzo de los signos de Jesús. María invita a los servidores a escuchar su palabra, y los discípulos creen en él."
   },
   {
     "id": "324",
@@ -987,7 +1143,9 @@
       "Bernabé"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 1,19-20; 3,17",
+    "explanation": "Santiago y Juan eran hijos de Zebedeo. Ambos dejaron las redes y acompañaron a Jesús en momentos destacados de su ministerio."
   },
   {
     "id": "325",
@@ -999,7 +1157,9 @@
       "Pidiéndole a Jesús que le imponga las manos"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mc 5,25-34",
+    "explanation": "La mujer sufría desde hacía doce años y había gastado sus recursos en tratamientos. Jesús reconoce su fe y restablece públicamente su dignidad."
   },
   {
     "id": "326",
@@ -1011,7 +1171,9 @@
       "Juan"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 1,1-4; Hch 1,1",
+    "explanation": "Lucas dedica tanto el evangelio como Hechos a Teófilo. El prólogo presenta el propósito de ofrecer un relato ordenado y fundamentado."
   },
   {
     "id": "331",
@@ -1023,7 +1185,9 @@
       "Marcos"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Hch 1,15-26",
+    "explanation": "Matías fue elegido entre quienes habían acompañado a Jesús desde el bautismo de Juan hasta la Ascensión. La comunidad buscaba un testigo de su resurrección."
   },
   {
     "id": "332",
@@ -1035,7 +1199,9 @@
       "aumentó la desconfianza mutua"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 23,6-12",
+    "explanation": "Lucas narra que Pilato y Herodes, antes enemistados, se reconciliaron aquel día. Su acercamiento político no impidió la injusticia contra Jesús."
   },
   {
     "id": "333",
@@ -1047,7 +1213,9 @@
       "Un rico llamado Epulón"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 19,16-22",
+    "explanation": "El joven había observado los mandamientos, pero se entristece ante la invitación a desprenderse de sus riquezas. El relato distingue posesión y libertad interior."
   },
   {
     "id": "334",
@@ -1059,7 +1227,9 @@
       "Tengo sed"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 4,3-4; Dt 8,3",
+    "explanation": "Jesús responde citando el Deuteronomio. El alimento material es necesario, pero no agota aquello de lo que vive el ser humano."
   },
   {
     "id": "335",
@@ -1071,7 +1241,9 @@
       "Porque un domingo se fundó la Iglesia"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Hch 20,7; CIC 2174-2176",
+    "explanation": "La comunidad cristiana celebra el primer día de la semana como memorial de la Pascua. No se trata simplemente de trasladar al domingo todas las prescripciones sabáticas."
   },
   {
     "id": "336",
@@ -1083,7 +1255,9 @@
       "Hacía muchos milagros"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 1,1-18; CIC 441-445.465",
+    "explanation": "Jesús es Hijo por naturaleza, no por adopción. El Credo niceno afirma que es engendrado, no creado, y de la misma naturaleza que el Padre."
   },
   {
     "id": "341",
@@ -1095,7 +1269,9 @@
       "Pedro"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 13,6-15",
+    "explanation": "Pedro se resiste a aceptar que el Maestro lave sus pies. Jesús convierte el gesto en modelo de servicio mutuo y participación en su vida."
   },
   {
     "id": "342",
@@ -1107,7 +1283,9 @@
       "Le rompieron los huesos"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Jn 19,31-37",
+    "explanation": "Los soldados encontraron a Jesús ya muerto y no le quebraron las piernas. Juan relaciona el hecho con las Escrituras y narra la herida del costado."
   },
   {
     "id": "343",
@@ -1119,7 +1297,9 @@
       "Porque estaba vestido de forma distinta"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 26,47-50; Mc 14,43-46",
+    "explanation": "El beso de Judas sirve como señal para identificar a Jesús en los sinópticos. Juan presenta el arresto de otra manera: Jesús mismo se da a conocer."
   },
   {
     "id": "344",
@@ -1131,7 +1311,9 @@
       "Son las cartas apostólicas"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "CIC 120; Dei Verbum 8",
+    "explanation": "El canon es la lista de libros reconocidos como Escritura inspirada. La Iglesia lo discernió en su tradición viva a través de un proceso histórico."
   },
   {
     "id": "345",
@@ -1143,7 +1325,9 @@
       "Andrés"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 14,22-33",
+    "explanation": "Pedro comienza a caminar hacia Jesús, pero tiene miedo y se hunde. Su oración de auxilio muestra la relación entre fe y confianza."
   },
   {
     "id": "346",
@@ -1155,7 +1339,9 @@
       "Recaudador de impuestos"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mc 1,19-20",
+    "explanation": "Juan trabajaba con su hermano Santiago y su padre Zebedeo. Jesús los llama en medio de su actividad habitual, no fuera de la vida cotidiana."
   },
   {
     "id": "351",
@@ -1167,7 +1353,9 @@
       "flagelarlo"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Lc 23,6-12",
+    "explanation": "Al saber que Jesús era galileo, Pilato lo remitió a Herodes Antipas, que estaba en Jerusalén. Este episodio es propio del relato lucano."
   },
   {
     "id": "352",
@@ -1193,7 +1381,9 @@
       "Al entrar en la casa de estos"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Lc 24,28-35",
+    "explanation": "Los discípulos reconocen a Jesús en la fracción del pan y regresan a Jerusalén. La Iglesia ve en el relato resonancias de la celebración eucarística."
   },
   {
     "id": "354",
@@ -1205,7 +1395,9 @@
       "En el río Jordán"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 1,4-9; Mt 3,5-6",
+    "explanation": "Juan bautizaba en el Jordán como signo de conversión. Su bautismo preparaba la venida del que bautizaría con Espíritu Santo."
   },
   {
     "id": "355",
@@ -1217,7 +1409,9 @@
       "Elías"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mt 16,13-16; Mt 17,1-8",
+    "explanation": "Elías es un profeta distinto de Jesús. Algunos contemporáneos lo identificaban con él, pero Pedro confiesa que Jesús es el Mesías."
   },
   {
     "id": "356",
@@ -1229,7 +1423,9 @@
       "Andrés, Pedro y Santiago"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Mt 17,1-8; CIC 554-556",
+    "explanation": "Pedro, Santiago y Juan contemplan la gloria de Jesús. La Transfiguración anticipa la resurrección y prepara a los discípulos para afrontar la Pasión."
   },
   {
     "id": "361",
@@ -1241,7 +1437,9 @@
       "Porque así lo afirmó el Concilio de Trento"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "reference": "Jn 20,21-23; CIC 1441-1442.1461",
+    "explanation": "Cristo es quien perdona los pecados. El sacerdote ejerce un ministerio recibido de la Iglesia; su propia fragilidad no lo convierte en fuente del perdón."
   },
   {
     "id": "362",
@@ -1253,7 +1451,9 @@
       "Satanás no se atrevió a tentarlo"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Mt 4,1-11; Lc 4,1-13",
+    "explanation": "Mateo y Lucas narran tres tentaciones concretas, en diferente orden. Marcos resume el período sin enumerarlas."
   },
   {
     "id": "363",
@@ -1265,7 +1465,9 @@
       "el tiempo entre Pascua y Pentecostés"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Mt 4,1-2; Dt 8,2; CIC 540",
+    "explanation": "Los cuarenta días evocan los cuarenta años de Israel en el desierto. La Cuaresma invita a participar en la victoria de Cristo sobre la tentación."
   },
   {
     "id": "364",
@@ -1277,7 +1479,9 @@
       "La hemorroísa"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "reference": "Mc 5,25-34",
+    "explanation": "Hemorroísa designa su condición de padecer hemorragias, no su nombre. Los evangelios no identifican nominalmente a esta mujer."
   },
   {
     "id": "365",
@@ -1289,7 +1493,9 @@
       "Salomé"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "reference": "Tradición del viacrucis, sexta estación",
+    "explanation": "Verónica pertenece a la tradición devocional de la Pasión; el episodio de limpiar el rostro de Jesús no aparece en los evangelios canónicos."
   },
   {
     "id": "366",
@@ -1301,7 +1507,9 @@
       "Rufo"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "reference": "Hch 9,1-19; Gál 1,13-16",
+    "explanation": "Saulo se encuentra con Cristo resucitado mientras persigue a sus discípulos. Su conversión lo transforma en anunciador del Evangelio a las naciones."
   },
   {
     "id": "411",
