@@ -7,3 +7,11 @@
 - 165: Hijo Pródigo → Padre Misericordioso; 215: reformulación de enunciado y opciones sobre transmisión bíblica.
 - A28: QBase dice «No es uno de los profetas»; Word agrega «mayores». Clave A (Ezequías) en ambos. En la formulación nueva, B (Oseas) tampoco es profeta mayor; requiere revisión editorial. Se conserva sin cambio hasta decisión del autor.
 - 112: errata «Magdalenab» en Word frente a «Magdalena» en QBase. Se conserva el banco sin cambios en este commit.
+
+## Correcciones aprobadas para la beta 0.4.0
+
+- 646: se conserva la respuesta correcta y se sustituye el distractor C duplicado por «Cinco panes y tres peces»; se corrige el enunciado.
+- A28: se recupera «No es uno de los profetas», sin cambiar opciones.
+- 112: se elimina la errata en «María Magdalena».
+- 352: se conserva la primera versión; no se incorpora la duplicada ni se cambia el distractor Natanael.
+- Se mantiene el total de 258 preguntas y sus claves originales. En pantalla se barajan las opciones por pregunta, conservando los índices originales para validar y descartar.

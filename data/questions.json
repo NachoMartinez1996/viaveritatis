@@ -17,7 +17,7 @@
     "options": [
       "A Pedro",
       "A Juan",
-      "A María Magdalenab",
+      "A María Magdalena",
       "A Pablo"
     ],
     "mode": null,
@@ -2437,11 +2437,11 @@
   },
   {
     "id": "646",
-    "text": "¿Cuánto panes y peces había cuando Jesús hizo la 1ª multiplicación de ellos?",
+    "text": "¿Cuántos panes y peces había cuando Jesús hizo la primera multiplicación de ellos?",
     "options": [
       "Siete panes y dos peces",
       "Cinco panes y cinco peces",
-      "Siete panes y dos peces",
+      "Cinco panes y tres peces",
       "Cinco panes y dos peces"
     ],
     "mode": null,
@@ -2917,7 +2917,7 @@
   },
   {
     "id": "A28",
-    "text": "No es uno de los profetas mayores",
+    "text": "No es uno de los profetas",
     "options": [
       "Ezequías",
       "Oseas",
