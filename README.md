@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.9.6 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.9.7 para 2 a 6 jugadores locales.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -28,3 +28,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.9.6 para 2 a 6 jugadores l
 - v0.9.5: Generosidad Compartida admite como destinatarios a quienes ya llegaron al Cielo; se resuelve el turno extra antes del cierre de ronda y se mantiene la posibilidad de victoria compartida. Si ningún otro jugador puede aceptar un comodín por el límite de dos copias, se concede el turno extra sin transferencia y se muestra un aviso (criterio provisional). Si no se poseen comodines, se mantiene la recompensa original sin turno extra.
 
 - v0.9.6: preguntas del anexo seleccionadas uniformemente entre las no utilizadas en la partida; el dado mantiene sus seis caras equiprobables. Se elimina el encabezado redundante de acierto/error y se indica el desplazamiento real debajo de la opción seleccionada (o de la correcta si no se respondió), con identificación textual accesible y nombres en caso de transferencia. El desplazamiento de Providencia se resuelve por separado. Los resultados guardados antes de esta versión conservan el resumen anterior en formato compacto.
+
+- v0.9.7: compartir la aplicación desde el inicio con QR local, enlace canónico copiable y menú nativo cuando esté disponible. El QR queda en caché. No se habilitan salas online ni se configura Firebase; las partidas siguen siendo locales.

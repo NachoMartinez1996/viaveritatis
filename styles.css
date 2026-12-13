@@ -129,3 +129,6 @@ button:active:not(:disabled){transform:scale(.98)}
 @media(max-width:480px){.card-gallery{grid-template-columns:1fr}.game-dialog .dialog-card-image{max-height:57dvh}}
 
 .review-option .review-movement{font-weight:650;margin-top:.35rem;font-size:.86rem}.legacy-result{margin:.65rem 0}
+
+/* Compartir la aplicación, también instalada y sin servicios externos. */
+body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;font-size:.9rem}#shareSection h2{font-size:1rem}#shareSection p{margin:.4rem 0 .7rem}.share-dialog .share-qr{display:block;width:min(100%,230px);height:auto;aspect-ratio:1;margin:.6rem auto 1rem;border-radius:8px;background:white}.share-dialog label{display:block;font-size:.82rem;font-weight:650;margin:.5rem 0}.share-dialog input{width:100%;min-width:0;padding:.65rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:.85rem}.share-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}.share-actions button{flex:1;min-height:44px}#shareStatus{font-size:.85rem;margin:.5rem 0 0}#shareStatus:empty{display:none}
