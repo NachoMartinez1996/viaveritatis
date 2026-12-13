@@ -1,0 +1,3098 @@
+[
+  {
+    "id": "111",
+    "text": "Al regresar de Egipto, ¿a qué ciudad se dirigieron Jesús, José y María?",
+    "options": [
+      "Cafarnaúm",
+      "Betania",
+      "Jerusalén",
+      "Nazaret"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "112",
+    "text": "¿A quién le da Jesús las llaves de la Iglesia?",
+    "options": [
+      "A Pedro",
+      "A Juan",
+      "A María Magdalenab",
+      "A Pablo"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "113",
+    "text": "¿Qué hicieron los Magos venidos de Oriente después de adorar al Niño Jesús?",
+    "options": [
+      "Regresaron donde Herodes",
+      "Regresaron a su tierra por otro camino",
+      "Regresaron a su tierra por el mismo camino",
+      "Partieron hacia Egipto"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "114",
+    "text": "De los siguientes, ¿cuál no fue un regalo de los Magos de Oriente al Niño Jesús?",
+    "options": [
+      "Oro",
+      "Incienso",
+      "Plata",
+      "Mirra"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "115",
+    "text": "¿Cuál no es un Evangelista?",
+    "options": [
+      "Santiago",
+      "Marcos",
+      "Mateo",
+      "Lucas"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "116",
+    "text": "¿Quién fundó la Iglesia Católica?",
+    "options": [
+      "San Pedro",
+      "Cristo",
+      "Constantino, el Emperador",
+      "San Pedro y San Pablo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "121",
+    "text": "En la parábola del Fariseo y del Publicano, ¿quién volvió justificado a su casa?",
+    "options": [
+      "El Publicano",
+      "El Fariseo",
+      "Ambos",
+      "Ninguno"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "122",
+    "text": "¿Quién no fue uno de los apóstoles?",
+    "options": [
+      "Andrés",
+      "Simón",
+      "Juan",
+      "Marcos"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "123",
+    "text": "¿Dónde vivían Lázaro, Marta y María?",
+    "options": [
+      "En Jerusalén",
+      "En Belén",
+      "En Betania",
+      "En Galilea"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "124",
+    "text": "¿Cuál es el séptimo mandamiento de la Ley de Dios?",
+    "options": [
+      "No levantarás falsos testimonios ni mentirás",
+      "No cometerás actos impuros",
+      "No consentirás pensamientos ni deseos impuros",
+      "No hurtarás"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "125",
+    "text": "¿Qué oficio tenía San José?",
+    "options": [
+      "Albañil",
+      "Panadero",
+      "Carpintero",
+      "Comerciante"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "126",
+    "text": "¿Cuál es el sexto mandamiento de la Ley de Dios?",
+    "options": [
+      "No codiciarás los bienes ajenos",
+      "No cometerás actos impuros",
+      "No consentirás pensamientos ni deseos impuros",
+      "No levantarás falsos testimonios ni mentirás"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "131",
+    "text": "¿Qué es la Revelación?",
+    "options": [
+      "La Buena Noticia",
+      "Dios que habla a los hombres",
+      "Datos sobre Dios conocidos sólo por unos elegidos",
+      "Una imagen que es revelada"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "132",
+    "text": "¿Quién escribió la Biblia?",
+    "options": [
+      "Autores inspirados por el Espíritu Santo",
+      "Los Evangelistas y los Apóstoles",
+      "Los Profetas",
+      "Una escuela de sabios"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "133",
+    "text": "¿Qué es la Biblia?",
+    "options": [
+      "Libros que contienen la palabra de Dios escrita",
+      "Libros que narran la vida de Jesús",
+      "Libros de los santos apóstoles",
+      "Los Evangelios y los escritos de los profetas"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "134",
+    "text": "San Juan Bautista era…",
+    "options": [
+      "uno de los Evangelistas",
+      "uno de los Apóstoles",
+      "uno de los Discípulos de Jesús",
+      "el último Profeta"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "135",
+    "text": "Jesús vivió la mayor parte de su vida en…",
+    "options": [
+      "Belén",
+      "Jerusalén",
+      "Samaria",
+      "Nazaret"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "136",
+    "text": "¿Cuál es el noveno mandamiento de la Ley de Dios?",
+    "options": [
+      "No codiciarás los bienes ajenos",
+      "No hurtarás",
+      "No consentirás pensamientos ni deseos impuros",
+      "No levantarás falsos testimonios ni mentirás"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "141",
+    "text": "¿Qué edad tenía Jesús cuando se perdió y fue hallado en el Templo?",
+    "options": [
+      "Diez",
+      "Catorce",
+      "Doce",
+      "Dieciséis"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "142",
+    "text": "¿Quiénes fueron los primeros que adoraron a Jesús cuando nació?",
+    "options": [
+      "Unos pastores",
+      "Los reyes magos",
+      "Sus parientes",
+      "Las autoridades de Belén"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "143",
+    "text": "No es uno de los doce Apóstoles",
+    "options": [
+      "Mateo",
+      "Felipe",
+      "Simón el Celotes",
+      "Lucas"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "144",
+    "text": "¿A qué apóstol le encargo Jesús el cuidado de su Santísima Madre?",
+    "options": [
+      "Pedro",
+      "Santiago",
+      "Juan",
+      "Felipe"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "145",
+    "text": "¿Qué significa la Encarnación?",
+    "options": [
+      "La Redención de la Humanidad",
+      "La Inmaculada Concepción",
+      "Dios se hace hombre",
+      "Dios nos perdona"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "146",
+    "text": "¿Qué profesión tenía San Pedro?",
+    "options": [
+      "Era pescador",
+      "Era albañil",
+      "Era recaudador de impuestos",
+      "Era maestro"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "151",
+    "text": "Octavo Mandamiento de la Ley de Dios",
+    "options": [
+      "No levantarás falsos testimonios ni mentirás",
+      "No hurtarás",
+      "No consentirás pensamientos ni deseos impuros",
+      "No cometerás actos impuros"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "152",
+    "text": "¿Cuál es el décimo mandamiento de la Ley de Dios?",
+    "options": [
+      "No codiciarás los bienes ajenos",
+      "No desearás la mujer de tu prójimo",
+      "No consentirás pensamientos ni deseos impuros",
+      "No levantarás falsos testimonios ni mentirás"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "153",
+    "text": "¿Hacia dónde iban dos discípulos cuando Jesús se les aparece y les explica las escrituras?",
+    "options": [
+      "Hacia Emaús",
+      "Hacia Galilea",
+      "Hacia Nazaret",
+      "Hacia Jerusalén"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "154",
+    "text": "¿Qué día de la semana resucitó Jesús?",
+    "options": [
+      "Domingo",
+      "Jueves",
+      "Viernes",
+      "Sábado"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "155",
+    "text": "¿Cómo reaccionó el hermano del hijo pródigo cuando regresó a la casa de su padre?",
+    "options": [
+      "Se alegró del regreso de su hermano",
+      "Se molestó mucho y no quiso entrar a la fiesta",
+      "Se puso a trabajar",
+      "Se puso a discutir con su hermano"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "156",
+    "text": "¿Qué oración nos enseñó Jesús personalmente?",
+    "options": [
+      "El Avemaría",
+      "El Padrenuestro",
+      "El Credo",
+      "El Gloria"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "161",
+    "text": "San Pedro, el primer Papa, fue obispo de…",
+    "options": [
+      "Belén",
+      "Jerusalén",
+      "Roma",
+      "Corinto"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "162",
+    "text": "¿Por qué el Hijo de Dios se hizo hombre?",
+    "options": [
+      "Para enseñarnos su doctrina",
+      "Para reconciliarnos a los hombres con Dios",
+      "Para cumplir unas profecías",
+      "Porque quería ser nuestro modelo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "163",
+    "text": "¿Dónde nació Jesús?",
+    "options": [
+      "Nazaret",
+      "Galilea",
+      "Jerusalén",
+      "Belén"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "164",
+    "text": "¿Qué sacramento instituyó Jesús durante la Última Cena?",
+    "options": [
+      "El Bautismo",
+      "La Confirmación",
+      "La Eucaristía",
+      "La Confesión"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "165",
+    "text": "¿En qué parábola un personaje llega a cuidar cerdos y sufrir hambre?",
+    "options": [
+      "La del Padre Misericordioso",
+      "La del Buen Samaritano",
+      "La del Pobre Lázaro",
+      "La de los Talentos"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "166",
+    "text": "¿Qué apóstol traicionó a Jesús?",
+    "options": [
+      "Juan",
+      "Santiago",
+      "Judas",
+      "Pedro"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "211",
+    "text": "¿Qué apóstol negó tres veces a Jesús?",
+    "options": [
+      "Juan",
+      "Pedro",
+      "Judas",
+      "Santiago"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "212",
+    "text": "¿Quién era el apóstol más joven?",
+    "options": [
+      "Judas",
+      "Juan",
+      "Felipe",
+      "Santiago"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "213",
+    "text": "¿Cuántos son los Evangelistas?",
+    "options": [
+      "Seis",
+      "Cuatro",
+      "Tres",
+      "Cinco"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "214",
+    "text": "Segundo Mandamiento de la Ley de Dios",
+    "options": [
+      "No tomarás el nombre de Dios en vano",
+      "Santificarás las fiestas",
+      "Honrarás a tu padre y a tu madre",
+      "No hurtarás"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "215",
+    "text": "¿Cómo nos ha llegado el texto de la Biblia hasta hoy?",
+    "options": [
+      "Por revelación directa a cada generación",
+      "Solo por transmisión oral",
+      "Gracias a los manuscritos originales conservados",
+      "A través de copias manuscritas y tradición de la Iglesia"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "216",
+    "text": "¿Qué significan las iniciales INRI, colocadas en la cruz de Jesús?",
+    "options": [
+      "Aquí yace Dios",
+      "Jesús Nazareno, Rey de los Judíos",
+      "Jesús quiso ser como Dios",
+      "Aquí murió Jesús Nazareno"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "221",
+    "text": "¿A qué delincuente soltó Poncio Pilato en vez de soltar a Jesús?",
+    "options": [
+      "Dimas",
+      "Barrabás",
+      "Bartolomé",
+      "Gestas"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "222",
+    "text": "¿Qué hicieron los soldados con la túnica de Jesús?",
+    "options": [
+      "La dividieron en partes",
+      "Se la dieron a la Virgen María",
+      "La desecharon",
+      "La sortearon"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "223",
+    "text": "¿Cuáles partes tiene la Biblia?",
+    "options": [
+      "No tiene ninguna división",
+      "Libros Históricos y Sapienciales",
+      "Antiguo y Nuevo Testamento",
+      "Cuatro Evangelios y demás libros"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "224",
+    "text": "¿Junto a cuántos ladrones crucificaron a Jesús?",
+    "options": [
+      "Uno",
+      "Tres",
+      "Ninguno",
+      "Dos"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "225",
+    "text": "¿Cuál es el tercer mandamiento de la Ley de Dios?",
+    "options": [
+      "Santificar las fiestas",
+      "Oír Misa entera domingos y fiestas de guardar",
+      "No tomarás el nombre de Dios en vano",
+      "Honrarás a tu padre y a tu madre"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "226",
+    "text": "¿Qué día de la semana murió Jesús?",
+    "options": [
+      "Domingo",
+      "Viernes",
+      "Jueves",
+      "Sábado"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "231",
+    "text": "¿Quién fue el primer Papa?",
+    "options": [
+      "Juan",
+      "Pablo",
+      "Santiago",
+      "Pedro"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "232",
+    "text": "¿En qué ciudad murió Jesús?",
+    "options": [
+      "En Belén",
+      "En Nazaret",
+      "En Jerusalén",
+      "En Betania"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "233",
+    "text": "¿Quién autorizó que crucificaran a Jesús?",
+    "options": [
+      "Anás",
+      "Caifás",
+      "Herodes",
+      "Poncio Pilato"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "234",
+    "text": "¿Quién escribió los Evangelios?",
+    "options": [
+      "Algunos Apóstoles y discípulos de Jesús",
+      "Unos historiadores",
+      "San Pedro y San Pablo",
+      "Jesús"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "235",
+    "text": "¿A qué país huyó la Sagrada Familia cuando los perseguía Herodes?",
+    "options": [
+      "Líbano",
+      "Etiopía",
+      "Siria",
+      "Egipto"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "236",
+    "text": "Quinto Mandamiento de la Ley de Dios",
+    "options": [
+      "No hurtarás",
+      "No matarás",
+      "No levantarás falsos testimonios ni mentirás",
+      "No cometerás actos impuros"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "241",
+    "text": "¿Cuál es el cuarto mandamiento de la Ley de Dios?",
+    "options": [
+      "Honrarás a tu padre y a tu madre",
+      "No matarás",
+      "Santificar las fiestas",
+      "No levantarás falsos testimonios ni mentirás"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "242",
+    "text": "¿Cómo se llamaba el Procurador romano en tiempos de Jesús?",
+    "options": [
+      "Anás",
+      "Caifás",
+      "Zacarías",
+      "Pilato"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "243",
+    "text": "¿Qué le sucedió a Lázaro de Betania?",
+    "options": [
+      "Estuvo muy enfermo, pero Jesús lo curó",
+      "Resucitó cuando murió Jesús",
+      "Estaba ya en el sepulcro, pero Jesús lo resucitó",
+      "Murió y Jesús consoló a sus hermanas"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "244",
+    "text": "¿Cómo se llamaba el Arcángel que le anunció a la Virgen María que iba a concebir a Jesús?",
+    "options": [
+      "Rafael",
+      "Miguel",
+      "Azrael",
+      "Gabriel"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "245",
+    "text": "¿Por qué Jesús maldijo a la higuera?",
+    "options": [
+      "Porque no tenía hojas",
+      "Porque no daba fruto",
+      "Porque fue plantada en un lugar santo",
+      "Porque no era tiempo de higos"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "246",
+    "text": "¿Cuál es el primer mandamiento de la Ley de Dios?",
+    "options": [
+      "No tomarás el nombre de Dios en vano",
+      "Santificar las fiestas",
+      "Amarás a Dios sobre todas las cosas",
+      "Oír Misa entera domingos y fiestas de guardar"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "251",
+    "text": "¿Cuál de los siguientes no es un Evangelista?",
+    "options": [
+      "Mateo",
+      "Marcos",
+      "Judas",
+      "Lucas"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "252",
+    "text": "¿En qué lugar autoriza Jesús a que los demonios se metan en unos cerdos?",
+    "options": [
+      "Betania",
+      "Gerasa",
+      "Cafarnaúm",
+      "Tiro"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "253",
+    "text": "En la parábola de las vírgenes necias y las prudentes, ¿cuántas vírgenes necias había?",
+    "options": [
+      "Diez",
+      "Tres",
+      "Cuatro",
+      "Cinco"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "254",
+    "text": "En un cumpleaños de Herodes, la hija de Herodías salió a bailar, y tanto gustó a Herodes, que juró darle lo que pidiese. ¿Qué le pidió ella?",
+    "options": [
+      "La cabeza de San Juan Bautista",
+      "Que meta en la cárcel a San Juan Bautista",
+      "Que se case con su madre",
+      "Que arreste a Jesús"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "255",
+    "text": "¿Qué Evangelista narra la escena de Jesús con la profetisa Ana?",
+    "options": [
+      "Mateo",
+      "Lucas",
+      "Marcos",
+      "Juan"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "256",
+    "text": "¿Quién le dijo a Jesús: \"Si quieres, puedes limpiarme\"?",
+    "options": [
+      "Un leproso",
+      "Un paralítico pecador",
+      "El ciego Bartimeo",
+      "La mujer hemorroísa"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "261",
+    "text": "¿Qué evangelista sostiene que no todo lo que dijo Jesús se encuentra en los Evangelios?",
+    "options": [
+      "Juan",
+      "Lucas",
+      "Marcos",
+      "Mateo"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "262",
+    "text": "¿Qué señaló Jesús sobre el ayuno?",
+    "options": [
+      "Que al hacerlo, nadie lo notara",
+      "Que no lo debíamos hacer",
+      "Que lo hiciéramos muchas veces",
+      "Que la gente notara nuestro ayuno"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "263",
+    "text": "¿A quién se refiere Jesús al decir que ese era el Elías que tenía que venir?",
+    "options": [
+      "San José",
+      "Jeremías",
+      "San Juan Bautista",
+      "Zacarías"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "264",
+    "text": "De los siguientes episodios evangélicos, ¿cuál no es una parábola?",
+    "options": [
+      "Los talentos",
+      "La oveja perdida",
+      "El sembrador",
+      "El joven rico"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "265",
+    "text": "Según San Mateo, ¿cuántas generaciones hubo desde la deportación a Babilonia y Cristo?",
+    "options": [
+      "Diez",
+      "Doce",
+      "Catorce",
+      "Ocho"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "266",
+    "text": "¿Con qué otro nombre se le llama a San Pedro en el Nuevo Testamento?",
+    "options": [
+      "Saulo",
+      "Cefas",
+      "Cedro",
+      "Esteban"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "311",
+    "text": "¿Qué Evangelista narra la llegada de unos magos de Oriente para adorar al Niño Jesús?",
+    "options": [
+      "Mateo",
+      "Lucas",
+      "Juan",
+      "Marcos"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "312",
+    "text": "Al iniciar su predicación pública, ¿qué sentenció Jesús sobre la Ley y los Profetas?",
+    "options": [
+      "Que venía a abolirla",
+      "Que venía a cambiarla",
+      "Que se trataba de una ley muerta",
+      "Que venía a darle cumplimiento"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "313",
+    "text": "¿Sobre quién habla Jesús al decir: «no ha surgido entre los hijos de mujer nadie mayor»?",
+    "options": [
+      "De San José",
+      "De San Juan Bautista",
+      "De San Juan Evangelista",
+      "Del centurión romano"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "314",
+    "text": "¿Por qué no hizo Jesús muchos milagros en su pueblo?",
+    "options": [
+      "Porque no tenía poder para hacerlos",
+      "Porque no hacía falta",
+      "Porque nadie se los pidió",
+      "Por la incredulidad de ellos"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "315",
+    "text": "¿Qué ordenó hacer el rey con el talento del que sólo había recibido uno?",
+    "options": [
+      "Que se lo devolvieran",
+      "Que se lo dieran al que tenía cinco",
+      "Que se lo dieran al que tenía diez",
+      "No hizo ninguna indicación especial"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "316",
+    "text": "¿En qué lugar sudó Jesús sangre?",
+    "options": [
+      "En el Gólgota",
+      "En el Cenáculo",
+      "En Getsemaní",
+      "En el Sanedrín"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "321",
+    "text": "En la parábola de los talentos, ¿qué hizo el que recibió sólo uno?",
+    "options": [
+      "Lo malgastó",
+      "Lo enterró para esconderlo",
+      "Lo trabajó y ganó otro",
+      "Se lo entregó al que recibió cinco"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "322",
+    "text": "¿Qué se olvidaron llevar las vírgenes necias en la parábola de las vírgenes necias y de las prudentes?",
+    "options": [
+      "Aceite",
+      "Sal",
+      "Sus lámparas",
+      "El vestido de fiesta"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "323",
+    "text": "¿Cuál fue el primer milagro de Jesús?",
+    "options": [
+      "Devolvió la vista al ciego Bartimeo",
+      "Resucitó a Lázaro",
+      "Caminó sobre las aguas",
+      "Convirtió el agua en vino"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "324",
+    "text": "¿Qué apóstol era hermano de San Juan?",
+    "options": [
+      "Santiago",
+      "Andrés",
+      "Mateo",
+      "Bernabé"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "325",
+    "text": "¿Cómo pensaba curarse la mujer hemorroísa?",
+    "options": [
+      "Pidiéndole a Jesús que ordene su curación",
+      "Tan solo tocándole el borde de su vestidura",
+      "Suplicándole de rodillas su curación",
+      "Pidiéndole a Jesús que le imponga las manos"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "326",
+    "text": "¿Qué Evangelista dedica su Evangelio a Teófilo?",
+    "options": [
+      "Mateo",
+      "Marcos",
+      "Lucas",
+      "Juan"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "331",
+    "text": "¿Quién sucedió a Judas como Apóstol?",
+    "options": [
+      "Bernabé",
+      "Pablo",
+      "Matías",
+      "Marcos"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "332",
+    "text": "El día que murió Jesús, ¿qué ocurrió entre Pilato y Herodes?",
+    "options": [
+      "se enemistaron mucho",
+      "se hicieron amigos",
+      "se intercambiaron prisioneros",
+      "aumentó la desconfianza mutua"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "333",
+    "text": "¿Quién se fue triste cuando Jesús le pidió que vendiera todo, se lo diera a los pobres y lo siguiera?",
+    "options": [
+      "Un centurión romano",
+      "Un joven",
+      "Un rico llamado Zaqueo",
+      "Un rico llamado Epulón"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "334",
+    "text": "¿Qué respondió Jesús cuando Satanás le dijo que convirtiera una piedra en pan?",
+    "options": [
+      "Apártate de mí, Satanás",
+      "No sólo de pan vive el hombre",
+      "Tengo otro alimento",
+      "Tengo sed"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "335",
+    "text": "¿Por qué el día de descanso de los cristianos es el domingo?",
+    "options": [
+      "Porque ese día resucitó Jesús",
+      "Porque Dios descansó en la Creación ese día",
+      "Porque Jesús fue crucificado ese día",
+      "Porque un domingo se fundó la Iglesia"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "336",
+    "text": "¿Por qué decimos que Jesús es el Hijo de Dios?",
+    "options": [
+      "Quería mucho a su Padre Dios",
+      "Fue engendrado por Dios Padre y comparte su naturaleza",
+      "Todos somos hijos de Dios",
+      "Hacía muchos milagros"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "341",
+    "text": "¿Qué apóstol no quería que Jesús le lavase los pies?",
+    "options": [
+      "Santiago",
+      "Judas Iscariote",
+      "Juan",
+      "Pedro"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "342",
+    "text": "¿Qué no hicieron los soldados con Jesús?",
+    "options": [
+      "Le dieron a beber vinagre",
+      "Se dividieron sus vestidos",
+      "Lo atravesaron con una lanza",
+      "Le rompieron los huesos"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "343",
+    "text": "¿Cómo reconocieron los guardias a Jesús en el huerto de los olivos?",
+    "options": [
+      "Judas lo señaló entre el grupo de gente",
+      "Jesús estaba solo, separado del resto",
+      "Judas le dio un beso",
+      "Porque estaba vestido de forma distinta"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "344",
+    "text": "¿Qué es el \"canon\" de la Biblia?",
+    "options": [
+      "Elenco completo de libros de la Biblia",
+      "El núcleo principal del mensaje de la Biblia",
+      "Son los libros aprobados del Nuevo Testamento",
+      "Son las cartas apostólicas"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "345",
+    "text": "¿A qué apóstol le dijo Jesús que caminara sobre el agua?",
+    "options": [
+      "Pedro",
+      "Santiago",
+      "Juan",
+      "Andrés"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "346",
+    "text": "¿Qué profesión tenía San Juan Evangelista antes de ser apóstol?",
+    "options": [
+      "Pescador",
+      "Carpintero",
+      "Soldado",
+      "Recaudador de impuestos"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "351",
+    "text": "Pilato, viendo que Jesús era Galileo, decidió…",
+    "options": [
+      "enviárselo a Caifás",
+      "enviárselo a Anás",
+      "enviárselo a Herodes",
+      "flagelarlo"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "352",
+    "text": "¿Quién ayudó a cargar la cruz de Jesús?",
+    "options": [
+      "José de Arimatea",
+      "Nicodemo",
+      "Natanael",
+      "Simón de Cirene"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "353",
+    "text": "¿Cuándo reconocieron a Jesús los discípulos de Emaús?",
+    "options": [
+      "Cuando les explicó las escrituras",
+      "Cuando partió el pan",
+      "Cuando les dijo que era Él",
+      "Al entrar en la casa de estos"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "354",
+    "text": "¿Dónde bautizaba San Juan Bautista?",
+    "options": [
+      "En el Mar de Galilea",
+      "En el río Éufrates",
+      "En el Tiberíades",
+      "En el río Jordán"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "355",
+    "text": "De los nombres siguientes, ¿cuál no corresponde a Jesús?",
+    "options": [
+      "Emmanuel",
+      "Mesías",
+      "Cristo",
+      "Elías"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "356",
+    "text": "¿Qué apóstoles presenciaron la Transfiguración del Señor?",
+    "options": [
+      "Pedro y Juan",
+      "Pedro, Santiago y Juan",
+      "Pedro, Andrés y Juan",
+      "Andrés, Pedro y Santiago"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "361",
+    "text": "¿Por qué me tengo que confesar delante de un hombre quizás tan pecador como yo?",
+    "options": [
+      "Porque lo manda la Iglesia",
+      "Porque Jesús dio ese poder a los apóstoles",
+      "Porque convenía a los sacerdotes",
+      "Porque así lo afirmó el Concilio de Trento"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "362",
+    "text": "¿Cuántas veces fue “tentado” Jesús en el desierto por Satanás?",
+    "options": [
+      "Una",
+      "Cinco",
+      "Tres",
+      "Satanás no se atrevió a tentarlo"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "363",
+    "text": "¿Cuánto tiempo ayunó Jesús en el desierto después de que fue bautizado?",
+    "options": [
+      "40 días y 40 noches",
+      "7 semanas",
+      "3 días",
+      "el tiempo entre Pascua y Pentecostés"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "364",
+    "text": "¿Cómo es llamada la mujer que se curó tocando el manto de Jesús?",
+    "options": [
+      "María Magdalena",
+      "La viuda de Naím",
+      "Raquel",
+      "La hemorroísa"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "365",
+    "text": "¿Cómo llama la Tradición a la mujer que limpió el rostro de Jesús durante la Pasión?",
+    "options": [
+      "Verónica",
+      "María Magdalena",
+      "Isabel",
+      "Salomé"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "366",
+    "text": "¿Quién fue el perseguidor de la Iglesia que se convirtió camino a Damasco?",
+    "options": [
+      "Festo",
+      "Caifás",
+      "Pablo",
+      "Rufo"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "411",
+    "text": "¿Qué apóstoles acompañaron a Jesús de cerca en el huerto de Getsemaní?",
+    "options": [
+      "Pedro, Juan y Andrés",
+      "Pedro, Santiago y Juan",
+      "Juan, Santiago y Tadeo",
+      "Juan, Santiago y Andrés"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "412",
+    "text": "En la Parábola del trigo y la cizaña, ¿qué ordena el dueño del campo?",
+    "options": [
+      "Que arranquen inmediatamente la cizaña",
+      "Que siembren más trigo para combatir la cizaña",
+      "Que siembren cizaña en los campos del enemigo",
+      "Que dejen crecer a la cizaña y al trigo hasta la siega"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "413",
+    "text": "¿Qué significa Calvario?",
+    "options": [
+      "Lugar de las calaveras",
+      "Montaña alta",
+      "Lugar de sacrificio",
+      "Lugar de muerte"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "414",
+    "text": "¿Cuál fue una de las promesas que le hizo Zaqueo al Señor?",
+    "options": [
+      "Dar todos sus bienes a los pobres",
+      "Dar la mitad de sus bienes a los pobres",
+      "Devolver el doble de lo que había defraudado",
+      "Vender todo, darlo a los pobres y seguirlo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "415",
+    "text": "En la Transfiguración del Señor, ¿quiénes se aparecieron?",
+    "options": [
+      "Abraham y Elías",
+      "Moisés y David",
+      "Moisés y Elías",
+      "Abraham y Moisés"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "416",
+    "text": "¿Qué apóstol era recaudador de impuestos?",
+    "options": [
+      "Pablo",
+      "Santiago",
+      "Mateo",
+      "Tadeo"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "421",
+    "text": "¿A quién le dijo Jesús: «¡Apártate de mí, Satanás!, pues eres para mí escándalo, porque no gustas las cosas de Dios, sino las de los hombres»?",
+    "options": [
+      "A Pedro",
+      "A Judas Iscariote",
+      "A Judas Tadeo",
+      "A Juan"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "422",
+    "text": "¿Qué es la Sagrada Tradición?",
+    "options": [
+      "Creencias religiosas que se originaron en la Iglesia del I siglo",
+      "El Nuevo Testamento transmitido oralmente",
+      "Mensaje de Cristo, transmitido por los Apóstoles a la Iglesia",
+      "Escritos de los Santos Padres, especialmente del I siglo"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "423",
+    "text": "¿A quién le dijo Jesús que había que perdonar «hasta setenta veces siete»?",
+    "options": [
+      "Juan",
+      "Pedro",
+      "Santiago",
+      "Mateo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "424",
+    "text": "¿Qué discípulo se quedó al pie de la cruz, mientras los demás huyeron?",
+    "options": [
+      "Santo Tomás",
+      "San Juan",
+      "San Pablo",
+      "San Marcos"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "425",
+    "text": "¿Cómo murió San Juan Bautista?",
+    "options": [
+      "Ahogado en el Jordán",
+      "Ahorcado",
+      "Murió de hambre en el desierto",
+      "Decapitado"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "426",
+    "text": "¿Qué profesión tenía San Mateo antes de ser apóstol?",
+    "options": [
+      "Pescador",
+      "Carpintero",
+      "Soldado",
+      "Recaudador de impuestos"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "431",
+    "text": "¿Qué apóstoles acudieron primero al sepulcro el día de la resurrección?",
+    "options": [
+      "Pedro y Juan",
+      "Pedro, Juan y Santiago",
+      "Pedro y Andrés",
+      "Felipe y Natanael"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "432",
+    "text": "¿A quiénes conocemos como «los inocentes»?",
+    "options": [
+      "Gente que no cometió pecado",
+      "Unos niños puros",
+      "Personas ingenuas",
+      "Los niños asesinados por Herodes"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "433",
+    "text": "¿Qué son los gnósticos?",
+    "options": [
+      "Los sabios de Grecia",
+      "Una congregación religiosa",
+      "Una secta esotérica",
+      "Un grupo sacerdotal judío"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "434",
+    "text": "¿Dónde se encuentra la Revelación?",
+    "options": [
+      "En los profetas",
+      "En la Biblia",
+      "En la Biblia y en la Tradición",
+      "En los Evangelios"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "435",
+    "text": "¿Qué otro nombre recibe el día de la Venida del Espíritu Santo sobre los apóstoles?",
+    "options": [
+      "Pentecostés",
+      "La Pascua Cristiana",
+      "La Conversión de los Apóstoles",
+      "Adviento"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "436",
+    "text": "¿Quién mandó matar a San Juan Bautista?",
+    "options": [
+      "Caifás",
+      "Nerón",
+      "Herodes",
+      "Poncio Pilato"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "441",
+    "text": "Después de haber visto la primera gran pesca milagrosa, ¿qué le dijo Pedro a Jesús?",
+    "options": [
+      "«Apártate de mí, Señor, que soy un hombre pecador»",
+      "«Señor, tú lo sabes todo; tú sabes que te amo»",
+      "«Apártate de mí, Señor, que soy un pobre pescador»",
+      "«Señor, ¿cuántas veces he de perdonar a mi hermano las ofensas que me haga?»"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "442",
+    "text": "Jesús dijo: «Bienaventurados los que padecen persecución por causa de la justicia, porque...»",
+    "options": [
+      "…ellos serán llamados hijos de Dios",
+      "…de ellos es el reino de los cielos",
+      "…verán a Dios",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "443",
+    "text": "¿En qué lugar resucita Jesús a su amigo Lázaro?",
+    "options": [
+      "Betania",
+      "Jerusalén",
+      "Nazaret",
+      "Cafarnaúm"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "444",
+    "text": "Jesús dijo: «Bienaventurados los que lloran, porque…»",
+    "options": [
+      "…ellos serán llamados hijos de Dios",
+      "…ellos heredarán la tierra",
+      "…ellos verán a Dios",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "445",
+    "text": "Jesús dijo: «Bienaventurados los misericordiosos, porque...»",
+    "options": [
+      "…ellos serán llamados hijos de Dios",
+      "…ellos heredarán la tierra",
+      "…ellos alcanzarán misericordia",
+      "…ellos serán saciados"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "446",
+    "text": "Jesús dijo: «Bienaventurados los limpios de corazón, porque…»",
+    "options": [
+      "…de ellos es el reino de los cielos",
+      "…ellos heredarán la tierra",
+      "…verán a Dios",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "451",
+    "text": "Jesús dijo: «Bienaventurados los que tienen hambre y sed de justicia, porque...»",
+    "options": [
+      "…ellos serán llamados hijos de Dios",
+      "…ellos heredarán la tierra",
+      "…ellos serán saciados",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "452",
+    "text": "Cuando bautizó a Jesús, San Juan Bautista vio que el Espíritu Santo descendía en forma de…",
+    "options": [
+      "…Paloma",
+      "…Fuego",
+      "…Viento",
+      "…Nube"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "453",
+    "text": "¿Qué persona del Evangelio se sube a un árbol para poder ver a Jesús?",
+    "options": [
+      "Nicodemo",
+      "Jairo",
+      "Zaqueo",
+      "Simón"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "454",
+    "text": "¿Quién de los siguientes personajes no fue resucitado por Jesús?",
+    "options": [
+      "La hija de Jairo",
+      "El hijo de la viuda de Naím",
+      "Lázaro",
+      "La suegra de Pedro"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "455",
+    "text": "¿Qué significa el nombre \"Emmanuel\"?",
+    "options": [
+      "Dios añadirá",
+      "Dios salvará",
+      "Dios se encarna",
+      "Dios con nosotros"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "456",
+    "text": "Jesús dijo: «Bienaventurados los pobres en el espíritu, porque…»",
+    "options": [
+      "…de ellos es el reino de los cielos",
+      "…ellos heredarán la tierra",
+      "…verán a Dios",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "461",
+    "text": "En la región de Tiro y Sidón, una mujer cananea le pide un milagro. ¿Qué le pide?",
+    "options": [
+      "Que sane a su hija de una enfermedad",
+      "Que libre a su hija de un demonio",
+      "Que resucite a su hijo",
+      "Que resucite a su hija"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "462",
+    "text": "En una de las tentaciones que sufrió Jesús, el diablo lo animó a tirarse desde lo alto del Templo. ¿Qué le respondió Jesús?",
+    "options": [
+      "«Apártate de mí, Satanás»",
+      "«No tentarás al Señor tu Dios»",
+      "«Sólo a Dios adorarás»",
+      "«Eres el Padre de la mentira»"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "463",
+    "text": "Jesús dijo: «Bienaventurados los que trabajan por la paz, porque...\"",
+    "options": [
+      "…ellos serán llamados hijos de Dios",
+      "…ellos heredarán la tierra",
+      "…verán a Dios",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "464",
+    "text": "En la parábola del rey que quiso ajustar cuentas, ¿cuál era la deuda enorme que tenía uno de los siervos del rey?",
+    "options": [
+      "Mil talentos",
+      "Mil denarios",
+      "Diez mil talentos",
+      "Diez mil denarios"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "465",
+    "text": "¿Quién fue el último apóstol en morir?",
+    "options": [
+      "Pedro",
+      "Juan",
+      "Santiago",
+      "Pablo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "466",
+    "text": "¿En qué ciudad vivía Lot?",
+    "options": [
+      "Samaria",
+      "Gomorra",
+      "Sodoma",
+      "Nínive"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "511",
+    "text": "¿En qué idioma hablaba Jesús de manera ordinaria?",
+    "options": [
+      "Hebreo",
+      "Latín",
+      "Arameo",
+      "Griego"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "512",
+    "text": "¿Cuáles fueron las últimas palabras que dijo Jesús antes de morir?",
+    "options": [
+      "Dios mío, Dios mío, ¿por qué me has abandonado?",
+      "Todo se ha consumado",
+      "Padre, en tus manos encomiendo mi espíritu",
+      "Padre, perdónales porque no saben lo que hacen"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "513",
+    "text": "¿Cómo se llamaban las hermanas de Lázaro?",
+    "options": [
+      "María y Salomé",
+      "Miriam y Magdalena",
+      "Marta y María",
+      "Ana y María"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "514",
+    "text": "De los siguientes apóstoles, ¿quién escribió alguna carta que aparece en la Biblia?",
+    "options": [
+      "Felipe",
+      "Andrés",
+      "Santiago",
+      "Bartolomé"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "515",
+    "text": "¿Cómo se llama el hombre rico en la parábola del pobre Lázaro?",
+    "options": [
+      "Matatías",
+      "Magno",
+      "Epulón",
+      "Herodes"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "516",
+    "text": "¿Por qué San Pablo es llamado el Apóstol de los Gentiles?",
+    "options": [
+      "Porque predicó a todas las gentes",
+      "Porque predicó a la tribu de los Gentiles",
+      "Porque inculcó los buenos modales",
+      "Porque predicó a los no judíos"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "521",
+    "text": "¿Qué apóstol era hermano de San Pedro?",
+    "options": [
+      "Santiago",
+      "Andrés",
+      "Mateo",
+      "Bernabé"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "522",
+    "text": "¿Cuántas pescas milagrosas distintas narran los Evangelios?",
+    "options": [
+      "Dos",
+      "Una",
+      "Tres",
+      "Cuatro"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "523",
+    "text": "¿Hacia dónde iba Saulo cuándo ocurrió su conversión?",
+    "options": [
+      "Corinto",
+      "Dalmacia",
+      "Damasco",
+      "Chipre"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "524",
+    "text": "¿De quién era madre la que le pidió a Jesús que sus hijos se sentaran «a su derecha e izquierda»?",
+    "options": [
+      "De Simón y Andrés",
+      "De Juan y Santiago",
+      "De Santiago y Tadeo",
+      "De Felipe y Andrés"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "525",
+    "text": "Judas entregó a Jesús a cambio de…",
+    "options": [
+      "…Treinta monedas de plata",
+      "…Cuarenta monedas de plata",
+      "…Veinte monedas de plata",
+      "…Cincuenta monedas de plata"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "526",
+    "text": "¿A quiénes llamó Jesús 'hijos del trueno'?",
+    "options": [
+      "A Pedro y Andrés",
+      "A Pedro y Juan",
+      "A Santiago y Felipe",
+      "A Juan y Santiago"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "531",
+    "text": "Según la Tradición, ¿cómo murió San Pedro?",
+    "options": [
+      "Crucificado como Jesús",
+      "Crucificado boca abajo",
+      "Decapitado",
+      "Apedreado"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "532",
+    "text": "¿Qué apóstol no creía en la resurrección de Jesús?",
+    "options": [
+      "Tomás",
+      "Tadeo",
+      "Santiago",
+      "Andrés"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "533",
+    "text": "¿Qué le pasó a la mujer de Lot?",
+    "options": [
+      "Murió dentro de Sodoma",
+      "Dios la castigó y quedó estéril",
+      "Dios la castigó con un destierro en el desierto",
+      "Dios la convirtió en estatua de sal"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "534",
+    "text": "¿Qué es el Evangelio de Judas?",
+    "options": [
+      "Un libro escrito por Judas Iscariote",
+      "Un escrito de una secta gnóstica",
+      "Una epístola de Judas Tadeo",
+      "Un libro no conocido del Evangelio"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "535",
+    "text": "Cuando Jesús preguntó a sus apóstoles sobre quién era Él, ¿quién respondió «Tú eres el Cristo, el Hijo de Dios vivo»?",
+    "options": [
+      "Pedro",
+      "Felipe",
+      "Santiago",
+      "Juan"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "536",
+    "text": "¿Cómo se determinó la elección de Matías como sucesor de Judas?",
+    "options": [
+      "Por un sorteo",
+      "Por votación entre los Apóstoles",
+      "Por antigüedad de los candidatos",
+      "Por la santidad de los candidatos"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "541",
+    "text": "¿Cómo se llamó el apóstol que fue liberado por un ángel de la cárcel?",
+    "options": [
+      "Pedro",
+      "Santiago",
+      "Juan",
+      "Andrés"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "542",
+    "text": "¿Qué hizo Jesús cuando se les acercaron para cobrarles el impuesto (el didracma)?",
+    "options": [
+      "Dijo: «Denle al César lo que es del César, y a Dios lo que es de Dios»",
+      "Le pidió a Judas que pagara el impuesto de todos ellos",
+      "No pagó el impuesto, pues dijo: «los hijos están exentos».",
+      "Le pidió a Pedro que vaya al mar y pesque un pez"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "543",
+    "text": "Jesús menciona que la predicación del profeta Jonás sirvió para la conversión de los…",
+    "options": [
+      "Corintios",
+      "Samaritanos",
+      "Macedonios",
+      "Ninivitas"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "544",
+    "text": "¿Qué apodo tenía el apóstol Tomás?",
+    "options": [
+      "Boanerges",
+      "Dídimo",
+      "Leví",
+      "Zelotes"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "545",
+    "text": "¿A quién le dijo Jesús que lo vio debajo de una higuera?",
+    "options": [
+      "Zaqueo",
+      "Natanael",
+      "Felipe",
+      "Nicodemo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "546",
+    "text": "¿Quién fue Zaqueo?",
+    "options": [
+      "Un soldado romano",
+      "Un hombre rico de baja estatura",
+      "Un discípulo secreto de Jesús",
+      "El padre de San Juan Bautista"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "551",
+    "text": "¿Por qué la mujer de Poncio Pilato le pedía a éste que dejara libre a Jesús?",
+    "options": [
+      "Porque tenía compasión de Él",
+      "Porque así lo había visto en sueños",
+      "Porque era discípula de Jesús",
+      "Porque se daba cuenta de que era inocente"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "552",
+    "text": "¿Cómo se llamó el discípulo de Jesús que solía visitarlo de noche?",
+    "options": [
+      "Nicodemo",
+      "Simón de Cirene",
+      "Natanael",
+      "José de Arimatea"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "553",
+    "text": "Felipe, apóstol del Señor, llamó a un amigo suyo para que también siga a Jesús. ¿A quién llamó?",
+    "options": [
+      "Bartimeo",
+      "Santiago",
+      "Andrés",
+      "Natanael"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "554",
+    "text": "¿Quién le dijo a Jesús: «Señor, no soy digno de que entres en mi casa; di una sola palabra y mi criado quedará curado.»?",
+    "options": [
+      "Zaqueo",
+      "Jairo",
+      "Un samaritano",
+      "Un centurión romano"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "555",
+    "text": "En cuál de los siguientes textos no se narra la Ascensión del Señor?",
+    "options": [
+      "Evangelio según San Marcos",
+      "Evangelio según San Lucas",
+      "Hechos de los Apóstoles",
+      "Evangelio según San Juan"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "556",
+    "text": "¿Qué significa el nombre de Jesús?",
+    "options": [
+      "Dios mío ayúdame",
+      "Ven Señor",
+      "Dios salva",
+      "Cristo vive"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "561",
+    "text": "¿A qué tribu pertenecía la ciudad de Belén?",
+    "options": [
+      "José",
+      "Judá",
+      "Benjamín",
+      "Leví"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "562",
+    "text": "¿Cómo murió San Pablo?",
+    "options": [
+      "Decapitado",
+      "Apedreado",
+      "Crucificado",
+      "De anciano"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "563",
+    "text": "¿Cuál es el «Séptimo día» en el que Dios descansó después de la Creación?",
+    "options": [
+      "Domingo",
+      "Lunes",
+      "Jueves",
+      "Sábado"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "564",
+    "text": "¿Qué significa Cristo?",
+    "options": [
+      "Cordero de Dios",
+      "El Salvador",
+      "Hijo de Dios",
+      "Mesías o Ungido"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "565",
+    "text": "¿Cómo se llama la mamá de San Juan Bautista?",
+    "options": [
+      "Ana",
+      "Raquel",
+      "Isabel",
+      "Judith"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "566",
+    "text": "Según la Tradición, ¿cuántas caídas sufrió Jesús camino del Calvario?",
+    "options": [
+      "Dos",
+      "Una",
+      "Tres",
+      "Ninguna"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "611",
+    "text": "¿Cómo se llama el padre de San Juan Bautista?",
+    "options": [
+      "Zacarías",
+      "Melquisedec",
+      "Aarón",
+      "Manasés"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "612",
+    "text": "¿Cómo se llamaba el padre de la niña que Jesús resucita?",
+    "options": [
+      "Jairo",
+      "Zaqueo",
+      "Cornelio",
+      "Simón"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "613",
+    "text": "¿Quién defiende a San Pedro y a San Juan frente al Sanedrín?",
+    "options": [
+      "Ananías",
+      "Nicodemo",
+      "José de Arimatea",
+      "Gamaliel"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "614",
+    "text": "¿Cuál es el nombre de uno de los dos discípulos de Emaús?",
+    "options": [
+      "Bernabé",
+      "Matías",
+      "Cleofás",
+      "José"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "615",
+    "text": "Después de ser bautizado, Jesús deja Nazaret y se va a vivir a…",
+    "options": [
+      "Nazaret",
+      "Betania",
+      "Cafarnaúm",
+      "Samaria"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "616",
+    "text": "Según lo narrado en los Evangelios, ¿a quién se le aparece primero Jesús después de su resurrección?",
+    "options": [
+      "A Pedro",
+      "A María Magdalena",
+      "A su Madre Santísima",
+      "A los discípulos de Emaús"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "621",
+    "text": "Jesús dijo: «Bienaventurados los mansos, porque...»",
+    "options": [
+      "…ellos serán llamados hijos de Dios",
+      "…ellos heredarán la tierra",
+      "…verán a Dios",
+      "…ellos serán consolados"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "622",
+    "text": "¿Cómo llama la Tradición al buen ladrón, que fue crucificado con Jesús?",
+    "options": [
+      "Barrabás",
+      "Ananías",
+      "Justo",
+      "Dimas"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "623",
+    "text": "¿Cómo se llamaba el abuelo materno de Jesús?",
+    "options": [
+      "Jacob",
+      "Simón",
+      "Joaquín",
+      "José"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "624",
+    "text": "En la parábola de las bodas del hijo del rey, ¿qué ocurrió cuando la sala de bodas estuvo llena?",
+    "options": [
+      "Se dieron cuenta que faltaba el vino",
+      "Algunos invitados empezaron a excusarse",
+      "Encontraron a un invitado sin traje de bodas",
+      "Encontraron a alguien que no había sido invitado"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "625",
+    "text": "¿A qué apóstol se le llamaba también Zelotes?",
+    "options": [
+      "Simón",
+      "Andrés",
+      "Judas",
+      "Santiago"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "626",
+    "text": "¿Con qué otro nombre es conocido el apóstol y evangelista Mateo?",
+    "options": [
+      "Saulo",
+      "Leví",
+      "Marcos",
+      "Tadeo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "631",
+    "text": "¿Quién se presentó a Pilato y le pidió el cuerpo de Jesús?",
+    "options": [
+      "Nicodemo",
+      "Simón de Cirene",
+      "José de Arimatea",
+      "Anás"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "632",
+    "text": "¿Dónde mencionó por primera vez Jesús que teníamos que «comer su carne» para tener vida eterna?",
+    "options": [
+      "En el Cenáculo durante la Última Cena",
+      "En Cafarnaúm",
+      "En el Monte Tabor, al transfigurarse",
+      "En el Cenáculo el día de su Resurrección"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "633",
+    "text": "¿Cómo se llamaba el criado del Sumo Sacerdote que Pedro hirió con la espada?",
+    "options": [
+      "Marcos",
+      "Manasés",
+      "Mario",
+      "Malco"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "634",
+    "text": "¿De dónde era natural Felipe?",
+    "options": [
+      "Betsaida",
+      "Cafarnaúm",
+      "Nazaret",
+      "Arimatea"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "635",
+    "text": "¿De dónde era originario San Pablo?",
+    "options": [
+      "Corinto",
+      "Tarso",
+      "Antioquía",
+      "Cesarea"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "636",
+    "text": "Judas devolvió las monedas a los príncipes de los sacerdotes. ¿Qué hicieron con ellas?",
+    "options": [
+      "Compraron un campo para sepultura de forasteros",
+      "No quisieron recibirlas y las dejaron donde cayeron",
+      "Compraron un huerto para trabajarlo",
+      "Sobornaron a los guardias romanos"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "641",
+    "text": "¿En qué ciudad resucitó Jesús al único hijo de una viuda?",
+    "options": [
+      "Magdala",
+      "Naím",
+      "Corozaín",
+      "Samaria"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "642",
+    "text": "¿Dónde se produjo la Ascensión?",
+    "options": [
+      "Cerca de Belén",
+      "Cerca de Nazaret",
+      "Cerca de Betania",
+      "Cerca de Galilea"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "643",
+    "text": "¿Con qué trabajo se ganaba la vida San Pablo?",
+    "options": [
+      "Hacía tiendas de campaña",
+      "Vendía abarrotes",
+      "Hacía traducciones",
+      "Era pescador"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "644",
+    "text": "¿Cómo se llamaba el demonio a quien Jesús preguntó su nombre?",
+    "options": [
+      "Lucifer",
+      "Legión",
+      "Belcebú",
+      "Satanás"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "645",
+    "text": "¿Qué relación había entre David y Salomón?",
+    "options": [
+      "Eran hermanos",
+      "Eran enemigos",
+      "David es padre de Salomón",
+      "Salomón es padre de David"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "646",
+    "text": "¿Cuánto panes y peces había cuando Jesús hizo la 1ª multiplicación de ellos?",
+    "options": [
+      "Siete panes y dos peces",
+      "Cinco panes y cinco peces",
+      "Siete panes y dos peces",
+      "Cinco panes y dos peces"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "651",
+    "text": "El Domingo de Ramos, unos extranjeros le pidieron a Felipe hablar con Jesús, ¿de qué nacionalidad eran?",
+    "options": [
+      "Griegos",
+      "Fenicios",
+      "Egipcios",
+      "Romanos"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "652",
+    "text": "¿Por qué Herodes encarceló a Juan el Bautista?",
+    "options": [
+      "Porque predicaba sin su consentimiento",
+      "Porque criticaba al rey por estar conviviendo con su cuñada",
+      "Por temor a que los romanos intervinieran en su gobierno",
+      "Porque criticaba la política injusta del rey"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "653",
+    "text": "¿Cómo se llamaba uno de los ciegos al que Jesús curó milagrosamente?",
+    "options": [
+      "Bartolomé",
+      "Jairo",
+      "Bartimeo",
+      "Simón"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "654",
+    "text": "¿Cuántos peces grandes se pescaron en la segunda pesca milagrosa?",
+    "options": [
+      "123",
+      "133",
+      "153",
+      "163"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "655",
+    "text": "¿Cómo se llamaba el padre de los apóstoles Juan y Santiago?",
+    "options": [
+      "Zebedeo",
+      "Zacarías",
+      "Zabulón",
+      "Tolomeo"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "656",
+    "text": "¿Quién fue el primer apóstol en morir?",
+    "options": [
+      "Pedro",
+      "Santiago",
+      "Juan",
+      "Pablo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "661",
+    "text": "¿Dónde se organizó el primer concilio de la Iglesia?",
+    "options": [
+      "Jerusalén",
+      "Roma",
+      "Nicea",
+      "Corinto"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "662",
+    "text": "¿De quién era el sepulcro donde fue enterrado Jesús?",
+    "options": [
+      "Fue comprado por los apóstoles",
+      "De Natanael",
+      "De José de Arimatea",
+      "De la Virgen"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "663",
+    "text": "¿Qué le pidió Jesús a la Samaritana?",
+    "options": [
+      "Solo conversó con ella",
+      "Que le diera de comer",
+      "Que traiga a su hermano",
+      "Que le diera de beber"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "664",
+    "text": "¿Cuántas son las bienaventuranzas?",
+    "options": [
+      "Cuatro",
+      "Cinco",
+      "Diez",
+      "Ocho"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "665",
+    "text": "¿Cómo se llama la profetisa que encontraron San José y la Virgen en el templo?",
+    "options": [
+      "Ana",
+      "Raquel",
+      "Sibila",
+      "Judith"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "666",
+    "text": "Alrededor de qué hora conocieron Juan y Andrés a Jesús?",
+    "options": [
+      "A la hora sexta",
+      "A la hora nona",
+      "A la hora tercia",
+      "A la hora décima"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A1",
+    "text": "¿Cuáles son los «infiernos» a los que descendió Jesús después de su muerte?",
+    "options": [
+      "El infierno de Satanás",
+      "El Purgatorio",
+      "El «Seno de Abraham»",
+      "El Limbo"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A2",
+    "text": "¿Qué significa Abraham?",
+    "options": [
+      "Padre de la religión",
+      "Padre de muchas naciones",
+      "Padre anciano",
+      "Dios añadirá"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A3",
+    "text": "¿En qué región queda Nazaret?",
+    "options": [
+      "Galilea",
+      "Judea",
+      "Samaria",
+      "Cisjordania"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A4",
+    "text": "¿A qué hora murió Jesús?",
+    "options": [
+      "A la hora sexta",
+      "A la hora nona",
+      "A la hora décima",
+      "A la hora tercia"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A5",
+    "text": "¿Qué son los Evangelios Apócrifos?",
+    "options": [
+      "Son libros déutero canónicos",
+      "Evangelios de la Infancia de Jesús",
+      "Evangelios escritos por María Magdalena",
+      "Libros sobre Cristo, pero no reconocidos como revelados"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A6",
+    "text": "¿Qué paso en Betania, en la casa de Simón el leproso?",
+    "options": [
+      "Jesús lo curó de la lepra",
+      "Jesús curó a la hija de Simón",
+      "Jesús sanó a la suegra de Simón",
+      "Una mujer lo ungió con un perfume caro"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A7",
+    "text": "¿Cuánto le llevaba San Juan Bautista a Jesús?",
+    "options": [
+      "Seis meses",
+      "Un año",
+      "Tres meses",
+      "Nueve meses"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A8",
+    "text": "¿Cuántos años llevaba paralítico el hombre que estaba junto a la piscina Probática y que Jesús curó?",
+    "options": [
+      "40",
+      "38",
+      "28",
+      "12"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A9",
+    "text": "¿Cómo se llamó el primer mártir que aparece en los Hechos de los Apóstoles?",
+    "options": [
+      "Santiago",
+      "Felipe",
+      "Esteban",
+      "Nicolás"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A10",
+    "text": "¿Cuántos años llevaba enferma la mujer hemorroísa antes de que Jesús la curara?",
+    "options": [
+      "Doce años",
+      "Diez años",
+      "Catorce años",
+      "Ocho años"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A11",
+    "text": "¿Quién fue el primer rey de Israel?",
+    "options": [
+      "Abraham",
+      "Saúl",
+      "David",
+      "Salomón"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A12",
+    "text": "¿Quién fue el tercer rey de Israel?",
+    "options": [
+      "Roboam",
+      "Salomón",
+      "David",
+      "Saúl"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A13",
+    "text": "¿A qué Iglesia le dice Dios en el Apocalipsis que tiene nombre vivo, pero que está muerta?",
+    "options": [
+      "Filadelfia",
+      "Laodicea",
+      "Pérgamo",
+      "Sardes"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A14",
+    "text": "¿Cuál de las siguientes no es una de las siete Iglesias a las que se dirige el Apocalipsis?",
+    "options": [
+      "Éfeso",
+      "Pérgamo",
+      "Corinto",
+      "Laodicea"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A15",
+    "text": "¿Cómo se llamaron los esposos que vendieron un campo e intentaron engañar a los Apóstoles sólo entregando parte de la suma?",
+    "options": [
+      "Bernabé y Safira",
+      "Ananías y Safira",
+      "Zacarías y Safira",
+      "Cornelio y Safira"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A16",
+    "text": "¿Cómo se llamó el cristiano que quiso comprar con dinero el poder de los Apóstoles?",
+    "options": [
+      "Esteban",
+      "Cornelio",
+      "Felipe",
+      "Simón"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A17",
+    "text": "¿Cuándo inició San Juan Bautista su predicación?",
+    "options": [
+      "En el año quinto del imperio de Tiberio César",
+      "En el año decimoquinto del imperio de Tiberio César",
+      "En el año décimo del imperio de Tiberio César",
+      "En el año vigésimo del imperio de Tiberio César"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A18",
+    "text": "¿En qué lugar San Pablo fue mordido por una víbora y no le pasó nada?",
+    "options": [
+      "Macedonia",
+      "Malta",
+      "Corinto",
+      "Antioquía"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A19",
+    "text": "¿Quién le impuso las manos a Saulo para curarlo de su ceguera?",
+    "options": [
+      "Zacarías",
+      "Ananías",
+      "Bernabé",
+      "Esteban"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A20",
+    "text": "¿Cómo se llamaba la mujer de Cusa, el administrador de Herodes?",
+    "options": [
+      "María",
+      "Juana",
+      "Claudia",
+      "Salomé"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A21",
+    "text": "¿Cuántas canastas con sobras se llenaron cuando Jesús hizo la 2ª multiplicación de los panes y peces?",
+    "options": [
+      "Siete",
+      "Ocho",
+      "Doce",
+      "Diez"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A22",
+    "text": "Después de dejar Atenas, ¿hacia dónde viajó San Pablo?",
+    "options": [
+      "Antioquía",
+      "Macedonia",
+      "Siria",
+      "Corinto"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A23",
+    "text": "¿Cómo se llamó la autoridad romana ante la que San Pablo apeló para ser juzgado por el César?",
+    "options": [
+      "Festo",
+      "Félix",
+      "Lisias",
+      "Proclo"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A24",
+    "text": "Estando la Sagrada Familia en Egipto, murió Herodes. ¿Quién lo sucedió como rey?",
+    "options": [
+      "Abdías",
+      "Ananías",
+      "Arquelao",
+      "Absalón"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A25",
+    "text": "¿A qué hora crucificaron a Jesús?",
+    "options": [
+      "A la hora nona",
+      "A la hora sexta",
+      "A la hora tercia",
+      "A la hora décima"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A26",
+    "text": "¿La esposa de Isaac se llamó?",
+    "options": [
+      "Rebeca",
+      "Sara",
+      "Judith",
+      "Teresa"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A27",
+    "text": "¿Cómo se llama el centurión que fue bautizado por San Pedro y recibió el Espíritu Santo con su familia?",
+    "options": [
+      "Cornelio",
+      "Flavio Josefo",
+      "Festos",
+      "Aurelio"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A28",
+    "text": "No es uno de los profetas mayores",
+    "options": [
+      "Ezequías",
+      "Oseas",
+      "Isaías",
+      "Jeremías"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A29",
+    "text": "¿Quién fue el primer hijo de Abraham?",
+    "options": [
+      "Isaac",
+      "Isaías",
+      "Jacob",
+      "Ismael"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A30",
+    "text": "Madre de Salomón",
+    "options": [
+      "Rebeca",
+      "Raquel",
+      "Betsabé",
+      "Salomé"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A31",
+    "text": "¿Quién de las siguientes mujeres no acudió, muy de mañana, el día de la resurrección al sepulcro?",
+    "options": [
+      "María Magdalena",
+      "Salomé",
+      "María la de Santiago",
+      "María de Betania"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A32",
+    "text": "¿Cómo se llamaba el padre de los cristianos Alejandro y Rufo?",
+    "options": [
+      "Cornelio",
+      "Cipriano",
+      "Simón",
+      "Rubén"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A33",
+    "text": "Para sustituir a Judas los Apóstoles eligieron entre dos candidatos. ¿Quién no resultó elegido?",
+    "options": [
+      "Juan",
+      "José",
+      "Simón",
+      "Pablo"
+    ],
+    "mode": null,
+    "correct": 1
+  },
+  {
+    "id": "A34",
+    "text": "¿Dónde se encontraba San Pablo cuando tuvo la visión del hombre macedonio?",
+    "options": [
+      "En Antioquía",
+      "En Frigia",
+      "En Tróade",
+      "En Bitinia"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A35",
+    "text": "El día de Pentecostés, después de la predicación de San Pedro, ¿cuántos fueron bautizados?",
+    "options": [
+      "Unas tres mil almas",
+      "Unas cinco mil almas",
+      "Unas cuatro mil almas",
+      "Unas siete mil almas"
+    ],
+    "mode": null,
+    "correct": 0
+  },
+  {
+    "id": "A36",
+    "text": "¿Quién fue el segundo rey de Israel?",
+    "options": [
+      "Herodes",
+      "Saúl",
+      "David",
+      "Salomón"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A37",
+    "text": "¿Cómo se llamaba el sobrino de Abraham?",
+    "options": [
+      "Enoc",
+      "Set",
+      "Cam",
+      "Lot"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A38",
+    "text": "Es uno de los profetas mayores",
+    "options": [
+      "Miqueas",
+      "Oseas",
+      "Zacarías",
+      "Jeremías"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A39",
+    "text": "¿Cuántas canastas con sobras se llenaron cuando Jesús hizo la 1ª multiplicación de los panes y peces?",
+    "options": [
+      "Ocho",
+      "Siete",
+      "Diez",
+      "Doce"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A40",
+    "text": "¿Quién era el Sumo Sacerdote que juzgó a Jesús?",
+    "options": [
+      "Anás",
+      "Gamaliel",
+      "Ananías",
+      "Caifás"
+    ],
+    "mode": null,
+    "correct": 3
+  },
+  {
+    "id": "A41",
+    "text": "¿Quién era Herodías?",
+    "options": [
+      "La esposa de Herodes",
+      "La esposa de Salomón",
+      "La esposa de Filipo",
+      "La esposa de Pilato"
+    ],
+    "mode": null,
+    "correct": 2
+  },
+  {
+    "id": "A42",
+    "text": "El diácono Felipe, movido por el Espíritu Santo, convirtió a un eunuco. ¿De qué país era?",
+    "options": [
+      "Etiopía",
+      "Egipto",
+      "Líbano",
+      "Samaria"
+    ],
+    "mode": null,
+    "correct": 0
+  }
+]
