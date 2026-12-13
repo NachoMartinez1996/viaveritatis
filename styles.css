@@ -127,3 +127,5 @@ button:active:not(:disabled){transform:scale(.98)}
 .game-dialog .dialog-card-image{max-height:60dvh;max-width:100%;height:auto;object-fit:contain}
 .card-fallback{white-space:normal;overflow-wrap:anywhere;font-size:1rem;line-height:1.5}
 @media(max-width:480px){.card-gallery{grid-template-columns:1fr}.game-dialog .dialog-card-image{max-height:57dvh}}
+
+.review-option .review-movement{font-weight:650;margin-top:.35rem;font-size:.86rem}.legacy-result{margin:.65rem 0}
