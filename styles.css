@@ -157,3 +157,6 @@ body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;fon
 .pawn-choice:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .pawn-swap{font-size:.8rem;padding:.4rem;min-height:40px}
 .reset-colors{font-size:.85rem;margin:.6rem 0;min-height:44px}
+
+/* Cuadernillo interactivo, independiente del tablero digital */
+.mode-entry{border:1px solid var(--line);border-radius:12px;padding:.85rem;margin:1rem 0;background:var(--bg)}.mode-entry h3,.about-via h3{font-size:1.05rem}.mode-entry button{min-height:44px;width:100%}.creator-signature{text-align:right;font-weight:600}.booklet-dialog{width:min(94vw,620px);max-height:90dvh;overflow:auto}.booklet-heading,.booklet-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.75rem}.booklet-heading h2{margin:0}.booklet-heading button,.booklet-meta button{font-size:.8rem}.booklet-form{display:grid;gap:.65rem}.booklet-form input{font-size:1.5rem;letter-spacing:.2em;text-align:center}.booklet-form button.primary,.booklet-reset button.primary{background:#38286c;color:white;border-color:#38286c}.booklet-reset{border:1px solid var(--line);padding:.7rem;border-radius:10px}.booklet-dialog .actions button{min-height:44px}.booklet-dialog .question{margin-top:.8rem}
