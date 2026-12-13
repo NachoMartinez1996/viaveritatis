@@ -9,7 +9,9 @@
       "Nazaret"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "explanation": "Según Mateo, José regresó de Egipto con María y Jesús después de la muerte de Herodes. Al saber que Arquelao gobernaba Judea, se retiró a Galilea y se estableció en Nazaret.",
+    "reference": "Mt 2,19-23."
   },
   {
     "id": "112",
@@ -21,7 +23,9 @@
       "A Pablo"
     ],
     "mode": null,
-    "correct": 0
+    "correct": 0,
+    "explanation": "En Cesarea de Filipo, Pedro reconoce a Jesús como el Mesías, el Hijo de Dios vivo. Jesús le promete las llaves del Reino de los Cielos y le confía una misión particular al servicio de su Iglesia.",
+    "reference": "Mt 16,13-19; Catecismo de la Iglesia Católica, 552-553."
   },
   {
     "id": "113",
@@ -33,7 +37,9 @@
       "Partieron hacia Egipto"
     ],
     "mode": null,
-    "correct": 1
+    "correct": 1,
+    "explanation": "Los magos fueron advertidos en sueños de que no debían regresar a Herodes. Por eso volvieron a su tierra por otro camino, después de haber adorado a Jesús.",
+    "reference": "Mt 2,1-12."
   },
   {
     "id": "114",
@@ -1173,7 +1179,9 @@
       "Simón de Cirene"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "explanation": "Simón de Cirene fue obligado a cargar la cruz de Jesús camino al Calvario. Marcos lo identifica como padre de Alejandro y Rufo. No debe confundirse con Simón el Celote, uno de los Doce.",
+    "reference": "Mt 27,32; Mc 15,21; Lc 23,26; Lc 6,15."
   },
   {
     "id": "353",
@@ -1741,7 +1749,7 @@
   },
   {
     "id": "512",
-    "text": "¿Cuáles fueron las últimas palabras que dijo Jesús antes de morir?",
+    "text": "Según el Evangelio de san Lucas, ¿cuáles fueron las últimas palabras que dijo Jesús antes de morir?",
     "options": [
       "Dios mío, Dios mío, ¿por qué me has abandonado?",
       "Todo se ha consumado",
@@ -1749,7 +1757,9 @@
       "Padre, perdónales porque no saben lo que hacen"
     ],
     "mode": null,
-    "correct": 2
+    "correct": 2,
+    "explanation": "Lucas presenta la muerte de Jesús como un acto de confianza filial: entrega su espíritu al Padre, evocando el Salmo 31. Juan recoge como últimas palabras \"Todo se ha consumado\". Mateo y Marcos transmiten la oración \"Dios mío, Dios mío, ¿por qué me has abandonado?\", seguida de un grito cuyo contenido no especifican. Las siete palabras de la cruz reúnen los testimonios de los cuatro evangelios.",
+    "reference": "Lc 23,46; Jn 19,30; Mt 27,46.50; Mc 15,34.37; Sal 31,6."
   },
   {
     "id": "513",
@@ -2445,7 +2455,9 @@
       "Cinco panes y dos peces"
     ],
     "mode": null,
-    "correct": 3
+    "correct": 3,
+    "explanation": "Los cuatro evangelios narran la multiplicación de cinco panes y dos peces para unos cinco mil hombres. Mateo y Marcos también narran otra multiplicación, en la que Jesús parte siete panes y unos pocos peces para alimentar a cuatro mil hombres. Ambos relatos manifiestan su compasión por la multitud.",
+    "reference": "Mt 14,13-21; Mc 6,30-44; Lc 9,10-17; Jn 6,1-15; Mt 15,32-39; Mc 8,1-10."
   },
   {
     "id": "651",

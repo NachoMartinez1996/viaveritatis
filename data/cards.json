@@ -133,25 +133,25 @@
     {
       "id": "martirio",
       "title": "Martirio",
-      "text": "Debe declararse antes de escuchar la pregunta. Si se acierta, se avanza 1 casilla extra; si se falla, se retrocederá 1 casilla.",
+      "text": "Debe declararse antes de escuchar la pregunta. Si se acierta, se avanza 1 casilla extra; si se falla, se retrocederá 1 casilla. Incompatible con Pasa-respuesta.",
       "image": "assets/comodines/martirio.webp"
     },
     {
       "id": "pasa-pregunta",
       "title": "Pasa-pregunta",
-      "text": "Cambia la pregunta.",
+      "text": "Cambia la pregunta. Las ayudas activadas se conservan y el reloj se reinicia.",
       "image": "assets/comodines/pasa-pregunta.webp"
     },
     {
       "id": "pasa-respuesta",
       "title": "Pasa-respuesta",
-      "text": "Pasa la respuesta a un jugador de tu elección. Si responde bien, avanza un casillero. Si se equivoca, avanzás vos.",
+      "text": "Pasa la respuesta a un jugador de tu elección. Si responde bien, avanza un casillero. Si se equivoca, avanzás vos. No se puede usar si se declaró Martirio ni volver a ceder una pregunta ya delegada, aunque se cambie por otra.",
       "image": "assets/comodines/pasa-respuesta.webp"
     },
     {
       "id": "tiempo-extra",
       "title": "Tiempo Extra",
-      "text": "Duplica el tiempo de respuesta girando el reloj de arena una segunda vez.",
+      "text": "Duplica el tiempo de respuesta girando el reloj de arena una segunda vez. En la versión digital cada copia añade 60 segundos; dos copias permiten 180 segundos.",
       "image": "assets/comodines/tiempo-extra.webp"
     }
   ]

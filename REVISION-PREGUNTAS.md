@@ -19,3 +19,9 @@
 ## Beta 0.5.0
 
 - 352: se sustituye Natanael por Simón el Celote como distractor, tal como solicitó el autor. Se conserva Simón de Cirene como respuesta correcta y el total de 258 preguntas.
+
+## Beta 0.6.0: ampliaciones catequísticas
+
+- 512: se precisa que el relato es el de Lucas, sin cambiar opciones ni clave. Se explican las diferencias con los demás evangelios. Fuentes: https://www.vatican.va/content/john-paul-ii/es/audiences/1988/documents/hf_jp-ii_aud_19881130.html y https://www.vatican.va/content/john-paul-ii/es/audiences/1983/documents/hf_jp-ii_aud_19830914.html .
+- 111, 112, 113, 352 y 646: notas breves con referencias bíblicas y, cuando corresponde, catequísticas. Son ampliaciones nuevas, no transcripciones de anotaciones del autor.
+- Las notas aparecen después de responder o agotar el tiempo, sean correctas o incorrectas las respuestas. No se alteran las otras preguntas ni las claves.
