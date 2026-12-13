@@ -73,3 +73,9 @@ assert.equal(audited.size,21);assert.ok([...cards.providencia,...cards.comodines
 let x=fresh();x.players=Array.from({length:6},(_,id)=>({id,name:"P"+id,pos:8,jokers:cards.comodines.map(j=>j.id),held:[],skip:0,extra:0}));engine.selectJoker(x.players[0]);assert.equal(engine.pending().kind,"notice");assert.ok(engine.pending().detail.includes("reserva"));engine.resolvePending(true);
 x=fresh();x.players[0].name="Nacho";x.players[0].colorIndex=3;x.players[1].name="Sil";x.players[1].colorIndex=5;engine.persist();engine.set(null);engine.persist();assert.equal(engine.loadPlayers().map(p=>p.name).join(),"Nacho,Sil");assert.equal(engine.loadPlayers().map(p=>p.colorIndex).join(),"3,5");assert.equal(stored.has("vv-game-v2"),false);
 console.log("Auditoría completa: "+audited.size+"/21 tipos, límites de reserva y preferencias persistentes.");
+
+// Integridad del banco revisado; las pruebas estructurales no certifican la validez teológica.
+const canonicalOption=s=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
+assert.equal(Q.filter(q=>/^[1-6]{3}$/.test(q.id)).length,216);assert.equal(Q.filter(q=>/^A\d+$/.test(q.id)).length,42);assert.ok(Q.every(q=>new Set(q.options.map(canonicalOption)).size===4));
+assert.equal(Q.find(q=>q.id==="162").options[Q.find(q=>q.id==="162").correct],"Por nosotros los hombres y por nuestra salvación.");
+console.log("Banco revisado: 258 fichas, cuatro opciones diferenciadas y pregunta 162 aprobada.");

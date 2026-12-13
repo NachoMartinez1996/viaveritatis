@@ -15,7 +15,7 @@
   },
   {
     "id": "112",
-    "text": "¿A quién le da Jesús las llaves de la Iglesia?",
+    "text": "Según Mateo 16,19, ¿a quién le promete Jesús las llaves del Reino de los Cielos?",
     "options": [
       "A Pedro",
       "A Juan",
@@ -57,7 +57,7 @@
   },
   {
     "id": "115",
-    "text": "¿Cuál no es un Evangelista?",
+    "text": "¿Cuál de estos nombres no corresponde a un evangelista canónico?",
     "options": [
       "Santiago",
       "Marcos",
@@ -99,7 +99,7 @@
   },
   {
     "id": "122",
-    "text": "¿Quién no fue uno de los apóstoles?",
+    "text": "¿Quién de los siguientes no formó parte de los Doce apóstoles?",
     "options": [
       "Andrés",
       "Simón",
@@ -141,9 +141,9 @@
   },
   {
     "id": "125",
-    "text": "¿Qué oficio tenía San José?",
+    "text": "¿Con qué oficio se identifica tradicionalmente a san José?",
     "options": [
-      "Albañil",
+      "Pescador",
       "Panadero",
       "Carpintero",
       "Comerciante"
@@ -169,12 +169,12 @@
   },
   {
     "id": "131",
-    "text": "¿Qué es la Revelación?",
+    "text": "Según la enseñanza de la Iglesia, ¿en qué consiste la Revelación divina?",
     "options": [
-      "La Buena Noticia",
-      "Dios que habla a los hombres",
-      "Datos sobre Dios conocidos sólo por unos elegidos",
-      "Una imagen que es revelada"
+      "En conocer a Dios solamente mediante el razonamiento humano",
+      "Dios se da a conocer a sí mismo y su designio de salvación",
+      "Datos sobre Dios reservados a unos pocos iniciados",
+      "Una imagen religiosa que aparece milagrosamente"
     ],
     "mode": null,
     "correct": 1,
@@ -183,12 +183,12 @@
   },
   {
     "id": "132",
-    "text": "¿Quién escribió la Biblia?",
+    "text": "¿Qué caracteriza a todos los autores humanos de los libros de la Biblia?",
     "options": [
-      "Autores inspirados por el Espíritu Santo",
-      "Los Evangelistas y los Apóstoles",
-      "Los Profetas",
-      "Una escuela de sabios"
+      "Fueron inspirados por el Espíritu Santo",
+      "Todos fueron miembros de los Doce",
+      "Todos fueron sacerdotes del Templo",
+      "Todos vivieron después de la resurrección de Jesús"
     ],
     "mode": null,
     "correct": 0,
@@ -197,7 +197,7 @@
   },
   {
     "id": "133",
-    "text": "¿Qué es la Biblia?",
+    "text": "¿Cuál de estas definiciones abarca la totalidad de la Biblia?",
     "options": [
       "Libros que contienen la palabra de Dios escrita",
       "Libros que narran la vida de Jesús",
@@ -211,12 +211,12 @@
   },
   {
     "id": "134",
-    "text": "San Juan Bautista era…",
+    "text": "Según el Catecismo, san Juan Bautista fue…",
     "options": [
       "uno de los Evangelistas",
       "uno de los Apóstoles",
       "uno de los Discípulos de Jesús",
-      "el último Profeta"
+      "el último de los profetas que prepararon la venida de Cristo"
     ],
     "mode": null,
     "correct": 3,
@@ -267,7 +267,7 @@
   },
   {
     "id": "142",
-    "text": "¿Quiénes fueron los primeros que adoraron a Jesús cuando nació?",
+    "text": "Según Lucas, ¿quiénes acudieron al pesebre tras recibir el anuncio de un ángel?",
     "options": [
       "Unos pastores",
       "Los reyes magos",
@@ -281,11 +281,11 @@
   },
   {
     "id": "143",
-    "text": "No es uno de los doce Apóstoles",
+    "text": "¿Quién de los siguientes no fue uno de los Doce apóstoles?",
     "options": [
       "Mateo",
       "Felipe",
-      "Simón el Celotes",
+      "Simón el Celote",
       "Lucas"
     ],
     "mode": null,
@@ -295,7 +295,7 @@
   },
   {
     "id": "144",
-    "text": "¿A qué apóstol le encargo Jesús el cuidado de su Santísima Madre?",
+    "text": "Según la tradición cristiana, ¿con qué apóstol se identifica al discípulo a quien Jesús confió a su madre al pie de la cruz?",
     "options": [
       "Pedro",
       "Santiago",
@@ -313,7 +313,7 @@
     "options": [
       "La Redención de la Humanidad",
       "La Inmaculada Concepción",
-      "Dios se hace hombre",
+      "El Hijo de Dios asume la naturaleza humana",
       "Dios nos perdona"
     ],
     "mode": null,
@@ -393,7 +393,7 @@
   },
   {
     "id": "155",
-    "text": "¿Cómo reaccionó el hermano del hijo pródigo cuando regresó a la casa de su padre?",
+    "text": "En la parábola del hijo pródigo, ¿cómo reaccionó el hermano mayor al regreso del menor?",
     "options": [
       "Se alegró del regreso de su hermano",
       "Se molestó mucho y no quiso entrar a la fiesta",
@@ -435,17 +435,17 @@
   },
   {
     "id": "162",
-    "text": "¿Por qué el Hijo de Dios se hizo hombre?",
+    "text": "Según el Credo niceno-constantinopolitano, ¿por qué el Hijo de Dios bajó del cielo y se hizo hombre?",
     "options": [
-      "Para enseñarnos su doctrina",
-      "Para reconciliarnos a los hombres con Dios",
-      "Para cumplir unas profecías",
-      "Porque quería ser nuestro modelo"
+      "Para establecer un reino político.",
+      "Por nosotros los hombres y por nuestra salvación.",
+      "Para manifestarse únicamente al pueblo de Israel.",
+      "Para sustituir al Padre en el gobierno del mundo."
     ],
     "mode": null,
     "correct": 1,
-    "reference": "CIC 456-460; 2 Co 5,18-19",
-    "explanation": "La reconciliación con Dios es una razón central de la Encarnación. El Hijo revela el amor del Padre y abre al ser humano la participación en la vida divina."
+    "reference": "CIC 456-460; 2 Co 5,18-19; 2 Pe 1,4.",
+    "explanation": "El Catecismo desarrolla cuatro dimensiones de la Encarnación: nuestra reconciliación con Dios, el conocimiento de su amor, el ejemplo de santidad de Cristo y nuestra participación en la naturaleza divina."
   },
   {
     "id": "163",
@@ -495,7 +495,7 @@
     "options": [
       "Juan",
       "Santiago",
-      "Judas",
+      "Judas Iscariote",
       "Pedro"
     ],
     "mode": null,
@@ -533,7 +533,7 @@
   },
   {
     "id": "213",
-    "text": "¿Cuántos son los Evangelistas?",
+    "text": "¿Cuántos evangelistas reconoce tradicionalmente la Iglesia como autores de los Evangelios canónicos?",
     "options": [
       "Seis",
       "Cuatro",
@@ -617,7 +617,7 @@
   },
   {
     "id": "223",
-    "text": "¿Cuáles partes tiene la Biblia?",
+    "text": "¿Cuáles son las dos grandes partes en que se divide la Biblia cristiana?",
     "options": [
       "No tiene ninguna división",
       "Libros Históricos y Sapienciales",
@@ -631,7 +631,7 @@
   },
   {
     "id": "224",
-    "text": "¿Junto a cuántos ladrones crucificaron a Jesús?",
+    "text": "¿Junto a cuántos malhechores crucificaron a Jesús según Lucas?",
     "options": [
       "Uno",
       "Tres",
@@ -687,7 +687,7 @@
   },
   {
     "id": "232",
-    "text": "¿En qué ciudad murió Jesús?",
+    "text": "¿En las inmediaciones de qué ciudad fue crucificado Jesús?",
     "options": [
       "En Belén",
       "En Nazaret",
@@ -715,12 +715,12 @@
   },
   {
     "id": "234",
-    "text": "¿Quién escribió los Evangelios?",
+    "text": "¿A quiénes atribuye la tradición de la Iglesia los cuatro Evangelios canónicos?",
     "options": [
-      "Algunos Apóstoles y discípulos de Jesús",
-      "Unos historiadores",
-      "San Pedro y San Pablo",
-      "Jesús"
+      "Mateo, Marcos, Lucas y Juan",
+      "Pedro, Pablo, Santiago y Judas",
+      "Mateo, Pedro, Lucas y Pablo",
+      "Marcos, Andrés, Felipe y Juan"
     ],
     "mode": null,
     "correct": 0,
@@ -790,7 +790,7 @@
       "Estuvo muy enfermo, pero Jesús lo curó",
       "Resucitó cuando murió Jesús",
       "Estaba ya en el sepulcro, pero Jesús lo resucitó",
-      "Murió y Jesús consoló a sus hermanas"
+      "Murió y permaneció en el sepulcro sin que Jesús lo resucitara"
     ],
     "mode": null,
     "correct": 2,
@@ -813,12 +813,12 @@
   },
   {
     "id": "245",
-    "text": "¿Por qué Jesús maldijo a la higuera?",
+    "text": "Según Marcos 11,12-14, ¿qué encontró Jesús al acercarse a la higuera que después maldijo?",
     "options": [
-      "Porque no tenía hojas",
-      "Porque no daba fruto",
-      "Porque fue plantada en un lugar santo",
-      "Porque no era tiempo de higos"
+      "Un árbol sin hojas",
+      "Hojas, pero ningún fruto",
+      "Una higuera recién plantada",
+      "Frutos amargos"
     ],
     "mode": null,
     "correct": 1,
@@ -841,7 +841,7 @@
   },
   {
     "id": "251",
-    "text": "¿Cuál de los siguientes no es un Evangelista?",
+    "text": "¿Cuál de los siguientes no da nombre a uno de los cuatro Evangelios canónicos?",
     "options": [
       "Mateo",
       "Marcos",
@@ -925,7 +925,7 @@
   },
   {
     "id": "261",
-    "text": "¿Qué evangelista sostiene que no todo lo que dijo Jesús se encuentra en los Evangelios?",
+    "text": "¿Qué evangelista afirma que muchos otros signos de Jesús no están escritos en su libro?",
     "options": [
       "Juan",
       "Lucas",
@@ -1065,7 +1065,7 @@
   },
   {
     "id": "315",
-    "text": "¿Qué ordenó hacer el rey con el talento del que sólo había recibido uno?",
+    "text": "En la parábola de los talentos, ¿qué ordenó hacer el señor con el talento del servidor que había recibido uno?",
     "options": [
       "Que se lo devolvieran",
       "Que se lo dieran al que tenía cinco",
@@ -1079,7 +1079,7 @@
   },
   {
     "id": "316",
-    "text": "¿En qué lugar sudó Jesús sangre?",
+    "text": "¿En qué lugar Jesús oró antes de su arresto, cuando Lucas describe su sudor semejante a gotas de sangre?",
     "options": [
       "En el Gólgota",
       "En el Cenáculo",
@@ -1121,7 +1121,7 @@
   },
   {
     "id": "323",
-    "text": "¿Cuál fue el primer milagro de Jesús?",
+    "text": "Según el Evangelio de san Juan, ¿cuál fue el primero de los signos de Jesús?",
     "options": [
       "Devolvió la vista al ciego Bartimeo",
       "Resucitó a Lázaro",
@@ -1247,10 +1247,10 @@
   },
   {
     "id": "336",
-    "text": "¿Por qué decimos que Jesús es el Hijo de Dios?",
+    "text": "Según el Credo niceno-constantinopolitano, ¿qué expresa la filiación divina de Jesús?",
     "options": [
       "Quería mucho a su Padre Dios",
-      "Fue engendrado por Dios Padre y comparte su naturaleza",
+      "Es engendrado, no creado, y de la misma naturaleza que el Padre",
       "Todos somos hijos de Dios",
       "Hacía muchos milagros"
     ],
@@ -1289,7 +1289,7 @@
   },
   {
     "id": "343",
-    "text": "¿Cómo reconocieron los guardias a Jesús en el huerto de los olivos?",
+    "text": "Según Mateo y Marcos, ¿qué señal había convenido Judas para identificar a Jesús durante su arresto?",
     "options": [
       "Judas lo señaló entre el grupo de gente",
       "Jesús estaba solo, separado del resto",
@@ -1429,12 +1429,12 @@
   },
   {
     "id": "361",
-    "text": "¿Por qué me tengo que confesar delante de un hombre quizás tan pecador como yo?",
+    "text": "Según Jn 20,21-23, ¿en qué se funda el ministerio de perdonar los pecados en el sacramento de la Reconciliación?",
     "options": [
-      "Porque lo manda la Iglesia",
-      "Porque Jesús dio ese poder a los apóstoles",
-      "Porque convenía a los sacerdotes",
-      "Porque así lo afirmó el Concilio de Trento"
+      "En que los sacerdotes no pueden pecar",
+      "En que Cristo confió a sus discípulos el ministerio de perdonar los pecados",
+      "En que los apóstoles se atribuyeron ese poder por sí mismos",
+      "En que el Concilio de Trento creó el perdón sacramental sin fundamento evangélico"
     ],
     "mode": null,
     "correct": 1,
@@ -1443,7 +1443,7 @@
   },
   {
     "id": "362",
-    "text": "¿Cuántas veces fue “tentado” Jesús en el desierto por Satanás?",
+    "text": "¿Cuántas tentaciones concretas de Jesús en el desierto narran Mateo y Lucas?",
     "options": [
       "Una",
       "Cinco",
@@ -1543,7 +1543,7 @@
     "id": "413",
     "text": "¿Qué significa Calvario?",
     "options": [
-      "Lugar de las calaveras",
+      "Lugar de la calavera",
       "Montaña alta",
       "Lugar de sacrificio",
       "Lugar de muerte"
@@ -1611,12 +1611,12 @@
   },
   {
     "id": "422",
-    "text": "¿Qué es la Sagrada Tradición?",
+    "text": "Según la Iglesia católica, ¿qué es la Sagrada Tradición?",
     "options": [
-      "Creencias religiosas que se originaron en la Iglesia del I siglo",
-      "El Nuevo Testamento transmitido oralmente",
-      "Mensaje de Cristo, transmitido por los Apóstoles a la Iglesia",
-      "Escritos de los Santos Padres, especialmente del I siglo"
+      "Únicamente las costumbres religiosas surgidas después de los apóstoles",
+      "Solo una transmisión oral del texto del Nuevo Testamento",
+      "La transmisión viva de la fe recibida de Cristo y del Espíritu Santo por los apóstoles",
+      "Únicamente los escritos de los Santos Padres"
     ],
     "mode": null,
     "correct": 2,
@@ -1639,7 +1639,7 @@
   },
   {
     "id": "424",
-    "text": "¿Qué discípulo se quedó al pie de la cruz, mientras los demás huyeron?",
+    "text": "Según la tradición cristiana, ¿quién era el discípulo amado que estaba al pie de la cruz junto a María?",
     "options": [
       "Santo Tomás",
       "San Juan",
@@ -1681,9 +1681,9 @@
   },
   {
     "id": "431",
-    "text": "¿Qué apóstoles acudieron primero al sepulcro el día de la resurrección?",
+    "text": "Según Jn 20,1-10, ¿qué dos discípulos fueron al sepulcro tras el aviso de María Magdalena?",
     "options": [
-      "Pedro y Juan",
+      "Pedro y el discípulo amado",
       "Pedro, Juan y Santiago",
       "Pedro y Andrés",
       "Felipe y Natanael"
@@ -1695,7 +1695,7 @@
   },
   {
     "id": "432",
-    "text": "¿A quiénes conocemos como «los inocentes»?",
+    "text": "¿A quiénes conmemora la Iglesia con el nombre de Santos Inocentes?",
     "options": [
       "Gente que no cometió pecado",
       "Unos niños puros",
@@ -1709,11 +1709,11 @@
   },
   {
     "id": "433",
-    "text": "¿Qué son los gnósticos?",
+    "text": "¿Qué se entiende por gnosticismo en el contexto de los primeros siglos cristianos?",
     "options": [
       "Los sabios de Grecia",
       "Una congregación religiosa",
-      "Una secta esotérica",
+      "Diversas corrientes que atribuían a un conocimiento especial un papel decisivo en la salvación",
       "Un grupo sacerdotal judío"
     ],
     "mode": null,
@@ -1723,12 +1723,12 @@
   },
   {
     "id": "434",
-    "text": "¿Dónde se encuentra la Revelación?",
+    "text": "Según Dei Verbum 9-10, ¿qué dos realidades constituyen juntas el único depósito sagrado de la Palabra de Dios?",
     "options": [
-      "En los profetas",
-      "En la Biblia",
-      "En la Biblia y en la Tradición",
-      "En los Evangelios"
+      "Los profetas y las costumbres populares",
+      "La Biblia y los escritos apócrifos",
+      "La Sagrada Escritura y la Sagrada Tradición",
+      "Los Evangelios y las revelaciones privadas"
     ],
     "mode": null,
     "correct": 2,
@@ -1935,7 +1935,7 @@
     "id": "461",
     "text": "En la región de Tiro y Sidón, una mujer cananea le pide un milagro. ¿Qué le pide?",
     "options": [
-      "Que sane a su hija de una enfermedad",
+      "Que cure a su hija de una fiebre",
       "Que libre a su hija de un demonio",
       "Que resucite a su hijo",
       "Que resucite a su hija"
@@ -1961,7 +1961,7 @@
   },
   {
     "id": "463",
-    "text": "Jesús dijo: «Bienaventurados los que trabajan por la paz, porque...\"",
+    "text": "Jesús dijo: «Bienaventurados los que trabajan por la paz, porque…»",
     "options": [
       "…ellos serán llamados hijos de Dios",
       "…ellos heredarán la tierra",
@@ -2087,12 +2087,12 @@
   },
   {
     "id": "516",
-    "text": "¿Por qué San Pablo es llamado el Apóstol de los Gentiles?",
+    "text": "¿A quiénes designa la palabra «gentiles» en el título de san Pablo, Apóstol de los Gentiles?",
     "options": [
-      "Porque predicó a todas las gentes",
-      "Porque predicó a la tribu de los Gentiles",
-      "Porque inculcó los buenos modales",
-      "Porque predicó a los no judíos"
+      "A los habitantes de Jerusalén exclusivamente",
+      "A una tribu particular llamada los Gentiles",
+      "A quienes ejercían cargos sacerdotales en el Templo",
+      "A los pueblos no judíos"
     ],
     "mode": null,
     "correct": 3,
@@ -2187,7 +2187,7 @@
     "id": "531",
     "text": "Según la Tradición, ¿cómo murió San Pedro?",
     "options": [
-      "Crucificado como Jesús",
+      "Crucificado con la cabeza hacia arriba",
       "Crucificado boca abajo",
       "Decapitado",
       "Apedreado"
@@ -2199,7 +2199,7 @@
   },
   {
     "id": "532",
-    "text": "¿Qué apóstol no creía en la resurrección de Jesús?",
+    "text": "Según Jn 20,24-29, ¿qué apóstol exigió ver las heridas de Jesús para creer en su resurrección?",
     "options": [
       "Tomás",
       "Tadeo",
@@ -2230,9 +2230,9 @@
     "text": "¿Qué es el Evangelio de Judas?",
     "options": [
       "Un libro escrito por Judas Iscariote",
-      "Un escrito de una secta gnóstica",
+      "Un escrito apócrifo asociado a corrientes gnósticas antiguas",
       "Una epístola de Judas Tadeo",
-      "Un libro no conocido del Evangelio"
+      "Un quinto Evangelio canónico"
     ],
     "mode": null,
     "correct": 1,
@@ -2283,12 +2283,12 @@
   },
   {
     "id": "542",
-    "text": "¿Qué hizo Jesús cuando se les acercaron para cobrarles el impuesto (el didracma)?",
+    "text": "Según Mateo 17,24-27, ¿qué le indicó Jesús a Pedro que hiciera para obtener la moneda con que pagar el impuesto del Templo?",
     "options": [
-      "Dijo: «Denle al César lo que es del César, y a Dios lo que es de Dios»",
-      "Le pidió a Judas que pagara el impuesto de todos ellos",
-      "No pagó el impuesto, pues dijo: «los hijos están exentos».",
-      "Le pidió a Pedro que vaya al mar y pesque un pez"
+      "Que recaudara dinero de los discípulos",
+      "Que pidiera un préstamo a Judas",
+      "Que vendiera sus redes",
+      "Que fuera al mar y pescara un pez"
     ],
     "mode": null,
     "correct": 3,
@@ -2353,12 +2353,12 @@
   },
   {
     "id": "551",
-    "text": "¿Por qué la mujer de Poncio Pilato le pedía a éste que dejara libre a Jesús?",
+    "text": "Según Mateo 27,19, ¿qué experiencia llevó a la esposa de Pilato a intervenir en favor de Jesús?",
     "options": [
-      "Porque tenía compasión de Él",
-      "Porque así lo había visto en sueños",
-      "Porque era discípula de Jesús",
-      "Porque se daba cuenta de que era inocente"
+      "Una conversación con Jesús en el Templo",
+      "Un sueño en el que sufrió mucho a causa de Jesús",
+      "Una visita de María a su casa",
+      "Una carta de los discípulos"
     ],
     "mode": null,
     "correct": 1,
@@ -2367,7 +2367,7 @@
   },
   {
     "id": "552",
-    "text": "¿Cómo se llamó el discípulo de Jesús que solía visitarlo de noche?",
+    "text": "Según Jn 3,1-2, ¿cómo se llamaba el fariseo que visitó a Jesús de noche?",
     "options": [
       "Nicodemo",
       "Simón de Cirene",
@@ -2381,7 +2381,7 @@
   },
   {
     "id": "553",
-    "text": "Felipe, apóstol del Señor, llamó a un amigo suyo para que también siga a Jesús. ¿A quién llamó?",
+    "text": "Según Jn 1,43-51, ¿a quién invitó el apóstol Felipe a conocer a Jesús?",
     "options": [
       "Bartimeo",
       "Santiago",
@@ -2409,9 +2409,9 @@
   },
   {
     "id": "555",
-    "text": "En cuál de los siguientes textos no se narra la Ascensión del Señor?",
+    "text": "¿En cuál de estos textos no se narra una escena de la Ascensión del Señor, aunque se aluda a su subida al Padre?",
     "options": [
-      "Evangelio según San Marcos",
+      "Evangelio según san Marcos (final largo)",
       "Evangelio según San Lucas",
       "Hechos de los Apóstoles",
       "Evangelio según San Juan"
@@ -2437,7 +2437,7 @@
   },
   {
     "id": "561",
-    "text": "¿A qué tribu pertenecía la ciudad de Belén?",
+    "text": "¿En el territorio de qué tribu se encontraba Belén de Judea?",
     "options": [
       "José",
       "Judá",
@@ -2451,7 +2451,7 @@
   },
   {
     "id": "562",
-    "text": "¿Cómo murió San Pablo?",
+    "text": "Según la tradición cristiana, ¿cómo murió san Pablo?",
     "options": [
       "Decapitado",
       "Apedreado",
@@ -2549,7 +2549,7 @@
   },
   {
     "id": "613",
-    "text": "¿Quién defiende a San Pedro y a San Juan frente al Sanedrín?",
+    "text": "Según Hch 5,34-39, ¿qué doctor de la Ley aconsejó al Sanedrín dejar en libertad a los apóstoles?",
     "options": [
       "Ananías",
       "Nicodemo",
@@ -2633,7 +2633,7 @@
   },
   {
     "id": "623",
-    "text": "¿Cómo se llamaba el abuelo materno de Jesús?",
+    "text": "Según la tradición cristiana, ¿cómo se llamaba el padre de María, abuelo materno de Jesús?",
     "options": [
       "Jacob",
       "Simón",
@@ -2675,7 +2675,7 @@
   },
   {
     "id": "626",
-    "text": "¿Con qué otro nombre es conocido el apóstol y evangelista Mateo?",
+    "text": "¿Con qué personaje llamado por Jesús en Marcos y Lucas identifica la tradición al apóstol y evangelista Mateo?",
     "options": [
       "Saulo",
       "Leví",
@@ -2703,7 +2703,7 @@
   },
   {
     "id": "632",
-    "text": "¿Dónde mencionó por primera vez Jesús que teníamos que «comer su carne» para tener vida eterna?",
+    "text": "Según Jn 6,48-59, ¿dónde pronunció Jesús el discurso en el que habló de comer su carne para tener vida eterna?",
     "options": [
       "En el Cenáculo durante la Última Cena",
       "En Cafarnaúm",
@@ -2731,7 +2731,7 @@
   },
   {
     "id": "634",
-    "text": "¿De dónde era natural Felipe?",
+    "text": "Según Jn 1,44, ¿de dónde era natural el apóstol Felipe?",
     "options": [
       "Betsaida",
       "Cafarnaúm",
@@ -2787,7 +2787,7 @@
   },
   {
     "id": "642",
-    "text": "¿Dónde se produjo la Ascensión?",
+    "text": "Según Lc 24,50-53, ¿cerca de qué localidad se produjo la Ascensión?",
     "options": [
       "Cerca de Belén",
       "Cerca de Nazaret",
@@ -2815,7 +2815,7 @@
   },
   {
     "id": "644",
-    "text": "¿Cómo se llamaba el demonio a quien Jesús preguntó su nombre?",
+    "text": "¿Qué nombre recibió Jesús como respuesta al preguntar al espíritu impuro cómo se llamaba, según Mc 5,9?",
     "options": [
       "Lucifer",
       "Legión",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "651",
-    "text": "El Domingo de Ramos, unos extranjeros le pidieron a Felipe hablar con Jesús, ¿de qué nacionalidad eran?",
+    "text": "En Jn 12,20-22, después del relato de la entrada de Jesús en Jerusalén, ¿de qué pueblo eran quienes pidieron a Felipe ver a Jesús?",
     "options": [
       "Griegos",
       "Fenicios",
@@ -2871,7 +2871,7 @@
   },
   {
     "id": "652",
-    "text": "¿Por qué Herodes encarceló a Juan el Bautista?",
+    "text": "Según Mc 6,17-20, ¿por qué Herodes Antipas había encarcelado a Juan el Bautista?",
     "options": [
       "Porque predicaba sin su consentimiento",
       "Porque criticaba al rey por estar conviviendo con su cuñada",
@@ -2941,7 +2941,7 @@
   },
   {
     "id": "661",
-    "text": "¿Dónde se organizó el primer concilio de la Iglesia?",
+    "text": "¿En qué ciudad se celebró la reunión apostólica narrada en Hch 15, conocida como concilio de los Apóstoles?",
     "options": [
       "Jerusalén",
       "Roma",
@@ -2969,7 +2969,7 @@
   },
   {
     "id": "663",
-    "text": "¿Qué le pidió Jesús a la Samaritana?",
+    "text": "Según Jn 4,7, ¿qué le pidió Jesús a la samaritana al comenzar el diálogo?",
     "options": [
       "Solo conversó con ella",
       "Que le diera de comer",
@@ -2983,7 +2983,7 @@
   },
   {
     "id": "664",
-    "text": "¿Cuántas son las bienaventuranzas?",
+    "text": "¿Cuántas bienaventuranzas de Mateo 5 enumera el Catecismo en el numeral 1716?",
     "options": [
       "Cuatro",
       "Cinco",
@@ -3025,21 +3025,21 @@
   },
   {
     "id": "A1",
-    "text": "¿Cuáles son los «infiernos» a los que descendió Jesús después de su muerte?",
+    "text": "Según el CIC 633, ¿cómo llama la Escritura a la morada de los muertos a la que descendió Cristo?",
     "options": [
-      "El infierno de Satanás",
+      "La gehena de los condenados",
       "El Purgatorio",
-      "El «Seno de Abraham»",
-      "El Limbo"
+      "El Sheol o Hades",
+      "El paraíso terrestre"
     ],
     "mode": null,
     "correct": 2,
     "reference": "Lc 16,22-26; CIC 632-637",
-    "explanation": "Los infiernos del Credo designan la morada de los muertos, no el infierno de los condenados. Cristo libera a los justos que esperaban la salvación, representados por el seno de Abraham."
+    "explanation": "El descenso a los infiernos se refiere a la morada de los muertos, no a la condenación eterna. Allí esperaban los justos su liberación; la imagen del seno de Abraham expresa esa espera. Cristo no descendió para liberar a los condenados, sino a los justos que lo habían precedido."
   },
   {
     "id": "A2",
-    "text": "¿Qué significa Abraham?",
+    "text": "Según Gn 17,5, ¿qué significado da el relato bíblico al cambio de nombre de Abrán por Abraham?",
     "options": [
       "Padre de la religión",
       "Padre de muchas naciones",
@@ -3067,7 +3067,7 @@
   },
   {
     "id": "A4",
-    "text": "¿A qué hora murió Jesús?",
+    "text": "Según los Evangelios sinópticos, ¿en torno a qué hora murió Jesús?",
     "options": [
       "A la hora sexta",
       "A la hora nona",
@@ -3081,12 +3081,12 @@
   },
   {
     "id": "A5",
-    "text": "¿Qué son los Evangelios Apócrifos?",
+    "text": "¿Qué caracteriza a los evangelios apócrifos?",
     "options": [
-      "Son libros déutero canónicos",
-      "Evangelios de la Infancia de Jesús",
-      "Evangelios escritos por María Magdalena",
-      "Libros sobre Cristo, pero no reconocidos como revelados"
+      "Son libros deuterocanónicos del Antiguo Testamento",
+      "Todos narran exclusivamente la infancia de Jesús",
+      "Todos fueron escritos por María Magdalena",
+      "Son escritos que reciben el nombre de evangelios pero no forman parte del canon bíblico"
     ],
     "mode": null,
     "correct": 3,
@@ -3095,7 +3095,7 @@
   },
   {
     "id": "A6",
-    "text": "¿Qué paso en Betania, en la casa de Simón el leproso?",
+    "text": "¿Qué pasó en Betania, en la casa de Simón el leproso, según Mateo y Marcos?",
     "options": [
       "Jesús lo curó de la lepra",
       "Jesús curó a la hija de Simón",
@@ -3109,7 +3109,7 @@
   },
   {
     "id": "A7",
-    "text": "¿Cuánto le llevaba San Juan Bautista a Jesús?",
+    "text": "Según la cronología del relato de Lucas 1, ¿qué diferencia de edad aproximada había entre Juan Bautista y Jesús?",
     "options": [
       "Seis meses",
       "Un año",
@@ -3123,7 +3123,7 @@
   },
   {
     "id": "A8",
-    "text": "¿Cuántos años llevaba paralítico el hombre que estaba junto a la piscina Probática y que Jesús curó?",
+    "text": "Según Jn 5,5, ¿cuántos años llevaba enfermo el hombre que Jesús curó junto a la piscina de Betesda (Probática)?",
     "options": [
       "40",
       "38",
@@ -3179,7 +3179,7 @@
   },
   {
     "id": "A12",
-    "text": "¿Quién fue el tercer rey de Israel?",
+    "text": "¿Quién sucedió a David como rey de Israel antes de la división del reino?",
     "options": [
       "Roboam",
       "Salomón",
@@ -3235,7 +3235,7 @@
   },
   {
     "id": "A16",
-    "text": "¿Cómo se llamó el cristiano que quiso comprar con dinero el poder de los Apóstoles?",
+    "text": "Según Hch 8,18-24, ¿cómo se llamaba el hombre que ofreció dinero a los apóstoles para obtener su poder?",
     "options": [
       "Esteban",
       "Cornelio",
@@ -3249,7 +3249,7 @@
   },
   {
     "id": "A17",
-    "text": "¿Cuándo inició San Juan Bautista su predicación?",
+    "text": "Según Lc 3,1-6, ¿en qué año del gobierno de Tiberio comenzó la predicación de Juan Bautista?",
     "options": [
       "En el año quinto del imperio de Tiberio César",
       "En el año decimoquinto del imperio de Tiberio César",
@@ -3375,7 +3375,7 @@
   },
   {
     "id": "A26",
-    "text": "¿La esposa de Isaac se llamó?",
+    "text": "¿Cómo se llamaba la esposa de Isaac?",
     "options": [
       "Rebeca",
       "Sara",
@@ -3389,11 +3389,11 @@
   },
   {
     "id": "A27",
-    "text": "¿Cómo se llama el centurión que fue bautizado por San Pedro y recibió el Espíritu Santo con su familia?",
+    "text": "¿Cómo se llamaba el centurión que recibió el Espíritu Santo junto a los suyos y cuyo bautismo ordenó san Pedro?",
     "options": [
       "Cornelio",
       "Flavio Josefo",
-      "Festos",
+      "Festo",
       "Aurelio"
     ],
     "mode": null,
@@ -3403,7 +3403,7 @@
   },
   {
     "id": "A28",
-    "text": "No es uno de los profetas",
+    "text": "¿Cuál de los siguientes nombres no da título a un libro profético del Antiguo Testamento?",
     "options": [
       "Ezequías",
       "Oseas",
@@ -3445,7 +3445,7 @@
   },
   {
     "id": "A31",
-    "text": "¿Quién de las siguientes mujeres no acudió, muy de mañana, el día de la resurrección al sepulcro?",
+    "text": "Según Mc 16,1, ¿cuál de estas mujeres no figura entre las que compraron aromas para ir al sepulcro?",
     "options": [
       "María Magdalena",
       "Salomé",
@@ -3459,11 +3459,11 @@
   },
   {
     "id": "A32",
-    "text": "¿Cómo se llamaba el padre de los cristianos Alejandro y Rufo?",
+    "text": "Según Mc 15,21, ¿cómo se llamaba el padre de Alejandro y Rufo?",
     "options": [
       "Cornelio",
       "Cipriano",
-      "Simón",
+      "Simón de Cirene",
       "Rubén"
     ],
     "mode": null,
@@ -3473,10 +3473,10 @@
   },
   {
     "id": "A33",
-    "text": "Para sustituir a Judas los Apóstoles eligieron entre dos candidatos. ¿Quién no resultó elegido?",
+    "text": "Según Hch 1,23-26, ¿quién fue el otro candidato propuesto junto a Matías para sustituir a Judas Iscariote?",
     "options": [
       "Juan",
-      "José",
+      "José Barsabás, llamado Justo",
       "Simón",
       "Pablo"
     ],
@@ -3515,7 +3515,7 @@
   },
   {
     "id": "A36",
-    "text": "¿Quién fue el segundo rey de Israel?",
+    "text": "¿Quién, tras reinar primero en Judá, fue reconocido como rey por todas las tribus de Israel?",
     "options": [
       "Herodes",
       "Saúl",
@@ -3524,8 +3524,8 @@
     ],
     "mode": null,
     "correct": 2,
-    "reference": "2 Sm 5,1-5; 7,12-16",
-    "explanation": "David reina primero en Hebrón y luego en Jerusalén. La promesa hecha a su dinastía adquiere especial relevancia para la esperanza mesiánica."
+    "reference": "2 Sm 2,4.8-11; 5,1-5",
+    "explanation": "Tras la muerte de Saúl, David reinó primero sobre Judá, mientras Isbaal, hijo de Saúl, gobernó parte de Israel. Más tarde las tribus reconocieron a David como rey de todo Israel. La sucesión tradicional de la monarquía unida es Saúl, David y Salomón."
   },
   {
     "id": "A37",
@@ -3571,7 +3571,7 @@
   },
   {
     "id": "A40",
-    "text": "¿Quién era el Sumo Sacerdote que juzgó a Jesús?",
+    "text": "Según Mt 26,57-68, ¿a qué sumo sacerdote llevaron a Jesús para comparecer ante el Sanedrín?",
     "options": [
       "Anás",
       "Gamaliel",
@@ -3587,7 +3587,7 @@
     "id": "A41",
     "text": "Según Mateo 14,3, ¿de quién era esposa Herodías antes de unirse a Herodes Antipas?",
     "options": [
-      "La esposa de Herodes",
+      "La esposa de Herodes el Grande",
       "La esposa de Salomón",
       "La esposa de Filipo",
       "La esposa de Pilato"
@@ -3599,9 +3599,9 @@
   },
   {
     "id": "A42",
-    "text": "El diácono Felipe, movido por el Espíritu Santo, convirtió a un eunuco. ¿De qué país era?",
+    "text": "Según Hch 8,26-40, ¿de qué región o reino procedía el funcionario de la reina Candace?",
     "options": [
-      "Etiopía",
+      "Etiopía (el antiguo reino de Kush)",
       "Egipto",
       "Líbano",
       "Samaria"
