@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.9.3 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.9.4 para 2 a 6 jugadores locales.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -22,3 +22,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.9.3 para 2 a 6 jugadores l
 - v0.9.2: se elimina el logo grande de portada (se conservan símbolo e iconos). Inicio compacto, instalación secundaria, nombres conservados al cambiar la cantidad, ayudas desplegables y barras de progreso. Animación discreta de entrada, último dado, desplazamiento de peones y revelación de tarjetas; respeta la preferencia de movimiento reducido. No altera tiradas, reloj, preguntas, reglas ni formato de guardado. CSS y módulos con versión explícita para evitar mezclar recursos de distintas versiones.
 
 - v0.9.3: corrección de la animación en la tirada inicial, comprobada con una partida nueva y navegación entre tablero y pregunta en DOM simulado. Nueva caché para evitar retener el código anterior.
+
+- v0.9.4: las ilustraciones de Providencia y comodines sustituyen al texto visible duplicado en las ventanas, resultados e inventarios. El atributo alt conserva el nombre y las reglas completas vigentes; si falla la imagen se muestra el texto de respaldo. Se conservan las cantidades, el destinatario y los avisos dinámicos. Las imágenes del inventario se muestran a tamaño legible.
