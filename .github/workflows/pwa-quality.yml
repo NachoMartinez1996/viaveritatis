@@ -16,3 +16,8 @@ jobs:
         env:
           PWA_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python3 tools/check_pwa.py
+
+      - name: Pruebas de juego y cuadernillo
+        run: |
+          node tests/regression.cjs
+          node tests/booklet.cjs
