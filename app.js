@@ -16,6 +16,7 @@ async function copyShare(value){
   }
   shareStatus.textContent=copied?(value===shareURL?"Enlace copiado.":"Mensaje y enlace copiados."):"No se pudo copiar automáticamente. El texto quedó seleccionado para copiarlo.";
 }
+$("shareMessage").onclick=()=>copyShare(shareText+"\n"+shareURL);
 $("shareCopy").onclick=()=>copyShare(shareURL);
 $("shareNative").onclick=async()=>{if(typeof navigator.share!=="function"){await copyShare(shareText+"\n"+shareURL);return}try{await navigator.share({title:"Via Veritatis",text:shareText,url:shareURL});shareStatus.textContent="Enlace compartido."}catch(e){if(e.name!=="AbortError")await copyShare(shareText+"\n"+shareURL)}};
 shareLink.onclick=()=>shareLink.select();
