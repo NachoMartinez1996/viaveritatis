@@ -78,7 +78,6 @@ body.in-game main{max-width:1400px;padding:.25rem .7rem}
 @media(prefers-reduced-motion:reduce){.clock-fill,.answer-choice{transition:none}}
 
 /* Arte definitivo del autor: capa original sin filtros ni rellenos sobre la ilustración. */
-.cover-logo{display:block;width:min(220px,60%);height:auto;max-height:220px;object-fit:contain;margin:.3rem auto 1rem;border-radius:14px;background:#fff}
 #gameBoard{background:linear-gradient(155deg,#c5a969,#49375e);isolation:isolate}
 .board-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:0;pointer-events:none}
 #gameBoard .spot{z-index:1}
@@ -89,3 +88,32 @@ body.in-game main{max-width:1400px;padding:.25rem .7rem}
 #gameBoard.illustrated .pawn{box-shadow:0 2px 6px #000c,0 0 0 1px #fffa}
 .dialog-card-image{max-height:46dvh;object-fit:contain;border-radius:9px}
 @media(max-width:760px){.dialog-card-image{max-height:40dvh}}
+
+/* 0.9.2 · Inicio compacto y movimiento discreto */
+body:not(.in-game){background:radial-gradient(ellipse at 50% 0%,#d9a52b15,transparent 55%),var(--bg)}
+body:not(.in-game) header,body:not(.in-game) main,body:not(.in-game) footer{max-width:760px}
+body:not(.in-game) header{padding-block:.85rem .3rem}
+body:not(.in-game) header h1{font-size:clamp(1.55rem,4vw,2.2rem);margin:0}
+body:not(.in-game) header p{font-size:.85rem;margin:0}
+body:not(.in-game) .brand{width:44px;height:44px;max-width:44px;max-height:44px}
+#play{border-top:4px solid var(--gold);box-shadow:0 10px 30px #1814210c;padding:clamp(1rem,4vw,1.75rem)}
+.setup-heading h2{font-family:Georgia,serif;font-size:clamp(1.6rem,5vw,2.2rem);line-height:1.15;margin:.2rem 0 .65rem}
+.setup-heading .turn-kicker{color:var(--muted)}
+.setup-intro{margin-bottom:1.2rem}.setup-intro p{max-width:55ch}
+.setup-title{font-size:1rem;margin:1rem 0 .6rem}
+.setup-count{max-width:220px;margin-bottom:.9rem}
+.setup-names{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.setup-player{border:1px solid var(--line);border-radius:12px;padding:.65rem;background:var(--bg)}
+.setup-player-label{display:flex;align-items:center;gap:.5rem;font-size:.84rem;font-weight:650}
+.setup-player input{min-height:42px}
+.setup-error:empty{display:none}.setup-error{color:var(--bad);margin-top:.5rem}
+#play .start-game{width:100%;min-height:48px;background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-size:1.05rem}
+.setup-rules{margin-top:1rem;border-top:1px solid var(--line);padding-top:.75rem;font-size:.9rem;color:var(--muted)}
+.setup-rules summary{cursor:pointer;font-weight:700;color:var(--ink)}.setup-rules p{margin:.65rem 0 0}
+#install{padding:1rem;font-size:.86rem}#install h2{font-size:1rem}#install button{font-size:.85rem}
+.player-progress{flex:1;min-width:0}.player-progress>span{overflow-wrap:anywhere}.player-track{height:4px;background:var(--line);border-radius:8px;margin-top:4px;overflow:hidden}.player-fill{height:100%;border-radius:8px;border:1px solid #766a7b55}
+.turn-dialog .turn-tools{position:sticky;top:0;z-index:3;background:var(--panel);padding:.35rem 0}
+.dialog-card-image{box-shadow:0 5px 20px #0003}
+button:active:not(:disabled){transform:scale(.98)}
+@media(max-width:480px){.setup-names{grid-template-columns:1fr}body:not(.in-game) header{gap:.5rem;padding-inline:.8rem}body:not(.in-game) #theme{font-size:.76rem;padding:.4rem}.setup-count{max-width:none}body:not(.in-game) main{padding:.75rem}}
+@media(prefers-reduced-motion:reduce){button:active:not(:disabled){transform:none}*,*::before,*::after{scroll-behavior:auto!important}}

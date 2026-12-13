@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.9.1 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.9.2 para 2 a 6 jugadores locales.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -18,3 +18,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.9.1 para 2 a 6 jugadores l
 - Interfaz de mesa: tablero permanente durante la partida, turno en diálogo superpuesto, adaptable a escritorio y móvil. Botón Ver tablero; el tiempo sigue corriendo al consultarlo. Resultado visual con las cuatro opciones, correcta en verde, selección incorrecta en rojo y descartadas identificadas; la elección se guarda con la partida. Los resultados anteriores a esta versión no pueden reconstruir una selección que no fue guardada.
 
 - v0.9.1: logo en el inicio, tablero original sin velo ni relleno de casillas, 16 tarjetas de Providencia, cinco comodines, símbolo e iconos PWA. Se mantiene el respaldo visual si falla el tablero. Pendiente la verificación en un navegador real.
+
+- v0.9.2: se elimina el logo grande de portada (se conservan símbolo e iconos). Inicio compacto, instalación secundaria, nombres conservados al cambiar la cantidad, ayudas desplegables y barras de progreso. Animación discreta de entrada, último dado, desplazamiento de peones y revelación de tarjetas; respeta la preferencia de movimiento reducido. No altera tiradas, reloj, preguntas, reglas ni formato de guardado. CSS y módulos con versión explícita para evitar mezclar recursos de distintas versiones.
