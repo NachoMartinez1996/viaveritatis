@@ -42,7 +42,7 @@ function setup(){const intro=add(host,"div",undefined,"setup-intro");add(intro,"
 let boardOnly=false,lastScene="",lastRollKey="",lastTaskKey="";
 const allowMotion=()=>typeof matchMedia==="function"&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
 function animateVisual(el,frames,options){if(allowMotion()&&typeof el?.animate==="function")el.animate(frames,options)}
-function rollVisualKey(s){return s?[s.round,s.index,s.qid||"",...s.rolls].join("|"):""}
+function rollVisualKey(s){return s?[s.round,s.index,s.qid||"",...(s.rolls||[])].join("|"):""}
 function pawnLocations(board){const out=new Map();if(!board?.querySelectorAll)return out;for(const node of board.querySelectorAll("[data-player]")){const rect=node.getBoundingClientRect();if(rect.width&&rect.height)out.set(node.dataset.player,rect)}return out}
 function animatePawns(board,old){if(!allowMotion()||!board?.querySelectorAll)return;for(const node of board.querySelectorAll("[data-player]")){const prev=old.get(node.dataset.player);if(!prev)continue;const now=node.getBoundingClientRect(),dx=prev.left-now.left,dy=prev.top-now.top;if(Math.abs(dx)+Math.abs(dy)>2)animateVisual(node,[{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"translate(0,0)"}],{duration:460,easing:"cubic-bezier(.2,.75,.2,1)"})}}
 function sceneKey(){return S?[S.round,S.index,S.phase,S.responder,S.qid].join("|"):"setup"}
