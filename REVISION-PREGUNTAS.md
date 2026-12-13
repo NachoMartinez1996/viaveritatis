@@ -25,3 +25,22 @@
 - 512: se precisa que el relato es el de Lucas, sin cambiar opciones ni clave. Se explican las diferencias con los demás evangelios. Fuentes: https://www.vatican.va/content/john-paul-ii/es/audiences/1988/documents/hf_jp-ii_aud_19881130.html y https://www.vatican.va/content/john-paul-ii/es/audiences/1983/documents/hf_jp-ii_aud_19830914.html .
 - 111, 112, 113, 352 y 646: notas breves con referencias bíblicas y, cuando corresponde, catequísticas. Son ampliaciones nuevas, no transcripciones de anotaciones del autor.
 - Las notas aparecen después de responder o agotar el tiempo, sean correctas o incorrectas las respuestas. No se alteran las otras preguntas ni las claves.
+
+## Beta 0.7.1: catequesis completa
+
+Se añadieron 252 notas nuevas, con referencias para las 258 preguntas. Se preservaron todos los enunciados, opciones y claves de la beta 0.6.0. Las notas son aportes editoriales nuevos, no transcripciones del cuadernillo. Referencias bíblicas y catequísticas propuestas para revisión del autor; no todas fueron cotejadas individualmente con una edición externa.
+
+### Enunciados que conviene precisar (sin modificar todavía)
+
+- 515: Epulón es una denominación tradicional, no el nombre propio del rico de Lucas. Propuesta: «¿Con qué denominación tradicional se conoce al rico de la parábola del pobre Lázaro?». Véase Francisco, audiencia del 18/5/2016: https://www.vatican.va/content/francesco/es/audiences/2016/documents/papa-francesco_20160518_udienza-generale.html
+- 656: Santiago es el primero de los Doce cuyo martirio narra Hechos; Judas murió antes. Propuesta: «¿Qué apóstol de los Doce fue el primero cuyo martirio narra el libro de los Hechos?».
+- 212 y 465: edad y orden de muerte de Juan son tradición, no cronología bíblica demostrada. Añadir «Según la tradición».
+- 616: precisar «Según el Evangelio de san Juan» (Jn 20,11-18); los relatos pascuales tienen secuencias diferentes.
+- 666: Jn 1,35-42 identifica a Andrés pero no nombra al segundo discípulo. La identificación con Juan es tradicional.
+- 242: el título documentado de Pilato es prefecto. A24: Arquelao fue etnarca de Judea, no rey.
+- A25: especificar «Según Marcos»; Juan ofrece otra cronología.
+- A41: diferenciar el relato evangélico y el testimonio de Flavio Josefo sobre el marido de Herodías.
+- 252: precisar el relato y la edición bíblica, por variantes entre Gerasa y Gadara.
+- 514: la carta de Santiago no permite identificar inequívocamente a su autor entre los homónimos del Nuevo Testamento.
+
+Fuentes consultadas para algunas notas: Catecismo de la Iglesia Católica (https://www.vatican.va/archive/catechism_sp/index_sp.html), Francisco sobre san José (https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html), Juan Pablo II sobre Joaquín y Ana (https://www.vatican.va/content/john-paul-ii/es/angelus/1999/documents/hf_jp-ii_ang_25071999.html), Benedicto XVI sobre Pedro y Pablo (https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060629_sts-peter-paul.html).
