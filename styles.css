@@ -132,3 +132,7 @@ button:active:not(:disabled){transform:scale(.98)}
 
 /* Compartir la aplicación, también instalada y sin servicios externos. */
 body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;font-size:.9rem}#shareSection h2{font-size:1rem}#shareSection p{margin:.4rem 0 .7rem}.share-dialog .share-qr{display:block;width:min(100%,230px);height:auto;aspect-ratio:1;margin:.6rem auto 1rem;border-radius:8px;background:white}.share-dialog label{display:block;font-size:.82rem;font-weight:650;margin:.5rem 0}.share-dialog input{width:100%;min-width:0;padding:.65rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:.85rem}.share-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}.share-actions button{flex:1;min-height:44px}#shareStatus{font-size:.85rem;margin:.5rem 0 0}#shareStatus:empty{display:none}
+
+/* Actualización visible y compartir texto o enlace. */
+#updateStatus{flex-basis:100%;width:100%;font-size:.78rem;color:var(--muted);margin:0;text-align:right}#updateStatus:empty{display:none}header{flex-wrap:wrap}#update{white-space:normal;max-width:12rem}#shareManual{width:100%;min-height:5rem;margin-top:.6rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.6rem}.share-message{font-size:.9rem;line-height:1.5;color:var(--muted)}
+@media(max-width:480px){#update{font-size:.75rem;max-width:9rem}#updateStatus{text-align:left}}
