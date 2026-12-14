@@ -28,7 +28,7 @@ releaseDetails.hidden=true;releaseDetails.style.cssText='grid-column:1/-1;flex-b
 releaseLater.type='button';releaseLater.textContent='Más tarde';releaseLater.hidden=true;releaseDetails.after(releaseLater);
 let releaseWorker=null,releaseRequest=0,deferredWorker=null;
 releaseLater.onclick=()=>{deferredWorker=reg?.waiting;releaseDetails.open=false;refreshUpdateButton();updateMessage('Actualización pendiente. Podés instalarla cuando quieras.');};
-releaseDetails.addEventListener('toggle',()=>{if(!releaseDetails.open)return;const w=reg?.waiting,request=++releaseRequest;releaseNote.textContent='Consultando novedades…';if(!w){releaseNote.textContent='No hay una versión pendiente.';return;}const channel=new MessageChannel();const finish=value=>{channel.port1.close();if(request===releaseRequest&&w===reg?.waiting)releaseNote.textContent=value;};const timer=setTimeout(()=>finish('No hay novedades detalladas disponibles para esta versión.'),2500);channel.port1.onmessage=e=>{clearTimeout(timer);const d=e.data;finish(d?.type==='PWA_RELEASE_NOTES'&&typeof d.notes==='string'&&d.notes.trim()?'Versión '+d.version+' · '+d.notes:'No hay novedades detalladas disponibles para esta versión.');};try{w.postMessage({type:'PWA_GET_RELEASE_NOTES'},[channel.port2]);}catch{clearTimeout(timer);finish('No se pudieron consultar las novedades.');}});
+releaseDetails.addEventListener('toggle',()=>{if(!releaseDetails.open)return;const w=reg?.waiting,request=++releaseRequest;releaseNote.textContent='Consultando novedades…';if(!w){releaseNote.textContent='No hay una versión pendiente.';return;}const channel=new MessageChannel();const finish=value=>{channel.port1.close();if(request===releaseRequest&&w===reg?.waiting)releaseNote.textContent=value;};const timer=setTimeout(()=>finish('No hay novedades detalladas disponibles para esta versión.'),2500);channel.port1.onmessage=e=>{clearTimeout(timer);const d=e.data;finish(PWALatest.format(d));};try{w.postMessage({type:'PWA_GET_RELEASE_NOTES'},[channel.port2]);}catch{clearTimeout(timer);finish('No se pudieron consultar las novedades.');}});
 function refreshUpdateButton(){
   const w=reg?.waiting;if(w!==releaseWorker){releaseWorker=w;releaseRequest++;releaseDetails.open=false;releaseNote.textContent='Consultá las novedades de esta versión.';}
   releaseDetails.hidden=!w||applying||deferredWorker===w;releaseLater.hidden=releaseDetails.hidden;
@@ -56,12 +56,12 @@ function activateUpdate(){
 async function checkUpdate(manual=false){
   if(checking||applying)return;
   if(!reg){if(manual)updateMessage("La actualización todavía no está disponible. Volvé a intentarlo.");return}
-  if(reg.waiting){refreshUpdateButton();if(manual&&deferredWorker===reg.waiting){deferredWorker=null;refreshUpdateButton();}else if(manual)activateUpdate();else if(deferredWorker!==reg.waiting)updateMessage("Hay una versión nueva disponible. Tocá Actualizar.");return}
+  const offered=reg.waiting,wasDeferred=offered&&deferredWorker===offered;if(manual&&wasDeferred){deferredWorker=null;refreshUpdateButton()}
   if(navigator.onLine===false){if(manual)updateMessage("Estás sin conexión. Podés seguir jugando y actualizar cuando vuelvas a conectarte.");return}
   checking=true;refreshUpdateButton();if(manual)updateMessage("Buscando una nueva versión…");
   try{
-    await reg.update();const installing=reg.installing;const state=installing?await waitForInstall(installing):null;
-    if(reg.waiting){updateMessage("Hay una versión nueva disponible. Consultá las novedades antes de actualizar.")}
+    const latest=await PWALatest.check(reg);const state=null;
+    if(latest){if(manual&&offered===latest&&!wasDeferred){activateUpdate();}else{updateMessage("Hay una versión nueva disponible. Consultá las novedades antes de actualizar.")}}
     else if(manual)updateMessage(state==="redundant"?"No se pudo descargar la nueva versión. La actual sigue disponible.":state==="installing"?"La descarga continúa. Te avisaremos cuando esté lista.":"No se encontró una versión más nueva por el momento.");
   }catch{if(manual)updateMessage("No se pudo comprobar la actualización. Revisá tu conexión y volvé a intentarlo.")}
   finally{checking=false;refreshUpdateButton()}
