@@ -492,3 +492,105 @@ Fuentes consultadas directamente para casos destacados: [CIC 456-460](https://ww
 - Explicación: Juan bautizaba como signo de conversión, preparando la venida de Cristo. Aunque los sinópticos destacan el Jordán, el Evangelio de Juan menciona también Betania, al otro lado del Jordán, y Enón, cerca de Salim, donde había abundante agua.
 - Referencias: Mt 3,5-6; Mc 1,4-9; Jn 1,28; 3,23.
 - Se conserva el ID, el índice correcto y las otras 257 preguntas.
+
+## Beta 0.11.7: equivalencia semántica y solapamiento de opciones
+
+Segunda revisión editorial de las 258 fichas (216 principales, 42 de anexo), considerando las seis parejas de opciones por ficha: tres correcta-distractor y tres distractor-distractor, 1548 parejas posibles en total. Se distinguen equivalencia estricta (sinónimos, nombres alternativos, mismo referente) y solapamiento contextual (subconjuntos, respuestas genéricas que engloban otras). Se modifican 16 fichas, incluidas precisiones de enunciado. Se mantienen identificadores, índices correctos y total de preguntas. Las pruebas de código verifican estructura y casos conocidos; no certifican equivalencia semántica universal ni sustituyen la revisión editorial. No se eliminan preguntas distintas sobre un mismo tema, ni se prohíben palabras compartidas entre opciones cuando designan alternativas distintas.
+
+Fuentes verificadas para casos destacados: [Mt 25,14-30](https://www.vatican.va/archive/ESL0506/_PUZ.HTM), [CIC 436](https://www.vatican.va/archive/catechism_sp/p1s2c2a2_sp.html), [CIC 2514-2533](https://www.vatican.va/archive/catechism_sp/p3s2c2a9_sp.html), [Compendio del Catecismo, fórmula catequética](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html), [Mt 12,24-26](https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/matteo/capitolo-12.index.html). No se ha cotejado documentalmente cada una de las 1548 parejas con fuentes independientes.
+
+### 116
+- Motivo: Pedro aparece solo y acompañado de Pablo: opciones parcialmente superpuestas. Se distingue el fundador de personajes históricos.
+- Antes: ¿Quién fundó la Iglesia Católica? — San Pedro / Cristo / Constantino, el Emperador / San Pedro y San Pablo
+- Ahora: Según la doctrina católica, ¿quién fundó la Iglesia? — San Pedro / Cristo / Constantino, el Emperador / El emperador Teodosio I
+- Correcta: Cristo
+
+### 145
+- Motivo: Redención y perdón se solapan como efectos salvíficos; se sustituye el distractor genérico por otro acontecimiento distinto.
+- Antes: ¿Qué significa la Encarnación? — La Redención de la Humanidad / La Inmaculada Concepción / El Hijo de Dios asume la naturaleza humana / Dios nos perdona
+- Ahora: ¿Qué significa la Encarnación? — La Redención de la Humanidad / La Inmaculada Concepción / El Hijo de Dios asume la naturaleza humana / La Ascensión del Señor
+- Correcta: El Hijo de Dios asume la naturaleza humana
+
+### 152
+- Motivo: No desear la mujer del prójimo y no consentir pensamientos ni deseos impuros se solapan como formulaciones del noveno mandamiento.
+- Antes: ¿Cuál es el décimo mandamiento de la Ley de Dios? — No codiciarás los bienes ajenos / No desearás la mujer de tu prójimo / No consentirás pensamientos ni deseos impuros / No levantarás falsos testimonios ni mentirás
+- Ahora: Según la fórmula catequética católica, ¿cuál es el décimo mandamiento de la Ley de Dios? — No codiciarás los bienes ajenos / Santificar las fiestas / No consentirás pensamientos ni deseos impuros / No levantarás falsos testimonios ni mentirás
+- Correcta: No codiciarás los bienes ajenos
+
+### 225
+- Motivo: La obligación de oír misa forma parte de santificar las fiestas, aunque las fórmulas sean de conjuntos distintos de mandamientos. Se evita el solapamiento.
+- Antes: ¿Cuál es el tercer mandamiento de la Ley de Dios? — Santificar las fiestas / Oír Misa entera domingos y fiestas de guardar / No tomarás el nombre de Dios en vano / Honrarás a tu padre y a tu madre
+- Ahora: Según la fórmula catequética católica, ¿cuál es el tercer mandamiento de la Ley de Dios? — Santificar las fiestas / No hurtarás / No tomarás el nombre de Dios en vano / Honrarás a tu padre y a tu madre
+- Correcta: Santificar las fiestas
+
+### 315
+- Motivo: El servidor que recibió cinco talentos fue el que llegó a tener diez (Mt 25,16.20.28). Se distingue al destinatario de la respuesta correcta y se precisan las cantidades finales.
+- Antes: En la parábola de los talentos, ¿qué ordenó hacer el señor con el talento del servidor que había recibido uno? — Que se lo devolvieran / Que se lo dieran al que tenía cinco / Que se lo dieran al que tenía diez / No hizo ninguna indicación especial
+- Ahora: En la parábola de los talentos, ¿qué ordenó hacer el señor con el talento del servidor que había recibido uno? — Que lo guardaran en el tesoro del señor / Que se lo dieran al que tenía cuatro talentos / Que se lo dieran al que tenía diez talentos / Que lo repartieran entre todos los servidores
+- Correcta: Que se lo dieran al que tenía diez talentos
+
+### 325
+- Motivo: Pedir curación y suplicar de rodillas podían describir una misma petición; se distinguen acciones concretas.
+- Antes: ¿Cómo pensaba curarse la mujer hemorroísa? — Pidiéndole a Jesús que ordene su curación / Tan solo tocándole el borde de su vestidura / Suplicándole de rodillas su curación / Pidiéndole a Jesús que le imponga las manos
+- Ahora: ¿Cómo pensaba curarse la mujer hemorroísa? — Enviando a un mensajero para pedir su curación / Tan solo tocándole el borde de su vestidura / Pidiéndole que la curara a distancia / Pidiéndole a Jesús que le imponga las manos
+- Correcta: Tan solo tocándole el borde de su vestidura
+
+### 332
+- Motivo: Enemistarse y aumentar la desconfianza describían un deterioro semejante de la relación.
+- Antes: El día que murió Jesús, ¿qué ocurrió entre Pilato y Herodes? — se enemistaron mucho / se hicieron amigos / se intercambiaron prisioneros / aumentó la desconfianza mutua
+- Ahora: Según Lc 23,12, ¿qué ocurrió entre Pilato y Herodes aquel día? — se enemistaron mucho / se hicieron amigos / se intercambiaron prisioneros / Acordaron repartirse el territorio de Judea
+- Correcta: se hicieron amigos
+
+### 355
+- Motivo: Mesías y Cristo significan ungido (CIC 436); eran dos distractores equivalentes de una pregunta negativa.
+- Antes: De los nombres siguientes, ¿cuál no corresponde a Jesús? — Emmanuel / Mesías / Cristo / Elías
+- Ahora: ¿Cuál de estos nombres o títulos no corresponde a Jesús en los Evangelios? — Emmanuel / Mesías / Hijo del Hombre / Elías
+- Correcta: Elías
+
+### 356
+- Motivo: La pareja Pedro y Juan era un subconjunto del grupo correcto; se pide el grupo completo y se ofrecen cuatro tríos.
+- Antes: ¿Qué apóstoles presenciaron la Transfiguración del Señor? — Pedro y Juan / Pedro, Santiago y Juan / Pedro, Andrés y Juan / Andrés, Pedro y Santiago
+- Ahora: ¿Qué grupo de tres apóstoles presenció la Transfiguración del Señor? — Pedro, Felipe y Juan / Pedro, Santiago y Juan / Pedro, Andrés y Juan / Andrés, Pedro y Santiago
+- Correcta: Pedro, Santiago y Juan
+
+### 414
+- Motivo: Dar todos los bienes a los pobres y venderlos para darlos a los pobres describían prácticamente la misma renuncia patrimonial.
+- Antes: ¿Cuál fue una de las promesas que le hizo Zaqueo al Señor? — Dar todos sus bienes a los pobres / Dar la mitad de sus bienes a los pobres / Devolver el doble de lo que había defraudado / Vender todo, darlo a los pobres y seguirlo
+- Ahora: ¿Cuál fue una de las promesas que le hizo Zaqueo al Señor? — Dar todos sus bienes a los pobres / Dar la mitad de sus bienes a los pobres / Devolver el doble de lo que había defraudado / Abandonar su oficio de recaudador de impuestos
+- Correcta: Dar la mitad de sus bienes a los pobres
+
+### 431
+- Motivo: Un distractor incluía a los dos discípulos correctos más un tercero; todas las opciones deben ser parejas.
+- Antes: Según Jn 20,1-10, ¿qué dos discípulos fueron al sepulcro tras el aviso de María Magdalena? — Pedro y el discípulo amado / Pedro, Juan y Santiago / Pedro y Andrés / Felipe y Natanael
+- Ahora: Según Jn 20,1-10, ¿qué dos discípulos fueron al sepulcro tras el aviso de María Magdalena? — Pedro y el discípulo amado / Santiago y Juan / Pedro y Andrés / Felipe y Natanael
+- Correcta: Pedro y el discípulo amado
+
+### 432
+- Motivo: Las expresiones niños puros e inocentes sin pecado se solapaban con el título y entre sí. Se ofrecen grupos distintos de niños en los relatos bíblicos.
+- Antes: ¿A quiénes conmemora la Iglesia con el nombre de Santos Inocentes? — Gente que no cometió pecado / Unos niños puros / Personas ingenuas / Los niños asesinados por Herodes
+- Ahora: ¿A quiénes conmemora la Iglesia con el nombre de Santos Inocentes? — Los niños que Jesús bendijo durante su ministerio / Los niños hebreos perseguidos por el faraón en Egipto / Los niños que aclamaron a Jesús en el Templo / Los niños asesinados por Herodes
+- Correcta: Los niños asesinados por Herodes
+
+### 632
+- Motivo: Dos distractores designaban el mismo Cenáculo con distintas fechas, pese a preguntar dónde. Se ofrecen cuatro lugares distintos.
+- Antes: Según Jn 6,48-59, ¿dónde pronunció Jesús el discurso en el que habló de comer su carne para tener vida eterna? — En el Cenáculo durante la Última Cena / En Cafarnaúm / En el Monte Tabor, al transfigurarse / En el Cenáculo el día de su Resurrección
+- Ahora: Según Jn 6,48-59, ¿dónde pronunció Jesús el discurso en el que habló de comer su carne para tener vida eterna? — En el Cenáculo de Jerusalén / En Cafarnaúm / En el monte de los Olivos / En la sinagoga de Nazaret
+- Correcta: En Cafarnaúm
+
+### 644
+- Motivo: Lucifer, Satanás y Belcebú pueden identificarse entre sí en interpretaciones cristianas; se emplean nombres bíblicos distintos sin exigir una clasificación demonológica.
+- Antes: ¿Qué nombre recibió Jesús como respuesta al preguntar al espíritu impuro cómo se llamaba, según Mc 5,9? — Lucifer / Legión / Belcebú / Satanás
+- Ahora: ¿Qué nombre recibió Jesús como respuesta al preguntar al espíritu impuro cómo se llamaba, según Mc 5,9? — Abadón / Legión / Asmodeo / Azazel
+- Correcta: Legión
+
+### 652
+- Motivo: Criticar una unión matrimonial del rey podía quedar incluido en la crítica genérica de su política injusta; se concreta la alternativa.
+- Antes: Según Mc 6,17-20, ¿por qué Herodes Antipas había encarcelado a Juan el Bautista? — Porque predicaba sin su consentimiento / Porque criticaba al rey por estar conviviendo con su cuñada / Por temor a que los romanos intervinieran en su gobierno / Porque criticaba la política injusta del rey
+- Ahora: Según Mc 6,17-20, ¿por qué Herodes Antipas había encarcelado a Juan el Bautista? — Porque predicaba sin su consentimiento / Porque criticaba al rey por estar conviviendo con su cuñada / Por temor a que los romanos intervinieran en su gobierno / Porque se negaba a pagar un tributo a Herodes
+- Correcta: Porque criticaba al rey por estar conviviendo con su cuñada
+
+### A3
+- Motivo: Cisjordania es una denominación geográfica moderna que se solapa con Judea y Samaria; se ofrecen regiones antiguas diferentes.
+- Antes: ¿En qué región queda Nazaret? — Galilea / Judea / Samaria / Cisjordania
+- Ahora: ¿En qué región de la Palestina del siglo I se encontraba Nazaret? — Galilea / Judea / Samaria / Idumea
+- Correcta: Galilea

@@ -71,12 +71,12 @@
   },
   {
     "id": "116",
-    "text": "¿Quién fundó la Iglesia Católica?",
+    "text": "Según la doctrina católica, ¿quién fundó la Iglesia?",
     "options": [
       "San Pedro",
       "Cristo",
       "Constantino, el Emperador",
-      "San Pedro y San Pablo"
+      "El emperador Teodosio I"
     ],
     "mode": null,
     "correct": 1,
@@ -314,7 +314,7 @@
       "La Redención de la Humanidad",
       "La Inmaculada Concepción",
       "El Hijo de Dios asume la naturaleza humana",
-      "Dios nos perdona"
+      "La Ascensión del Señor"
     ],
     "mode": null,
     "correct": 2,
@@ -351,10 +351,10 @@
   },
   {
     "id": "152",
-    "text": "¿Cuál es el décimo mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el décimo mandamiento de la Ley de Dios?",
     "options": [
       "No codiciarás los bienes ajenos",
-      "No desearás la mujer de tu prójimo",
+      "Santificar las fiestas",
       "No consentirás pensamientos ni deseos impuros",
       "No levantarás falsos testimonios ni mentirás"
     ],
@@ -645,10 +645,10 @@
   },
   {
     "id": "225",
-    "text": "¿Cuál es el tercer mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el tercer mandamiento de la Ley de Dios?",
     "options": [
       "Santificar las fiestas",
-      "Oír Misa entera domingos y fiestas de guardar",
+      "No hurtarás",
       "No tomarás el nombre de Dios en vano",
       "Honrarás a tu padre y a tu madre"
     ],
@@ -1067,15 +1067,15 @@
     "id": "315",
     "text": "En la parábola de los talentos, ¿qué ordenó hacer el señor con el talento del servidor que había recibido uno?",
     "options": [
-      "Que se lo devolvieran",
-      "Que se lo dieran al que tenía cinco",
-      "Que se lo dieran al que tenía diez",
-      "No hizo ninguna indicación especial"
+      "Que lo guardaran en el tesoro del señor",
+      "Que se lo dieran al que tenía cuatro talentos",
+      "Que se lo dieran al que tenía diez talentos",
+      "Que lo repartieran entre todos los servidores"
     ],
     "mode": null,
     "correct": 2,
-    "reference": "Mt 25,28-30",
-    "explanation": "El señor de la parábola confía bienes a sus servidores. El talento era una gran unidad de valor; la imagen invita a responder responsablemente a los dones recibidos."
+    "reference": "Mt 25,14-30",
+    "explanation": "El servidor que recibió cinco talentos ganó otros cinco; el que recibió dos ganó otros dos. El señor ordenó entregar el talento al primero, que ya tenía diez. La parábola invita a responder responsablemente a los dones recibidos."
   },
   {
     "id": "316",
@@ -1151,9 +1151,9 @@
     "id": "325",
     "text": "¿Cómo pensaba curarse la mujer hemorroísa?",
     "options": [
-      "Pidiéndole a Jesús que ordene su curación",
+      "Enviando a un mensajero para pedir su curación",
       "Tan solo tocándole el borde de su vestidura",
-      "Suplicándole de rodillas su curación",
+      "Pidiéndole que la curara a distancia",
       "Pidiéndole a Jesús que le imponga las manos"
     ],
     "mode": null,
@@ -1191,12 +1191,12 @@
   },
   {
     "id": "332",
-    "text": "El día que murió Jesús, ¿qué ocurrió entre Pilato y Herodes?",
+    "text": "Según Lc 23,12, ¿qué ocurrió entre Pilato y Herodes aquel día?",
     "options": [
       "se enemistaron mucho",
       "se hicieron amigos",
       "se intercambiaron prisioneros",
-      "aumentó la desconfianza mutua"
+      "Acordaron repartirse el territorio de Judea"
     ],
     "mode": null,
     "correct": 1,
@@ -1401,23 +1401,23 @@
   },
   {
     "id": "355",
-    "text": "De los nombres siguientes, ¿cuál no corresponde a Jesús?",
+    "text": "¿Cuál de estos nombres o títulos no corresponde a Jesús en los Evangelios?",
     "options": [
       "Emmanuel",
       "Mesías",
-      "Cristo",
+      "Hijo del Hombre",
       "Elías"
     ],
     "mode": null,
     "correct": 3,
-    "reference": "Mt 16,13-16; Mt 17,1-8",
-    "explanation": "Elías es un profeta distinto de Jesús. Algunos contemporáneos lo identificaban con él, pero Pedro confiesa que Jesús es el Mesías."
+    "reference": "Mt 1,23; Mt 16,13-16; Mt 17,1-8; Mc 10,45; CIC 436",
+    "explanation": "Cristo y Mesías significan ungido. Emmanuel y el título Hijo del Hombre también se aplican a Jesús. Elías es un profeta distinto de él: algunos contemporáneos identificaban a Jesús con Elías, pero Pedro lo confiesa como el Mesías."
   },
   {
     "id": "356",
-    "text": "¿Qué apóstoles presenciaron la Transfiguración del Señor?",
+    "text": "¿Qué grupo de tres apóstoles presenció la Transfiguración del Señor?",
     "options": [
-      "Pedro y Juan",
+      "Pedro, Felipe y Juan",
       "Pedro, Santiago y Juan",
       "Pedro, Andrés y Juan",
       "Andrés, Pedro y Santiago"
@@ -1560,7 +1560,7 @@
       "Dar todos sus bienes a los pobres",
       "Dar la mitad de sus bienes a los pobres",
       "Devolver el doble de lo que había defraudado",
-      "Vender todo, darlo a los pobres y seguirlo"
+      "Abandonar su oficio de recaudador de impuestos"
     ],
     "mode": null,
     "correct": 1,
@@ -1684,7 +1684,7 @@
     "text": "Según Jn 20,1-10, ¿qué dos discípulos fueron al sepulcro tras el aviso de María Magdalena?",
     "options": [
       "Pedro y el discípulo amado",
-      "Pedro, Juan y Santiago",
+      "Santiago y Juan",
       "Pedro y Andrés",
       "Felipe y Natanael"
     ],
@@ -1697,9 +1697,9 @@
     "id": "432",
     "text": "¿A quiénes conmemora la Iglesia con el nombre de Santos Inocentes?",
     "options": [
-      "Gente que no cometió pecado",
-      "Unos niños puros",
-      "Personas ingenuas",
+      "Los niños que Jesús bendijo durante su ministerio",
+      "Los niños hebreos perseguidos por el faraón en Egipto",
+      "Los niños que aclamaron a Jesús en el Templo",
       "Los niños asesinados por Herodes"
     ],
     "mode": null,
@@ -2705,10 +2705,10 @@
     "id": "632",
     "text": "Según Jn 6,48-59, ¿dónde pronunció Jesús el discurso en el que habló de comer su carne para tener vida eterna?",
     "options": [
-      "En el Cenáculo durante la Última Cena",
+      "En el Cenáculo de Jerusalén",
       "En Cafarnaúm",
-      "En el Monte Tabor, al transfigurarse",
-      "En el Cenáculo el día de su Resurrección"
+      "En el monte de los Olivos",
+      "En la sinagoga de Nazaret"
     ],
     "mode": null,
     "correct": 1,
@@ -2817,14 +2817,14 @@
     "id": "644",
     "text": "¿Qué nombre recibió Jesús como respuesta al preguntar al espíritu impuro cómo se llamaba, según Mc 5,9?",
     "options": [
-      "Lucifer",
+      "Abadón",
       "Legión",
-      "Belcebú",
-      "Satanás"
+      "Asmodeo",
+      "Azazel"
     ],
     "mode": null,
     "correct": 1,
-    "reference": "Mc 5,1-20; Lc 8,26-39",
+    "reference": "Mc 5,1-20; Lc 8,26-39; Ap 9,11; Tob 3,8; Lv 16,8",
     "explanation": "El nombre Legión expresa una multitud en el relato. El hombre liberado recibe la misión de anunciar lo que el Señor ha hecho por él."
   },
   {
@@ -2876,7 +2876,7 @@
       "Porque predicaba sin su consentimiento",
       "Porque criticaba al rey por estar conviviendo con su cuñada",
       "Por temor a que los romanos intervinieran en su gobierno",
-      "Porque criticaba la política injusta del rey"
+      "Porque se negaba a pagar un tributo a Herodes"
     ],
     "mode": null,
     "correct": 1,
@@ -3053,12 +3053,12 @@
   },
   {
     "id": "A3",
-    "text": "¿En qué región queda Nazaret?",
+    "text": "¿En qué región de la Palestina del siglo I se encontraba Nazaret?",
     "options": [
       "Galilea",
       "Judea",
       "Samaria",
-      "Cisjordania"
+      "Idumea"
     ],
     "mode": null,
     "correct": 0,
