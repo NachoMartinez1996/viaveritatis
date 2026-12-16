@@ -594,3 +594,7 @@ Fuentes verificadas para casos destacados: [Mt 25,14-30](https://www.vatican.va/
 - Antes: ¿En qué región queda Nazaret? — Galilea / Judea / Samaria / Cisjordania
 - Ahora: ¿En qué región de la Palestina del siglo I se encontraba Nazaret? — Galilea / Judea / Samaria / Idumea
 - Correcta: Galilea
+
+## Beta 0.11.11: fórmula catequética del Decálogo
+
+Fuente: [Compendio del Catecismo de la Iglesia Católica (2005), sección Los diez Mandamientos, tabla Fórmula catequética, anterior al n. 434](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html). Se unifican las diez fichas (246, 214, 225, 241, 236, 126, 124, 151, 136, 152) y sus distractores con esa fórmula. «No hurtarás» y «No levantarás falsos testimonios ni mentirás» son formulaciones tradicionales válidas; aquí se elige la redacción del Compendio: «No robarás» y «No darás falso testimonio ni mentirás». Se usa «Santificarás las fiestas» en todas las opciones. En 246 se sustituye un precepto de la Iglesia por otro mandamiento del Decálogo para mantener alternativas homogéneas. Se añade referencia a la fuente en las diez fichas, conservando explicaciones, claves y numeración.

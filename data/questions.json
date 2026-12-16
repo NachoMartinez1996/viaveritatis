@@ -127,16 +127,16 @@
   },
   {
     "id": "124",
-    "text": "¿Cuál es el séptimo mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el séptimo mandamiento de la Ley de Dios?",
     "options": [
-      "No levantarás falsos testimonios ni mentirás",
+      "No darás falso testimonio ni mentirás",
       "No cometerás actos impuros",
       "No consentirás pensamientos ni deseos impuros",
-      "No hurtarás"
+      "No robarás"
     ],
     "mode": null,
     "correct": 3,
-    "reference": "Ex 20,15; CIC 2401-2402",
+    "reference": "Ex 20,15; CIC 2401-2402; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "El séptimo mandamiento protege los bienes ajenos y exige justicia en su uso. La propiedad debe respetar también el destino universal de los bienes."
   },
   {
@@ -155,16 +155,16 @@
   },
   {
     "id": "126",
-    "text": "¿Cuál es el sexto mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el sexto mandamiento de la Ley de Dios?",
     "options": [
       "No codiciarás los bienes ajenos",
       "No cometerás actos impuros",
       "No consentirás pensamientos ni deseos impuros",
-      "No levantarás falsos testimonios ni mentirás"
+      "No darás falso testimonio ni mentirás"
     ],
     "mode": null,
     "correct": 1,
-    "reference": "Ex 20,14; CIC 2331-2336",
+    "reference": "Ex 20,14; CIC 2331-2336; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "La formulación catequética del sexto mandamiento desarrolla la prohibición bíblica del adulterio y remite a la integración de la sexualidad en una vida de amor y fidelidad."
   },
   {
@@ -239,16 +239,16 @@
   },
   {
     "id": "136",
-    "text": "¿Cuál es el noveno mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el noveno mandamiento de la Ley de Dios?",
     "options": [
       "No codiciarás los bienes ajenos",
-      "No hurtarás",
+      "No robarás",
       "No consentirás pensamientos ni deseos impuros",
-      "No levantarás falsos testimonios ni mentirás"
+      "No darás falso testimonio ni mentirás"
     ],
     "mode": null,
     "correct": 2,
-    "reference": "CIC 2514-2520",
+    "reference": "CIC 2514-2520; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "El noveno mandamiento se refiere a la dimensión interior de la castidad. La pureza de corazón no se reduce al comportamiento externo."
   },
   {
@@ -337,16 +337,16 @@
   },
   {
     "id": "151",
-    "text": "Octavo Mandamiento de la Ley de Dios",
+    "text": "Según la fórmula catequética católica, ¿cuál es el octavo mandamiento de la Ley de Dios?",
     "options": [
-      "No levantarás falsos testimonios ni mentirás",
-      "No hurtarás",
+      "No darás falso testimonio ni mentirás",
+      "No robarás",
       "No consentirás pensamientos ni deseos impuros",
       "No cometerás actos impuros"
     ],
     "mode": null,
     "correct": 0,
-    "reference": "Ex 20,16; CIC 2464-2470",
+    "reference": "Ex 20,16; CIC 2464-2470; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "El octavo mandamiento llama a vivir en la verdad y a respetar la reputación del prójimo. Su alcance supera el falso testimonio judicial."
   },
   {
@@ -354,13 +354,13 @@
     "text": "Según la fórmula catequética católica, ¿cuál es el décimo mandamiento de la Ley de Dios?",
     "options": [
       "No codiciarás los bienes ajenos",
-      "Santificar las fiestas",
+      "Santificarás las fiestas",
       "No consentirás pensamientos ni deseos impuros",
-      "No levantarás falsos testimonios ni mentirás"
+      "No darás falso testimonio ni mentirás"
     ],
     "mode": null,
     "correct": 0,
-    "reference": "Ex 20,17; CIC 2534-2537",
+    "reference": "Ex 20,17; CIC 2534-2537; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "La codicia nace del deseo desordenado de poseer. El décimo mandamiento invita a la libertad interior y a no hacer de los bienes materiales un absoluto."
   },
   {
@@ -547,16 +547,16 @@
   },
   {
     "id": "214",
-    "text": "Segundo Mandamiento de la Ley de Dios",
+    "text": "Según la fórmula catequética católica, ¿cuál es el segundo mandamiento de la Ley de Dios?",
     "options": [
       "No tomarás el nombre de Dios en vano",
       "Santificarás las fiestas",
       "Honrarás a tu padre y a tu madre",
-      "No hurtarás"
+      "No robarás"
     ],
     "mode": null,
     "correct": 0,
-    "reference": "Ex 20,7; CIC 2142-2146",
+    "reference": "Ex 20,7; CIC 2142-2146; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "El segundo mandamiento exige respeto al nombre divino y a las realidades sagradas. La oración y el testimonio deben evitar utilizar a Dios para justificar la mentira."
   },
   {
@@ -647,14 +647,14 @@
     "id": "225",
     "text": "Según la fórmula catequética católica, ¿cuál es el tercer mandamiento de la Ley de Dios?",
     "options": [
-      "Santificar las fiestas",
-      "No hurtarás",
+      "Santificarás las fiestas",
+      "No robarás",
       "No tomarás el nombre de Dios en vano",
       "Honrarás a tu padre y a tu madre"
     ],
     "mode": null,
     "correct": 0,
-    "reference": "Ex 20,8-11; CIC 2174-2185",
+    "reference": "Ex 20,8-11; CIC 2174-2185; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "Para los cristianos, el domingo celebra la resurrección. Santificarlo comprende la participación en la Eucaristía y el descanso que favorece la vida familiar y comunitaria."
   },
   {
@@ -743,30 +743,30 @@
   },
   {
     "id": "236",
-    "text": "Quinto Mandamiento de la Ley de Dios",
+    "text": "Según la fórmula catequética católica, ¿cuál es el quinto mandamiento de la Ley de Dios?",
     "options": [
-      "No hurtarás",
+      "No robarás",
       "No matarás",
-      "No levantarás falsos testimonios ni mentirás",
+      "No darás falso testimonio ni mentirás",
       "No cometerás actos impuros"
     ],
     "mode": null,
     "correct": 1,
-    "reference": "Ex 20,13; CIC 2258-2262",
+    "reference": "Ex 20,13; CIC 2258-2262; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "La vida humana posee dignidad desde su origen. Jesús profundiza este mandamiento al exigir también la superación del odio y el deseo de venganza."
   },
   {
     "id": "241",
-    "text": "¿Cuál es el cuarto mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el cuarto mandamiento de la Ley de Dios?",
     "options": [
       "Honrarás a tu padre y a tu madre",
       "No matarás",
-      "Santificar las fiestas",
-      "No levantarás falsos testimonios ni mentirás"
+      "Santificarás las fiestas",
+      "No darás falso testimonio ni mentirás"
     ],
     "mode": null,
     "correct": 0,
-    "reference": "Ex 20,12; CIC 2197-2200.2214-2220",
+    "reference": "Ex 20,12; CIC 2197-2200.2214-2220; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "El cuarto mandamiento promueve gratitud, respeto y responsabilidad entre generaciones. Incluye deberes de los padres hacia sus hijos."
   },
   {
@@ -827,16 +827,16 @@
   },
   {
     "id": "246",
-    "text": "¿Cuál es el primer mandamiento de la Ley de Dios?",
+    "text": "Según la fórmula catequética católica, ¿cuál es el primer mandamiento de la Ley de Dios?",
     "options": [
       "No tomarás el nombre de Dios en vano",
-      "Santificar las fiestas",
+      "Santificarás las fiestas",
       "Amarás a Dios sobre todas las cosas",
-      "Oír Misa entera domingos y fiestas de guardar"
+      "No matarás"
     ],
     "mode": null,
     "correct": 2,
-    "reference": "Dt 6,4-5; Mt 22,37-40; CIC 2083",
+    "reference": "Dt 6,4-5; Mt 22,37-40; CIC 2083; Compendio del CIC, fórmula catequética del Decálogo (antes del n. 434)",
     "explanation": "El amor a Dios está unido al amor al prójimo. Jesús resume en estos dos mandamientos la Ley y los Profetas."
   },
   {
