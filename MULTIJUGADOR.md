@@ -7,7 +7,7 @@ El tablero local continúa funcionando sin Firebase ni conexión. El multijugado
 - **Tiempo real:** cada movimiento se sincroniza al confirmar la acción. La pregunta conserva el reloj habitual de 60 segundos.
 - **Asincrónica:** la pregunta y el turno quedan guardados sin cuenta regresiva. Cada participante puede volver más tarde desde el mismo navegador y continuar donde quedó la partida.
 
-El modo asincrónico no es una pausa de la sincronización: Firestore mantiene las actualizaciones en vivo en ambas modalidades. La diferencia es el vencimiento de la pregunta.
+El modo asincrónico no es una pausa de la sincronización: Firestore mantiene las actualizaciones en vivo en ambas modalidades. La diferencia es el vencimiento de la pregunta. En tiempo real, el vencimiento lo registra el dispositivo del participante al que le corresponde responder; si esa persona cierra la aplicación o pierde la conexión justo al vencer el plazo, el turno se resuelve cuando vuelve a conectarse. No hay un temporizador de servidor ejecutándose con todos los dispositivos cerrados.
 
 ## Configuración única de Firebase
 
@@ -17,7 +17,8 @@ Proyecto: `viaveritatis-9d591`.
 2. En Authentication → Settings → Authorized domains, agregar `nachomartinez1996.github.io`. El dominio no incluye `https://` ni una ruta.
 3. Crear o comprobar una base de **Cloud Firestore** (modo producción). Recomiendo `southamerica-east1` (São Paulo) por proximidad regional; la ubicación de la base no se puede cambiar luego. No es necesario crear colecciones a mano; la primera sala crea `vvRooms`.
 4. En Firestore → Rules, publicar el contenido completo de [firestore.rules](firestore.rules). Las reglas solo permiten leer salas a sus participantes (o consultar una sala todavía abierta con su código); bloquean listados y escrituras fuera del protocolo de sala.
-5. Mantener el plan gratuito si alcanza para el uso esperado. No habilitar facturación, Functions, Scheduler ni servicios adicionales para esta modalidad.
+5. Alternativamente, con Firebase CLI autenticado y el proyecto accesible, ejecutar `firebase deploy --only firestore:rules --project viaveritatis-9d591`. `firebase.json` y `.firebaserc` ya vinculan la ruta de reglas y el proyecto; el despliegue no crea la base de datos, que debe existir primero.
+6. Mantener el plan gratuito si alcanza para el uso esperado. No habilitar facturación, Functions, Scheduler ni servicios adicionales para esta modalidad.
 
 El código usa la configuración web de Firebase entregada por el propietario y el SDK modular 13.5.1. No importa Analytics: el juego no necesita esa dependencia.
 
