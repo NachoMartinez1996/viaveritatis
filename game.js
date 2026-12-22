@@ -1,4 +1,10 @@
 const $=id=>document.getElementById(id), host=$("game"), KEY="vv-game-v2";
+const ONLINE_KEY="vv-game-online-v1", ROOM_KEY="vv-online-room-v1", PENDING_KEY="vv-online-pending-v1", CONFLICT_KEY="vv-online-conflict-v1";
+let mpClient=null, mp={
+ roomCode:null, uid:null, hostUid:null, mode:"realtime", phase:null, revision:0,
+ players:[], busy:false, saving:false, savingSerialized:null, lastCloudGame:null,
+ applying:false, syncError:false, pendingSerialized:null, queuedRoom:null
+};
 const colors=["#ffffff","#e74b4b","#55b46a","#9471dc","#f2a0c2","#79bcff"], colorNames=["Blanco","Rojo","Verde","Morado","Rosa","Azul"], special=[5,11,17], die=()=>1+Math.floor(Math.random()*6), shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 let Q,C,J,S=null;const findQ=id=>Q.find(q=>q.id===id), card=id=>C.find(c=>c.id===id), joker=id=>J.find(j=>j.id===id), active=()=>S.players[S.order[S.index]], respondent=()=>S.players[S.responder], allowed=()=>J.map(j=>j.id), stock=id=>6-S.players.reduce((n,p)=>n+p.jokers.filter(j=>j===id).length,0);
 function node(tag,text,cls){let e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
@@ -9,13 +15,39 @@ function normalizeColors(saved,count){const result=Array(count).fill(null),used=
 function chooseColor(current,player,color){if(!validColor(color)||player<0||player>=current.length||current.some((c,i)=>i!==player&&c===color))return null;return current.map((c,i)=>i===player?color:c)}
 function swapColors(current,a,b){if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a>=current.length||b>=current.length||a===b)return null;let next=[...current];[next[a],next[b]]=[next[b],next[a]];return next}
 function add(parent,tag,text,cls){const e=node(tag,text,cls);parent.append(e);return e}
-function btn(parent,label,fn,primary=false,disabled=false){const b=add(parent,"button",label,primary?"primary":"");b.type="button";b.disabled=disabled;b.onclick=()=>{fn();persist();render()};return b}
+function currentActorId(){
+ if(!S)return -1;
+ if(S.phase==="order")return Number.isInteger(S.starter)?S.starter:-1;
+ const task=pending();
+ if(task&&Number.isInteger(task.player))return task.player;
+ if(S.phase==="answer")return Number.isInteger(S.responder)?S.responder:-1;
+ if(S.phase==="win"||S.phase==="exhausted")return S.players.findIndex(p=>p.uid===mp.hostUid);
+ return active()?.id??-1;
+}
+function mayAct(){
+ if(!mp.roomCode)return true;
+ if(!mp.uid||mp.busy||mp.syncError||typeof navigator!=="undefined"&&navigator.onLine===false)return false;
+ if(S?.phase==="answer"&&mp.mode==="realtime"&&S.deadline!==null&&Date.now()>=S.deadline)return true;
+ const id=currentActorId();
+ return id>=0&&S?.players?.[id]?.uid===mp.uid;
+}
+function btn(parent,label,fn,primary=false,disabled=false){const b=add(parent,"button",label,primary?"primary":"");b.type="button";b.disabled=disabled||!mayAct();b.onclick=()=>{if(!mayAct())return;fn();persist();render()};return b}
 function actions(p=host){return add(p,"div",undefined,"actions")}
 function note(t){S.log.unshift(t);S.log=S.log.slice(0,20)}
 const SETUP_KEY="vv-last-players-v1";
 function rememberPlayers(players){try{localStorage.setItem(SETUP_KEY,JSON.stringify(players.map(p=>({name:p.name,colorIndex:playerColorIndex(p)}))))}catch{}}
 function loadPlayers(){try{const saved=JSON.parse(localStorage.getItem(SETUP_KEY));if(Array.isArray(saved)&&saved.length>=2&&saved.length<=6&&saved.every(p=>p&&typeof p.name==="string"))return saved.map(p=>({name:p.name.slice(0,35),colorIndex:p.colorIndex}))}catch{}return []}
-function persist(){if(S){localStorage.setItem(KEY,JSON.stringify(S));rememberPlayers(S.players)}else localStorage.removeItem(KEY)}
+function saveLocalState(){
+ try{
+  if(S)localStorage.setItem(mp.roomCode?ONLINE_KEY:KEY,JSON.stringify(S));
+  else if(!mp.roomCode)localStorage.removeItem(KEY);
+  if(S&&!mp.roomCode)rememberPlayers(S.players);
+ }catch{setOnlineStatus("No se pudo guardar la copia local. Revisá el espacio disponible del navegador.");}
+}
+function persist(){
+ saveLocalState();
+ if(mp.roomCode&&!mp.applying&&mp.phase==="playing"&&S)saveOnlineGame();
+}
 const pending=()=>S?.pending?.[0];
 function queue(task,front=false){S.pending??=[];if(front)S.pending.unshift(task);else S.pending.push(task)}
 function ask(kind,title,items,fields={},optional=false){if(!items.length)return false;queue({kind,title,items,optional,...fields},true);return true}
@@ -46,7 +78,7 @@ function unusedAnnex(){const options=Q.filter(q=>q.id.startsWith("A")&&!S.used.i
 function roll(){if(pending()||S.rolls.length>=3)return;S.rolls.push(die());if(S.rolls.length===2&&!S.discerned){S.discerned=true;discern(active(),S.rolls[1])}if(S.rolls.length<3)return;let id=S.rolls.join("");if(S.used.includes(id)){let extra=unusedAnnex();if(extra)id=extra.id;else{let available=Q.filter(q=>!q.id.startsWith("A")&&!S.used.includes(q.id));if(!available.length){S.phase="exhausted";return}let q=available[Math.floor(Math.random()*available.length)];id=q.id;S.rolls=id.split("").map(Number);note("Anexo agotado: se vuelve a tirar hasta obtener una pregunta nueva.")}}S.qid=id;S.used.push(id);startAnswer()}
 function useJoker(p,id){if(!p.jokers.includes(id))return false;p.jokers.splice(p.jokers.indexOf(id),1);S.usedJokers.push({player:p.id,id});note(p.name+" utiliza "+joker(id).title);return true}
 function applyDiscards(){let q=findQ(S.qid);if(!q)return;let remaining=4-S.hidden.length;let count=Math.min(Math.floor(remaining/2),remaining-1);S.hidden.push(...shuffle([0,1,2,3].filter(i=>i!==q.correct&&!S.hidden.includes(i))).slice(0,count))}
-function startAnswer(){S.questionSeen=true;S.optionOrder=shuffle([0,1,2,3]);S.hidden=[];S.discardCount=0;S.showOptions=true;S.phase="answer";S.deadline=Date.now()+60000*(1+(S.extraMinutes||0))}
+function startAnswer(){S.questionSeen=true;S.optionOrder=shuffle([0,1,2,3]);S.hidden=[];S.discardCount=0;S.showOptions=true;S.phase="answer";S.deadline=mp.roomCode&&mp.mode==="async"?null:Date.now()+60000*(1+(S.extraMinutes||0))}
 function answer(correct,timedOut=false,selected=null){if(S.phase!=="answer"||pending())return;let p=respondent(),q=findQ(S.qid);S.responseReview={qid:q.id,selected:Number.isInteger(selected)&&selected>=0&&selected<4?selected:null,correct:!!correct,timedOut:!!timedOut,order:[...(S.optionOrder||[0,1,2,3])],hidden:[...S.hidden],respondent:p.id,movements:[]};S.deadline=null;S.phase="result";let delta=new Map(),inc=(id,n)=>delta.set(id,(delta.get(id)||0)+n);const confianza=p.held.includes("confianza");if(confianza)release(p,"confianza");if(correct){inc(p.id,1+(confianza?1:0));S.result=p.name+" respondió correctamente."}else{S.result=timedOut?"Se terminó el tiempo.":p.name+" no acertó.";if(S.passed)inc(S.passFrom??active().id,1)}for(const owner of (S.martyrOwners||[]))inc(owner,correct?1:-1);if(!delta.has(p.id))delta.set(p.id,0);for(const [id,n] of delta){let before=S.players[id].pos;if(n)move(S.players[id],n);S.responseReview.movements.push({player:id,steps:S.players[id].pos-before});S.result+=" "+S.players[id].name+(n>0?" avanza "+n:n<0?" retrocede "+(-n):" no se desplaza")+(n===0?".":" casillero"+(Math.abs(n)===1?"":"s")+".")}}
 function resetQuestion(){S.responseReview=null;S.rolls=[];S.qid=null;S.optionOrder=null;S.hidden=[];S.discardCount=0;S.showOptions=false;S.mode=null;S.phase="rolling";S.deadline=null}
 function canUseJoker(p,id){if(pending()||!p.jokers.includes(id))return false;if(id==="martirio")return (S.phase==="pre"||S.phase==="rolling")&&!S.questionSeen&&!S.passed;if(S.phase!=="answer"||Date.now()>=S.deadline)return false;if(id==="descarta-dos")return !S.discardCount&&S.hidden.length===0;if(id==="pasa-respuesta")return !S.passed&&!S.martyr&&!(S.martyrOwners||[]).length&&S.players.some(x=>x.id!==p.id&&x.pos<22);return true}
@@ -57,7 +89,7 @@ function refreshColors(){for(let i=0;i<controls.length;i++){const {pawn,name,but
 function saveColors(next){selectedColors=next;next.forEach((v,i)=>colorMemory[i]=v);refreshColors()}
 function namesRender(){inputs.forEach((x,i)=>savedNames[i]=x.value);names.replaceChildren();inputs=[];controls=[];const n=Number(count.value);selectedColors=normalizeColors(colorMemory,n);selectedColors.forEach((v,i)=>colorMemory[i]=v);
 for(let i=0;i<n;i++){const card=add(names,"div",undefined,"setup-player");const l=add(card,"label",undefined,"setup-name-field");const label=add(l,"span",undefined,"setup-player-label");const pawn=add(label,"span",String(i+1),"pawn");add(label,"span","Jugador "+(i+1));const name=add(label,"span",undefined,"setup-color-name");let inp=add(l,"input");inp.placeholder="Nombre del jugador "+(i+1);inp.maxLength=35;inp.value=savedNames[i]||"";inputs.push(inp);const palette=add(card,"div",undefined,"pawn-picker");palette.setAttribute("role","group");palette.setAttribute("aria-label","Color del jugador "+(i+1));const buttons=colors.map((color,j)=>{const b=add(palette,"button",undefined,"pawn-choice");b.type="button";const swatch=add(b,"span",undefined,"pawn-swatch");swatch.style.setProperty("--pawn",color);swatch.setAttribute("aria-hidden","true");b.onclick=()=>{const next=chooseColor(selectedColors,i,j);if(next)saveColors(next)};return b});const swap=add(card,"select",undefined,"pawn-swap");swap.setAttribute("aria-label","Intercambiar el color del jugador "+(i+1));swap.onchange=()=>{if(swap.value==="")return;const next=swapColors(selectedColors,i,Number(swap.value));if(next)saveColors(next)};controls.push({pawn,name,buttons,swap})}refreshColors()}
-count.onchange=namesRender;namesRender();let reset=add(host,"button","Restablecer colores originales","reset-colors");reset.type="button";reset.onclick=()=>{colorMemory=[];saveColors(normalizeColors([],Number(count.value)))};let err=add(host,"p","","help setup-error");err.setAttribute("role","status");let start=add(actions(),"button","Comenzar partida","primary");start.classList.add("start-game");start.onclick=()=>{let n=inputs.map(x=>x.value.trim());if(n.some(x=>!x)||new Set(n).size!==n.length){err.textContent="Ingresá nombres distintos para todos los jugadores.";return}S={players:n.map((name,id)=>({id,name,colorIndex:selectedColors[id],pos:0,jokers:[],held:[],skip:0,extra:0,initialRoll:die()})),seconds:60,order:[],index:0,round:1,winners:[],used:[],deck:shuffle(C.map(x=>x.id)),log:[],phase:"order"};let low=Math.min(...S.players.map(x=>x.initialRoll));let ties=S.players.filter(x=>x.initialRoll===low);while(ties.length>1){ties.forEach(p=>p.tieRoll=die());let min=Math.min(...ties.map(p=>p.tieRoll));ties=ties.filter(p=>p.tieRoll===min)}S.starter=ties[0].id;for(let p of S.players)p.jokers=initialJokers();persist();render()};const rules=add(host,"details",undefined,"setup-rules");add(rules,"summary","Cómo se juega");add(rules,"p","Tirá el dado tres veces para obtener una pregunta. Tenés 60 segundos para responder. Cada acierto te permite avanzar un casillero; las tarjetas de la Providencia pueden cambiar tu recorrido.");add(rules,"p","Cada participante comienza con los cinco comodines, uno de cada tipo. Podés combinarlos y acumular hasta dos copias de cada tipo.")}
+count.onchange=namesRender;namesRender();let reset=add(host,"button","Restablecer colores originales","reset-colors");reset.type="button";reset.onclick=()=>{colorMemory=[];saveColors(normalizeColors([],Number(count.value)))};let err=add(host,"p","","help setup-error");err.setAttribute("role","status");let start=add(actions(),"button","Comenzar partida","primary");start.classList.add("start-game");start.onclick=()=>{let n=inputs.map(x=>x.value.trim());if(n.some(x=>!x)||new Set(n).size!==n.length){err.textContent="Ingresá nombres distintos para todos los jugadores.";return}S=createGameState(n.map(name=>({name})),selectedColors);persist();render()};const rules=add(host,"details",undefined,"setup-rules");add(rules,"summary","Cómo se juega");add(rules,"p","Tirá el dado tres veces para obtener una pregunta. Tenés 60 segundos para responder. Cada acierto te permite avanzar un casillero; las tarjetas de la Providencia pueden cambiar tu recorrido.");add(rules,"p","Cada participante comienza con los cinco comodines, uno de cada tipo. Podés combinarlos y acumular hasta dos copias de cada tipo.")}
 
 let boardOnly=false,lastScene="",lastRollKey="",lastTaskKey="";
 const allowMotion=()=>typeof matchMedia==="function"&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -83,7 +115,7 @@ if(S.phase==="exhausted"){add(host,"h3","Se agotaron las 258 preguntas.");btn(ac
 let turnHead=add(host,"div",undefined,"turn-heading");let heading=add(turnHead,"div");add(heading,"p","RONDA "+S.round,"turn-kicker");add(heading,"h3","Turno de "+active().name);let p=respondent();if(p.id!==active().id)add(heading,"p","Contesta: "+p.name,"respondent-label");else add(heading,"p","Contesta: "+p.name,"help");let token=add(turnHead,"span",String(p.id+1),"pawn turn-pawn");token.style.setProperty("--pawn",playerColor(p));token.setAttribute("aria-label",p.name+" · "+colorNames[playerColorIndex(p)]);let dice=add(host,"div",undefined,"dice");for(let i=0;i<3;i++){let d=add(dice,"span",S.rolls[i]?["","⚀","⚁","⚂","⚃","⚄","⚅"][S.rolls[i]]:"–","die"+(S.rolls[i]?" rolled":""));d.setAttribute("aria-label",S.rolls[i]?"Dado "+(i+1)+": "+S.rolls[i]:"Dado "+(i+1)+" pendiente")}
 if(S.phase==="pre"){if(canUseJoker(p,"martirio"))add(host,"p","Podés declarar Martirio antes de conocer la pregunta.");let a=actions();if(canUseJoker(p,"martirio"))btn(a,"Usar Martirio",()=>jokerAction("martirio"),false,!canUseJoker(p,"martirio"));btn(a,"Tirar dado",()=>{S.phase="rolling";roll()},true)}
 if(S.phase==="rolling"){let a=actions();if(canUseJoker(p,"martirio"))btn(a,"Usar Martirio",()=>jokerAction("martirio"));btn(a,"Tirar dado "+(S.rolls.length+1),roll,true)}
-if(S.phase==="answer"){let q=findQ(S.qid);renderClock(host);add(host,"p","Pregunta "+S.qid,"help");add(host,"p",q.text,"question");let opts=add(host,"div",undefined,"game-options");S.optionOrder.forEach((i,displayIndex)=>{if(!S.hidden.includes(i)){let b=btn(opts,"",()=>{const expired=Date.now()>=S.deadline;answer(!expired&&i===q.correct,expired,expired?null:i)});b.className="answer-choice";add(b,"span",String.fromCharCode(65+displayIndex),"answer-letter");add(b,"span",q.options[i],"answer-text")}});add(host,"p","Comodines disponibles","turn-kicker");let a=actions();a.classList.add("joker-actions");for(let id of [...new Set(p.jokers)])if(id!=="martirio"){let b=btn(a,joker(id).title+" ×"+p.jokers.filter(j=>j===id).length,()=>jokerAction(id),false,!canUseJoker(p,id));if(id==="descarta-dos"&&S.discardCount)b.title="Ya se utilizó Descarta-dos en esta pregunta";if(id==="pasa-respuesta"&&(S.martyr||S.passed)){b.title=S.martyr?"Incompatible con Martirio":"La pregunta ya fue cedida";}}if(p.jokers.includes("pasa-respuesta")&&(S.martyr||S.passed))add(host,"p",S.martyr?"Pasa-respuesta no está disponible porque se declaró Martirio.":"La pregunta ya fue cedida: no puede volver a pasarse.","help");if(S.discardCount&&p.jokers.includes("descarta-dos"))add(host,"p","Descarta-dos ya se utilizó en esta pregunta. Podés volver a usarlo si cambiás de pregunta.","help");btn(a,"No sé / pasar",()=>answer(false))}
+if(S.phase==="answer"){let q=findQ(S.qid);if(mp.roomCode&&mp.mode==="async")add(host,"p","Modo asincrónico · esta pregunta no tiene límite de tiempo.","help");else renderClock(host);add(host,"p","Pregunta "+S.qid,"help");add(host,"p",q.text,"question");let opts=add(host,"div",undefined,"game-options");S.optionOrder.forEach((i,displayIndex)=>{if(!S.hidden.includes(i)){let b=btn(opts,"",()=>{const expired=Date.now()>=S.deadline;answer(!expired&&i===q.correct,expired,expired?null:i)});b.className="answer-choice";add(b,"span",String.fromCharCode(65+displayIndex),"answer-letter");add(b,"span",q.options[i],"answer-text")}});add(host,"p","Comodines disponibles","turn-kicker");let a=actions();a.classList.add("joker-actions");for(let id of [...new Set(p.jokers)])if(id!=="martirio"){let b=btn(a,joker(id).title+" ×"+p.jokers.filter(j=>j===id).length,()=>jokerAction(id),false,!canUseJoker(p,id));if(id==="descarta-dos"&&S.discardCount)b.title="Ya se utilizó Descarta-dos en esta pregunta";if(id==="pasa-respuesta"&&(S.martyr||S.passed)){b.title=S.martyr?"Incompatible con Martirio":"La pregunta ya fue cedida";}}if(p.jokers.includes("pasa-respuesta")&&(S.martyr||S.passed))add(host,"p",S.martyr?"Pasa-respuesta no está disponible porque se declaró Martirio.":"La pregunta ya fue cedida: no puede volver a pasarse.","help");if(S.discardCount&&p.jokers.includes("descarta-dos"))add(host,"p","Descarta-dos ya se utilizó en esta pregunta. Podés volver a usarlo si cambiás de pregunta.","help");btn(a,"No sé / pasar",()=>answer(false))}
 if(S.phase==="result"){const resolved=S.qid&&findQ(S.qid);renderReview(resolved);if(resolved?.explanation){let info=add(host,"aside",undefined,"catechesis");add(info,"h3","Para saber más");add(info,"p",resolved.explanation);if(resolved.reference)add(info,"p",resolved.reference,"help");}for(let item of S.draws){let c=card(item.id),d=add(host,"div",undefined,"game-card illustrated-card");add(d,"p",item.player+" · Tarjeta recibida","card-meta");cardArt(d,c)}btn(actions(),"Continuar · siguiente turno",next,true)}
 let inventory=add(host,"details");add(inventory,"summary","Comodines de "+p.name+" ("+p.jokers.length+")");let inventoryCards=add(inventory,"div",undefined,"card-gallery");for(const id of [...new Set(p.jokers)]){let j=joker(id),d=add(inventoryCards,"div",undefined,"game-card illustrated-card");add(d,"p","×"+countJoker(p,id),"card-meta").setAttribute("aria-label",countJoker(p,id)+" copias de "+j.title);cardArt(d,j)}if(p.held.length){let held=add(host,"details");add(held,"summary","Providencia reservada de "+p.name);let heldCards=add(held,"div",undefined,"card-gallery");for(const id of p.held){let c=card(id),d=add(heldCards,"div",undefined,"game-card illustrated-card");cardArt(d,c)}}let log=add(host,"details");add(log,"summary","Registro de partida");add(log,"p",S.log.join("\n"),"game-log");btn(actions(),"Abandonar partida",askAbandon)}
 
@@ -104,4 +136,245 @@ function wireGameBackup(){
  file.onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{if(f.size>2000000)throw Error("El archivo supera los 2 MB.");const b=JSON.parse(await f.text());if(b?.format!=="via-veritatis-game"||b.version!==1||!validPortableGame(b.state))throw Error("Copia inválida o incompatible.");if(S&&!validPortableGame(S))throw Error("Terminá el turno actual antes de importar.");confirmDialog.returnValue="cancel";confirmDialog.showModal();const answer=await new Promise(resolve=>confirmDialog.addEventListener("close",()=>resolve(confirmDialog.returnValue),{once:true}));if(answer!=="restore")return;localStorage.setItem(KEY,JSON.stringify(b.state));S=b.state;rememberPlayers(S.players);render();status.textContent="Partida recuperada.";}catch(e){status.textContent="No se pudo importar: "+e.message;}};
 }
 
-(async()=>{try{const [q,c]=await Promise.all([fetch("data/questions.json"),fetch("data/cards.json")]);if(!q.ok||!c.ok)throw Error("No se pudieron cargar los datos");Q=await q.json();let data=await c.json();C=data.providencia;J=data.comodines;wireGameBackup();try{S=JSON.parse(localStorage.getItem(KEY));if(S&&(!S.players||!S.order||!S.phase))S=null;if(S){const restoredColors=normalizeColors(S.players.map(playerColorIndex),S.players.length);S.players.forEach((p,i)=>p.colorIndex=restoredColors[i]);S.responseReview??=null;S.pending??=[];S.seconds=60;delete S.conductor;S.martyrOwners??=(S.martyr?[S.order[S.index]]:[]);S.passFrom??=(S.passed?S.order[S.index]:null);S.discardCount=S.phase==="answer"&&S.hidden?.length?1:0;if(S.phase==="answer"&&S.hidden?.length>2)S.hidden=S.hidden.slice(0,2);S.extraMinutes??=(S.timeExtended?1:0);S.questionSeen??=!!S.qid;if(S.phase==="ready"||S.phase==="judge")startAnswer();if(S.phase==="answer"){S.showOptions=true;if(!Array.isArray(S.optionOrder)||S.optionOrder.length!==4)S.optionOrder=[0,1,2,3]}persist()}}catch{S=null}render();setInterval(()=>{if(S?.phase!=="answer"||pending()||S.deadline===null)return;const left=Math.max(0,Math.ceil((S.deadline-Date.now())/1000));paintClock();if(left===0){answer(false,true);persist();render()}},250)}catch(e){host.textContent="Error al cargar el juego: "+e.message}})();
+
+function createGameState(entries,palette){
+ const players=entries.map((entry,id)=>({
+  id,name:entry.name,colorIndex:palette[id],uid:entry.uid||null,
+  pos:0,jokers:[],held:[],skip:0,extra:0,initialRoll:die()
+ }));
+ let state={
+  players,seconds:60,order:[],index:0,round:1,winners:[],used:[],
+  deck:shuffle(C.map(x=>x.id)),log:[],phase:"order"
+ };
+ const low=Math.min(...players.map(p=>p.initialRoll));
+ let ties=players.filter(p=>p.initialRoll===low);
+ while(ties.length>1){ties.forEach(p=>p.tieRoll=die());const min=Math.min(...ties.map(p=>p.tieRoll));ties=ties.filter(p=>p.tieRoll===min)}
+ state.starter=ties[0].id;
+ for(const p of players)p.jokers=initialJokers();
+ return state;
+}
+
+function setOnlineStatus(message){
+ const status=$("onlineStatus");
+ if(status)status.textContent=message||"";
+}
+function saveRoomReference(){
+ try{localStorage.setItem(ROOM_KEY,JSON.stringify({code:mp.roomCode,mode:mp.mode,uid:mp.uid,hostUid:mp.hostUid}));}catch{}
+}
+function clearRoomReference(){
+ try{localStorage.removeItem(ROOM_KEY);localStorage.removeItem(ONLINE_KEY);localStorage.removeItem(PENDING_KEY);}catch{}
+}
+function storeOnlineConflict(serialized){
+ try{localStorage.setItem(CONFLICT_KEY,JSON.stringify({code:mp.roomCode,at:new Date().toISOString(),game:serialized}));}catch{}
+ const button=$("onlineConflictDownload");if(button)button.hidden=false;
+}
+function downloadOnlineConflict(){
+ try{
+  const raw=localStorage.getItem(CONFLICT_KEY);if(!raw)return;
+  const blob=new Blob([raw],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+  a.href=url;a.download="ViaVeritatis-cambio-no-sincronizado.json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+ }catch{setOnlineStatus("No se pudo preparar la copia del cambio pendiente.");}
+}
+function applyRemoteGame(room,keepLocal=false){
+ if(!room?.game)return;
+ if(keepLocal)return;
+ try{
+  const remote=JSON.parse(room.game);
+  mp.applying=true;S=remote;mp.lastCloudGame=room.game;mp.revision=room.revision;
+  saveLocalState();mp.applying=false;render();
+ }catch{mp.applying=false;setOnlineStatus("La sala contiene una partida que no se puede leer con esta versión.");}
+}
+function renderOnlineLobby(room){
+ const dialog=$("onlineDialog"), lobby=$("onlineLobby"), code=$("onlineRoomCode"), players=$("onlinePlayers");
+ if(!lobby||!players)return;
+ if(!room||room.missing||room.forbidden){
+  lobby.hidden=true;
+  if(room?.missing){setOnlineStatus("La sala fue cancelada o ya no existe.");mp.roomCode=null;clearRoomReference();}
+  if(room?.forbidden)setOnlineStatus("Esta sesión no corresponde a un participante de la sala.");
+  return;
+ }
+ mp.roomCode=room.code;mp.mode=room.mode;mp.phase=room.phase;mp.revision=room.revision||0;
+ mp.hostUid=room.hostUid;mp.players=room.players||[];
+ lobby.hidden=false;
+ if(code)code.textContent=room.code;
+ players.replaceChildren();
+ for(const player of mp.players){
+  const item=node("li",player.name+(player.uid===room.hostUid?" · anfitrión":""));
+  players.append(item);
+ }
+ const start=$("onlineStart"),cancel=$("onlineCancel"),ready=room.phase==="waiting";
+ if(start){start.hidden=!ready;start.disabled=room.hostUid!==mp.uid||mp.players.length<2;start.textContent=mp.players.length<2?"Esperando al segundo participante":"Iniciar partida";}
+ if(cancel){cancel.hidden=!ready||room.hostUid!==mp.uid;}
+ if(ready){
+  setOnlineStatus("Sala abierta · "+mp.players.length+" de 6 participantes. Compartí el código o el enlace.");
+  if(dialog&&!dialog.open)dialog.showModal();
+ }else if(room.game){
+  if(dialog?.open)dialog.close();
+  if(mp.syncError&&mp.pendingSerialized){mp.queuedRoom=room;setOnlineStatus("Hay un cambio local pendiente. Reintentá la sincronización antes de continuar.");}
+  else if(mp.lastCloudGame!==room.game||!S)applyRemoteGame(room);
+  else{mp.lastCloudGame=room.game;mp.revision=room.revision;}
+  const status=$("onlineGameStatus");
+  if(status)status.textContent=mp.mode==="async"?"Partida asincrónica · sin límite de tiempo":"Partida en tiempo real · preguntas de 60 segundos";
+ }
+}
+function handleOnlineRoom(room){
+ if(!room)return;
+ if(room.missing||room.forbidden){renderOnlineLobby(room);return;}
+ const previousRevision=mp.revision;
+ const isOwnWrite=mp.saving&&room.game===mp.savingSerialized;
+ mp.room=room;mp.revision=room.revision||0;
+ if(mp.saving&&!isOwnWrite&&room.revision>previousRevision)mp.queuedRoom=room;
+ renderOnlineLobby(room);
+}
+async function ensureMultiplayer(){
+ if(mpClient)return mpClient;
+ const module=await import("./multiplayer.mjs");
+ mpClient=module.createClient({
+  onRoom:handleOnlineRoom,
+  onStatus:setOnlineStatus
+ });
+ return mpClient;
+}
+async function restoreOnlineRoom(){
+ let saved;
+ try{saved=JSON.parse(localStorage.getItem(ROOM_KEY));}catch{return;}
+ if(!saved?.code)return;
+ mp.roomCode=saved.code;mp.mode=saved.mode||"realtime";mp.uid=saved.uid||null;mp.hostUid=saved.hostUid||null;
+ try{
+  const client=await ensureMultiplayer();
+  const result=await client.resumeRoom(saved.code);
+  if(result.resumed){
+   mp.uid=result.uid;mp.roomCode=result.code;mp.revision=result.room.revision||0;mp.hostUid=result.room.hostUid;mp.mode=result.room.mode;
+   if(result.persistenceLimited)setOnlineStatus("Sesión de esta sala limitada al período de la pestaña del navegador.");
+   if(result.room.game&&!S){
+    try{S=JSON.parse(result.room.game);mp.lastCloudGame=result.room.game;saveLocalState();render();}
+    catch{setOnlineStatus("No se pudo recuperar el estado de la sala.");}
+   }
+   renderOnlineLobby(result.room);
+  }else if(result.reason==="identity-changed"||result.reason==="no-session"){
+   setOnlineStatus("No se recuperó la identidad anónima de esta sala. Usá el mismo navegador y no borres sus datos.");
+  }else if(result.reason==="missing"){
+   setOnlineStatus("La sala guardada ya no existe.");
+  }
+ }catch(error){setOnlineStatus(error.message||"No se pudo recuperar la sala. Se conserva la copia local.");}
+}
+function saveOnlinePayload(serialized,expectedRevision){
+ if(!mpClient||!mp.roomCode)return;
+ if(mp.saving){mp.queuedSerialized=serialized;return;}
+ mp.saving=true;mp.busy=true;mp.savingSerialized=serialized;
+ setOnlineStatus("Guardando la jugada en la nube…");
+ render();
+ mpClient.saveGame(mp.roomCode,serialized,expectedRevision,S?.phase==="win"||S?.phase==="exhausted").then(result=>{
+  if(!result.ok){
+   storeOnlineConflict(serialized);
+   mp.revision=result.revision||mp.revision;
+   mp.syncError=false;mp.pendingSerialized=null;
+   try{localStorage.removeItem(PENDING_KEY);}catch{}
+   setOnlineStatus("La partida cambió en otro dispositivo. Se recuperó la versión confirmada; descargá tu cambio local si querés conservarlo.");
+   applyRemoteGame(result.room);
+   return;
+  }
+  mp.revision=result.revision;mp.lastCloudGame=serialized;mp.syncError=false;mp.pendingSerialized=null;
+  try{localStorage.removeItem(PENDING_KEY);}catch{}
+  setOnlineStatus("Partida sincronizada.");
+  if(mp.queuedRoom&&mp.queuedRoom.revision>mp.revision){
+   const latest=mp.queuedRoom;mp.queuedRoom=null;
+   if(latest.game!==serialized)applyRemoteGame(latest);
+  }
+ }).catch(error=>{
+  mp.syncError=true;mp.pendingSerialized=serialized;
+  try{localStorage.setItem(PENDING_KEY,JSON.stringify({code:mp.roomCode,revision:expectedRevision,game:serialized}));}catch{}
+  setOnlineStatus("No se confirmó la jugada en la nube. La copia local se conserva; reconectate y tocá Reintentar.");
+ }).finally(()=>{
+  mp.saving=false;mp.busy=false;mp.savingSerialized=null;render();
+  const queued=mp.queuedSerialized;mp.queuedSerialized=null;
+  if(queued&&queued!==mp.lastCloudGame&&!mp.syncError)saveOnlinePayload(queued,mp.revision);
+ });
+}
+function saveOnlineGame(){
+ if(!mp.roomCode||!mpClient||mp.applying||!S||mp.phase!=="playing")return;
+ const serialized=JSON.stringify(S);
+ if(serialized===mp.lastCloudGame)return;
+ if(mp.syncError){mp.pendingSerialized=serialized;try{localStorage.setItem(PENDING_KEY,JSON.stringify({code:mp.roomCode,revision:mp.revision,game:serialized}));}catch{}return;}
+ saveOnlinePayload(serialized,mp.revision);
+}
+async function retryOnlineSave(){
+ if(!mpClient||!mp.roomCode)return;
+ let pending=mp.pendingSerialized;
+ if(!pending){try{const saved=JSON.parse(localStorage.getItem(PENDING_KEY));if(saved?.code===mp.roomCode)pending=saved.game;}catch{}}
+ if(!pending){setOnlineStatus("No hay cambios pendientes para sincronizar.");return;}
+ mp.syncError=false;mp.pendingSerialized=pending;
+ saveOnlinePayload(pending,mp.revision);
+}
+function inviteLink(code){
+ const url=new URL(location.href);url.search="";url.hash="";url.searchParams.set("sala",code);return url.href;
+}
+async function copyOnlineInvitation(){
+ const text=inviteLink(mp.roomCode);
+ try{await navigator.clipboard.writeText(text);setOnlineStatus("Enlace de invitación copiado.");}
+ catch{const input=$("onlineInviteLink");if(input){input.value=text;input.hidden=false;input.focus();input.select();setOnlineStatus("Seleccioná y copiá el enlace de invitación.");}}
+}
+function wireMultiplayerUI(){
+ const dialog=$("onlineDialog");if(!dialog)return;
+ $("onlineOpen")?.addEventListener("click",async()=>{
+  if(!dialog.open)dialog.showModal();
+  const retry=$("onlineRetry");if(retry)retry.hidden=!mp.syncError;
+  const savedCode=new URLSearchParams(location.search).get("sala");
+  if(savedCode&&$("onlineCode"))$("onlineCode").value=savedCode.toUpperCase();
+  if(mp.roomCode){try{const client=await ensureMultiplayer();if(client.currentCode!==mp.roomCode)await client.resumeRoom(mp.roomCode);}catch(error){setOnlineStatus(error.message);}}
+ });
+ $("onlineClose")?.addEventListener("click",()=>dialog.close());
+ $("onlineCreate")?.addEventListener("click",async()=>{
+  const name=$("onlineName")?.value||"",mode=$("onlineMode")?.value||"realtime";
+  try{
+   setOnlineStatus("Creando la sala…");
+   const client=await ensureMultiplayer(),result=await client.createRoom(name,mode);
+   mp.uid=result.uid;mp.roomCode=result.code;mp.hostUid=result.uid;mp.mode=mode;mp.phase="waiting";
+   saveRoomReference();setOnlineStatus("Sala creada. Compartí el código con los demás participantes.");
+  }catch(error){setOnlineStatus(error.message||"No se pudo crear la sala.");}
+ });
+ $("onlineJoin")?.addEventListener("click",async()=>{
+  const name=$("onlineName")?.value||"",code=$("onlineCode")?.value||"";
+  try{
+   setOnlineStatus("Buscando la sala…");
+   const client=await ensureMultiplayer(),result=await client.joinRoom(code,name);
+   mp.uid=result.uid;mp.roomCode=result.code;saveRoomReference();
+   if(result.persistenceLimited)setOnlineStatus("Sesión limitada al período de la pestaña del navegador.");
+  }catch(error){setOnlineStatus(error.message||"No se pudo ingresar a la sala.");}
+ });
+ $("onlineStart")?.addEventListener("click",async()=>{
+  if(!mp.roomCode||mp.busy)return;
+  try{
+   const entries=mp.players.map(p=>({uid:p.uid,name:p.name}));
+   if(entries.length<2||entries.length>6)throw Error("La sala necesita entre dos y seis participantes.");
+   const palette=normalizeColors([],entries.length);
+   const game=createGameState(entries,palette);
+   mp.busy=true;mpClient&&setOnlineStatus("Iniciando la partida…");
+   const result=await mpClient.startGame(mp.roomCode,game);
+   S=game;mp.revision=result.revision;mp.phase="playing";mp.lastCloudGame=result.serialized;
+   mp.busy=false;saveRoomReference();saveLocalState();if(dialog.open)dialog.close();render();
+  }catch(error){mp.busy=false;setOnlineStatus(error.message||"No se pudo iniciar la partida.");}
+ });
+ $("onlineCancel")?.addEventListener("click",async()=>{
+  if(!mpClient||!mp.roomCode)return;
+  try{
+   await mpClient.cancelWaitingRoom(mp.roomCode);
+   mpClient.stopWatching();mp.roomCode=null;mp.uid=null;mp.hostUid=null;mp.phase=null;mp.lastCloudGame=null;
+   clearRoomReference();if(dialog.open)dialog.close();setOnlineStatus("Sala cancelada.");
+  }catch(error){setOnlineStatus(error.message||"No se pudo cancelar la sala.");}
+ });
+ $("onlineCopyInvite")?.addEventListener("click",copyOnlineInvitation);
+ $("onlineRetry")?.addEventListener("click",retryOnlineSave);
+ $("onlineConflictDownload")?.addEventListener("click",downloadOnlineConflict);
+ const savedConflict=localStorage.getItem(CONFLICT_KEY);
+ if(savedConflict&&$("onlineConflictDownload"))$("onlineConflictDownload").hidden=false;
+ const inviteCode=new URLSearchParams(location.search).get("sala");
+ if(inviteCode&&$("onlineCode")){$("onlineCode").value=inviteCode.toUpperCase();dialog.showModal();}
+ window.addEventListener("online",()=>{if(mp.syncError)retryOnlineSave();else restoreOnlineRoom();});
+}
+(async()=>{try{const [q,c]=await Promise.all([fetch("data/questions.json"),fetch("data/cards.json")]);if(!q.ok||!c.ok)throw Error("No se pudieron cargar los datos");Q=await q.json();let data=await c.json();C=data.providencia;J=data.comodines;wireGameBackup();wireMultiplayerUI();try{
+ const savedRoom=JSON.parse(localStorage.getItem(ROOM_KEY));
+ if(savedRoom?.code){mp.roomCode=savedRoom.code;mp.mode=savedRoom.mode||"realtime";mp.uid=savedRoom.uid||null;mp.hostUid=savedRoom.hostUid||null;S=JSON.parse(localStorage.getItem(ONLINE_KEY));}
+ else S=JSON.parse(localStorage.getItem(KEY));
+ if(S===null||S===undefined)S=null;if(S&&(!S.players||!S.order||!S.phase))S=null;if(S){const restoredColors=normalizeColors(S.players.map(playerColorIndex),S.players.length);S.players.forEach((p,i)=>p.colorIndex=restoredColors[i]);S.responseReview??=null;S.pending??=[];S.seconds=60;delete S.conductor;S.martyrOwners??=(S.martyr?[S.order[S.index]]:[]);S.passFrom??=(S.passed?S.order[S.index]:null);S.discardCount=S.phase==="answer"&&S.hidden?.length?1:0;if(S.phase==="answer"&&S.hidden?.length>2)S.hidden=S.hidden.slice(0,2);S.extraMinutes??=(S.timeExtended?1:0);S.questionSeen??=!!S.qid;if(S.phase==="ready"||S.phase==="judge")startAnswer();if(S.phase==="answer"){S.showOptions=true;if(!Array.isArray(S.optionOrder)||S.optionOrder.length!==4)S.optionOrder=[0,1,2,3]}persist()}}catch{S=null}render();setInterval(()=>{if(S?.phase!=="answer"||pending()||S.deadline===null)return;const left=Math.max(0,Math.ceil((S.deadline-Date.now())/1000));paintClock();if(left===0&&mayAct()){answer(false,true);persist();render()}},250);
+ if(mp.roomCode&&navigator.onLine)restoreOnlineRoom();}catch(e){host.textContent="Error al cargar el juego: "+e.message}})();
