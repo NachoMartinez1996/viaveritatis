@@ -10,3 +10,18 @@
 ## 0.11.3
 - Se movió el respaldo fuera del pie de página, que se ocultaba durante una partida. Accesible desde Ver tablero.
 - Pruebas de navegador de exportación, rechazo, cancelación y recuperación con datos ficticios incorporadas; verificar CI.
+
+
+## Multijugador online — 0.11.12 (22/12/2026)
+- [x] Cliente modular Firestore y autenticación anónima, separado del motor local.
+- [x] Salas de 2 a 6 participantes con código y enlace de invitación.
+- [x] Modalidad en tiempo real y modalidad asincrónica sin vencimiento de preguntas.
+- [x] Estado local independiente, recuperación de sesión autenticada y transacciones con revisión para conflictos.
+- [x] Reglas Firestore de mínimo privilegio en `firestore.rules`; la publicación en Firebase queda pendiente.
+- [x] Recursos nuevos, versión, caché offline, historial de novedades y tests incorporados.
+- [ ] Activar proveedor Anónimo y autorizar `nachomartinez1996.github.io` en Firebase Authentication.
+- [ ] Crear Cloud Firestore en `southamerica-east1`, probar y publicar las reglas.
+- [ ] Verificar con dos o más dispositivos: crear/unirse, inicio, turnos, reloj real, espera asincrónica, concurrencia, recarga y reconexión.
+- [ ] Confirmar CI de la última revisión y verificación en navegador; no declarar probado por el mero control estático.
+- Límite conocido: el cliente arbitra las reglas de juego. Las reglas de Firestore aíslan salas y participantes, pero esta etapa no es antitrampas ni implementa un árbitro de servidor.
+- Implementación en rama `feature/multijugador-tiempo-real-asincronico`, PR #1 en borrador. No se modificó `main` ni la configuración de Firebase.
