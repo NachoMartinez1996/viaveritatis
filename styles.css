@@ -160,3 +160,34 @@ body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;fon
 
 /* Cuadernillo interactivo, independiente del tablero digital */
 .mode-entry{border:1px solid var(--line);border-radius:12px;padding:.85rem;margin:1rem 0;background:var(--bg)}.mode-entry h3,.about-via h3{font-size:1.05rem}.mode-entry button{min-height:44px;width:100%}.creator-signature{text-align:right;font-weight:600}.booklet-dialog{width:min(94vw,620px);max-height:90dvh;overflow:auto}.booklet-heading,.booklet-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.75rem}.booklet-heading h2{margin:0}.booklet-heading button,.booklet-meta button{font-size:.8rem}.booklet-form{display:grid;gap:.65rem}.booklet-form input{font-size:1.5rem;letter-spacing:.2em;text-align:center}.booklet-form button.primary,.booklet-reset button.primary{background:#38286c;color:white;border-color:#38286c}.booklet-reset{border:1px solid var(--line);padding:.7rem;border-radius:10px}.booklet-dialog .actions button{min-height:44px}.booklet-dialog .question{margin-top:.8rem}
+
+/* 0.11.12 · Salas multijugador */
+.multiplayer-entry{border-top:3px solid var(--gold)}
+.multiplayer-entry>button{min-height:46px;width:100%;background:var(--accent);color:white;border-color:var(--accent)}
+#onlineStatus{margin:.65rem 0 0;font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+#onlineRetry,#onlineConflictDownload{margin:.55rem .4rem 0 0;min-height:42px;font-size:.86rem}
+.online-dialog{width:min(94vw,560px);max-height:90dvh;overflow:auto}
+.online-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.online-heading h2{font-family:Georgia,serif;font-size:1.55rem;margin:.15rem 0 .55rem}
+#onlineClose{width:42px;height:42px;flex:0 0 42px;padding:0;border-radius:50%;font-size:1.5rem;line-height:1}
+.online-dialog>label,.online-fields label{display:grid;gap:.3rem;font-weight:650;margin:.6rem 0}
+.online-dialog input,.online-dialog select{min-height:44px}
+.online-fields{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.55rem;align-items:end;margin:.55rem 0}
+.online-fields label{margin:0}
+.online-fields button{min-height:44px;white-space:normal}
+.online-dialog button.primary{background:var(--accent);border-color:var(--accent);color:white}
+.online-separator{display:flex;align-items:center;gap:.65rem;color:var(--muted);font-size:.82rem;margin:.95rem 0 .35rem}
+.online-separator::before,.online-separator::after{content:"";height:1px;flex:1;background:var(--line)}
+.online-lobby{margin:.9rem 0 0;padding:.85rem;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.online-lobby>p{margin-bottom:.35rem}
+#onlineRoomCode{font-size:1.5rem;letter-spacing:.14em;color:var(--accent);overflow-wrap:anywhere}
+#onlinePlayers{padding-left:1.4rem;margin:.45rem 0 .8rem}
+#onlinePlayers li{padding:.15rem 0}
+.online-lobby .actions{margin:.5rem 0 0}
+.online-lobby .actions button{min-height:44px;flex:1}
+#onlineGameStatus{margin:.65rem 0 0}
+@media(max-width:420px){.online-fields{grid-template-columns:1fr}.online-fields button{width:100%}.online-lobby .actions{display:grid;grid-template-columns:1fr 1fr}.online-lobby .actions button{width:100%}}
+
+.online-turn-status{display:block;flex:1 1 100%;min-width:0;max-width:100%;font-size:.76rem;line-height:1.3;color:var(--muted);overflow-wrap:anywhere}
+.turn-tools>button{font-size:.76rem;min-height:34px;padding:.35rem .55rem}
+@media(max-width:760px){.online-turn-status{font-size:.72rem}.turn-tools{flex-wrap:wrap}.turn-tools>button{min-height:38px}}
