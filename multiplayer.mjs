@@ -100,7 +100,24 @@ export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
 
     await auth.authStateReady();
     if (!auth.currentUser && interactive) {
-      await f.signInAnonymously(auth);
+      const redirectResult = await f.getRedirectResult(auth);
+      if (!redirectResult?.user && !auth.currentUser) {
+        const provider = new f.GoogleAuthProvider();
+        provider.setCustomParameters({ prompt: "select_account" });
+        try {
+          await f.signInWithPopup(auth, provider);
+        } catch (error) {
+          const fallbackCodes = new Set([
+            "auth/popup-blocked", "auth/popup-closed-by-user",
+            "auth/cancelled-popup-request",
+            "auth/operation-not-supported-in-this-environment"
+          ]);
+          if (!fallbackCodes.has(error?.code) || !f.browserSupportsRedirects?.()) throw error;
+          report("Abriendo Google para autenticar la partida…");
+          await f.signInWithRedirect(auth, provider);
+          return null;
+        }
+      }
     }
     if (!auth.currentUser) return null;
 
