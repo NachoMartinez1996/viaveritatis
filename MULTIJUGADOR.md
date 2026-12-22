@@ -15,7 +15,7 @@ Proyecto: `viaveritatis-9d591`.
 
 1. En Firebase Console → Authentication → Sign-in method, habilitar **Anónimo**.
 2. En Authentication → Settings → Authorized domains, agregar `nachomartinez1996.github.io`. El dominio no incluye `https://` ni una ruta.
-3. Crear o comprobar una base de **Cloud Firestore** (modo producción). No es necesario crear colecciones a mano; la primera sala crea `vvRooms`.
+3. Crear o comprobar una base de **Cloud Firestore** (modo producción). Recomiendo `southamerica-east1` (São Paulo) por proximidad regional; la ubicación de la base no se puede cambiar luego. No es necesario crear colecciones a mano; la primera sala crea `vvRooms`.
 4. En Firestore → Rules, publicar el contenido completo de [firestore.rules](firestore.rules). Las reglas solo permiten leer salas a sus participantes (o consultar una sala todavía abierta con su código); bloquean listados y escrituras fuera del protocolo de sala.
 5. Mantener el plan gratuito si alcanza para el uso esperado. No habilitar facturación, Functions, Scheduler ni servicios adicionales para esta modalidad.
 
@@ -27,7 +27,7 @@ El código usa la configuración web de Firebase entregada por el propietario y 
 2. Una persona crea una sala y elige Tiempo real o Asincrónica.
 3. Comparte el enlace de invitación o el código de ocho caracteres. Los invitados eligen sus nombres y se incorporan.
 4. Cuando hay entre dos y seis participantes, quien creó la sala inicia la partida. Cada dispositivo muestra el mismo tablero y el mismo estado.
-5. En preguntas, responde quien figure como participante asignado. En el resto de las acciones decide quien tiene el turno. Los otros dispositivos muestran la partida, pero no habilitan controles ajenos.
+5. En preguntas, responde quien figure como participante asignado. En el resto de las acciones decide quien tiene el turno. Los otros dispositivos muestran la partida, pero no habilitan controles ajenos. En modo asincrónico también se desactiva el comodín Tiempo Extra, porque no hay reloj que ampliar.
 
 La identidad anónima se conserva en el almacenamiento del navegador. Por eso cada participante debe volver desde el mismo navegador/perfil del dispositivo. Borrar los datos del sitio elimina esa identidad; no se puede recuperar automáticamente el asiento de una partida ya iniciada. Una migración a cuentas personales de Google podría resolver el cambio de dispositivo, pero no forma parte de esta primera etapa.
 
