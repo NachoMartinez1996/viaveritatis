@@ -1,0 +1,144 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function validCode(code) {
+      return code.matches('^[A-HJ-NP-Z2-9]{8}$');
+    }
+
+    function validDocumentShape(d) {
+      return d.keys().hasAll([
+          'hostUid', 'memberUids', 'players', 'mode', 'phase',
+          'revision', 'game', 'createdAt', 'updatedAt'
+        ])
+        && d.keys().hasOnly([
+          'hostUid', 'memberUids', 'players', 'mode', 'phase',
+          'revision', 'game', 'createdAt', 'updatedAt'
+        ]);
+    }
+
+    function samePlayers(oldPlayers, newPlayers) {
+      return newPlayers.size() == oldPlayers.size()
+        && newPlayers[0] == oldPlayers[0]
+        && (oldPlayers.size() < 2 || newPlayers[1] == oldPlayers[1])
+        && (oldPlayers.size() < 3 || newPlayers[2] == oldPlayers[2])
+        && (oldPlayers.size() < 4 || newPlayers[3] == oldPlayers[3])
+        && (oldPlayers.size() < 5 || newPlayers[4] == oldPlayers[4])
+        && (oldPlayers.size() < 6 || newPlayers[5] == oldPlayers[5]);
+    }
+
+    function baseUnchanged() {
+      return request.resource.data.hostUid == resource.data.hostUid
+        && request.resource.data.mode == resource.data.mode
+        && request.resource.data.createdAt == resource.data.createdAt;
+    }
+
+    function validTimestampAndRevision() {
+      return request.resource.data.updatedAt == request.time
+        && request.resource.data.revision is int
+        && request.resource.data.revision == resource.data.revision + 1;
+    }
+
+    function validGamePayload() {
+      return request.resource.data.game is string
+        && request.resource.data.game.size() <= 850000;
+    }
+
+    function joinWaitingRoom() {
+      let old = resource.data;
+      let next = request.resource.data;
+      let position = old.memberUids.size();
+      return signedIn()
+        && validDocumentShape(next)
+        && old.phase == 'waiting'
+        && old.memberUids is list
+        && old.players is list
+        && old.memberUids.size() >= 1
+        && old.memberUids.size() < 6
+        && !(request.auth.uid in old.memberUids)
+        && next.phase == 'waiting'
+        && next.hostUid == old.hostUid
+        && next.mode == old.mode
+        && next.game == ''
+        && next.createdAt == old.createdAt
+        && next.memberUids.size() == position + 1
+        && next.memberUids.hasAll(old.memberUids)
+        && next.memberUids[position] == request.auth.uid
+        && next.players.size() == position + 1
+        && samePlayers(old.players, next.players)
+        && next.players[position].uid == request.auth.uid
+        && next.players[position].name is string
+        && next.players[position].name.size() >= 1
+        && next.players[position].name.size() <= 35
+        && validTimestampAndRevision();
+    }
+
+    function startWaitingRoom() {
+      let old = resource.data;
+      let next = request.resource.data;
+      return signedIn()
+        && request.auth.uid == old.hostUid
+        && old.phase == 'waiting'
+        && old.memberUids.size() >= 2
+        && old.memberUids.size() <= 6
+        && next.phase == 'playing'
+        && next.memberUids == old.memberUids
+        && next.players == old.players
+        && baseUnchanged()
+        && validGamePayload()
+        && validTimestampAndRevision();
+    }
+
+    function updateActiveGame() {
+      let old = resource.data;
+      let next = request.resource.data;
+      return signedIn()
+        && request.auth.uid in old.memberUids
+        && old.phase == 'playing'
+        && next.phase in ['playing', 'finished']
+        && next.memberUids == old.memberUids
+        && next.players == old.players
+        && baseUnchanged()
+        && validGamePayload()
+        && validTimestampAndRevision();
+    }
+
+    match /vvRooms/{roomId} {
+      allow get: if signedIn()
+        && (resource == null
+          || resource.data.phase == 'waiting'
+          || request.auth.uid in resource.data.memberUids);
+      allow list: if false;
+
+      allow create: if signedIn()
+        && validCode(roomId)
+        && validDocumentShape(request.resource.data)
+        && request.resource.data.hostUid == request.auth.uid
+        && request.resource.data.memberUids is list
+        && request.resource.data.memberUids.size() == 1
+        && request.resource.data.memberUids[0] == request.auth.uid
+        && request.resource.data.players is list
+        && request.resource.data.players.size() == 1
+        && request.resource.data.players[0].uid == request.auth.uid
+        && request.resource.data.players[0].name is string
+        && request.resource.data.players[0].name.size() >= 1
+        && request.resource.data.players[0].name.size() <= 35
+        && request.resource.data.mode in ['realtime', 'async']
+        && request.resource.data.phase == 'waiting'
+        && request.resource.data.revision == 1
+        && request.resource.data.game == ''
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+
+      allow update: if validDocumentShape(request.resource.data)
+        && (joinWaitingRoom() || startWaitingRoom() || updateActiveGame());
+
+      allow delete: if signedIn()
+        && resource.data.hostUid == request.auth.uid
+        && resource.data.phase == 'waiting';
+    }
+  }
+}
