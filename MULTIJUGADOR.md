@@ -5,7 +5,7 @@ El tablero local continúa funcionando sin Firebase ni conexión. El multijugado
 ## Modalidades
 
 - **Tiempo real:** cada movimiento se sincroniza al confirmar la acción. La pregunta conserva el reloj habitual de 60 segundos.
-- **Asincrónica:** la pregunta y el turno quedan guardados sin cuenta regresiva. Cada participante puede volver más tarde desde el mismo navegador y continuar donde quedó la partida.
+- **Asincrónica:** la pregunta espera sin vencer hasta que comienza el turno de respuesta. Entonces hay 60 segundos; si se usa Pasa-respuesta tras 20 segundos, el siguiente participante recibe los 40 segundos restantes.
 
 El modo asincrónico también sincroniza en vivo con Firestore. La pregunta no vence mientras espera a que le toque a una persona. Cuando comienza el turno de respuesta, dispone de 60 segundos; las acciones autónomas se sincronizan al instante. Si usa Pasa-respuesta tras 20 segundos, el siguiente jugador recibe los 40 segundos restantes, no un reloj nuevo. El vencimiento lo registra el dispositivo de quien responde; no hay temporizador de servidor activo con todos los dispositivos cerrados.
 
