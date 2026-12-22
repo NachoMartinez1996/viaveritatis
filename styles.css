@@ -187,3 +187,7 @@ body.in-game #shareSection{display:none!important}#shareSection{padding:1rem;fon
 .online-lobby .actions button{min-height:44px;flex:1}
 #onlineGameStatus{margin:.65rem 0 0}
 @media(max-width:420px){.online-fields{grid-template-columns:1fr}.online-fields button{width:100%}.online-lobby .actions{display:grid;grid-template-columns:1fr 1fr}.online-lobby .actions button{width:100%}}
+
+.online-turn-status{display:block;flex:1 1 100%;min-width:0;max-width:100%;font-size:.76rem;line-height:1.3;color:var(--muted);overflow-wrap:anywhere}
+.turn-tools>button{font-size:.76rem;min-height:34px;padding:.35rem .55rem}
+@media(max-width:760px){.online-turn-status{font-size:.72rem}.turn-tools{flex-wrap:wrap}.turn-tools>button{min-height:38px}}
