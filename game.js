@@ -231,6 +231,7 @@ function renderOnlineLobby(room){
  if(ready){
   setOnlineStatus("Sala abierta · "+mp.players.length+" de 6 participantes. Compartí el código o el enlace.");
   if(dialog&&!dialog.open)dialog.showModal();
+  render();
  }else if(room.game){
   if(dialog?.open)dialog.close();
   if(mp.syncError&&mp.pendingSerialized){mp.queuedRoom=room;setOnlineStatus("Hay un cambio local pendiente. Reintentá la sincronización antes de continuar.");}
