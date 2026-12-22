@@ -37,6 +37,12 @@ export function mayStartRoom(room, uid) {
     Array.isArray(room.players) && room.players.length >= 2 && room.players.length <= 6);
 }
 
+export function mayExpireAnswer({ mode, phase, deadline, now, responderUid, uid }) {
+  return mode === "realtime" && phase === "answer" &&
+    Number.isFinite(deadline) && Number.isFinite(now) && now >= deadline &&
+    typeof uid === "string" && uid.length > 0 && uid === responderUid;
+}
+
 export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
   let f = null;
   let app = null;
