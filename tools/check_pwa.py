@@ -5,7 +5,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(sys.argv[1] if len(sys.argv)>1 else Path(__file__).resolve().parents[1]).resolve()
 errors = []
 warnings = []
 def require(ok, msg):
@@ -60,13 +60,24 @@ if sw:
         require(bool(version and re.search(r'(?<![\d.])'+re.escape(version)+r'(?![\d.])',declarations)), 'Versión de caché y novedades no coinciden')
         visible=' '.join(p.text)
         require(bool(version and re.search(r'(?i)(?:versi[oó]n\s+|(?:^|[\s·])v)'+re.escape(version)+r'(?![\d.])',visible)), 'Versión visible y novedades no coinciden')
+        release_file=ROOT/'pwa-release.json'
+        require(release_file.is_file(),'Falta pwa-release.json')
+        if release_file.is_file():
+            require(json.loads(release_file.read_text(encoding='utf-8')).get('version')==version,'Publicación y worker no coinciden')
+        require(bool(re.search(r'<meta\s+name=["\x27]pwa-version["\x27]\s+content=["\x27]'+re.escape(version)+r'["\x27]',(ROOT/'index.html').read_text(encoding='utf-8-sig'))),'Meta de versión incoherente')
+        history=notes.get('history',[])
+        require(isinstance(history,list) and bool(history) and all(isinstance(x,list) and len(x)==2 and isinstance(x[0],str) and isinstance(x[1],str) and x[1].strip() for x in history),'Historial de novedades inválido')
+        require(bool(history and history[-1]==[version,notes.get('notes')]),'Historial no termina en la versión actual')
+        require(len({x[0] for x in history})==len(history),'Versiones repetidas en historial')
         base=os.environ.get('PWA_BASE','')
         if re.fullmatch(r'[0-9a-f]{40,64}',base) and set(base)!={'0'}:
-            old=subprocess.run(['git','show',base+':'+sw.name],cwd=ROOT,capture_output=True,text=True)
+            repo=Path(subprocess.check_output(['git','rev-parse','--show-toplevel'],cwd=ROOT,text=True).strip())
+            old=subprocess.run(['git','show',base+':'+sw.relative_to(repo).as_posix()],cwd=repo,capture_output=True,text=True)
             if old.returncode==0:
                 prev=metadata(old.stdout)
                 if prev and prev.get('version')!=version:
                     require(prev.get('notes')!=notes.get('notes'),'Cambió la versión sin renovar el resumen de novedades')
+                    require(all(x in history for x in prev.get('history',[])),'Se perdieron novedades históricas')
     except (ValueError, TypeError, AttributeError) as e: errors.append('Metadatos de novedades inválidos: '+str(e))
     # Reconocer listas literales habituales; los recursos externos/dinámicos se prueban en navegador.
     for arr in re.finditer(r'\b(?:const|let)\s+(?:ASSETS|APP_SHELL|FILES|SHELL|CORE|shellFiles|archivosShellCore)\s*=\s*\[([^\]]*)\]',source,re.S):
