@@ -1,6 +1,6 @@
 # Multijugador de Via Veritatis
 
-El tablero local continúa funcionando sin Firebase ni conexión. El multijugador crea salas privadas de 2 a 6 participantes en Cloud Firestore, usa códigos aleatorios de ocho caracteres y autentica cada dispositivo con Firebase Authentication con cuentas de Google.
+El tablero local continúa funcionando sin Firebase ni conexión. El multijugador crea salas privadas de 2 a 6 participantes en Cloud Firestore, usa códigos aleatorios de ocho caracteres y autentica cada participante con su cuenta de Google.
 
 ## Modalidades
 
