@@ -109,7 +109,7 @@ function reviewRows(q,review,order){const seq=Array.isArray(order)&&order.length
 function movementMessages(review){if(!Array.isArray(review?.movements))return [];return review.movements.map(({player,steps})=>{const own=player===review.respondent;const name=S.players[player]?.name||"Otro participante";return steps===0?(own?"Permanecés en tu casillero.":name+" permanece en su casillero."):(own?(steps>0?"Avanzaste ":"Retrocediste "):name+(steps>0?" avanzó ":" retrocedió "))+Math.abs(steps)+" casillero"+(Math.abs(steps)===1?"":"s")+"."})}
 function renderReview(q){const review=S.responseReview?.qid===q?.id?S.responseReview:null;if(!q){add(host,"p",S.result,"game-result");return}add(host,"p","Pregunta "+q.id,"turn-kicker");add(host,"p",q.text,"question");const rows=add(host,"div",undefined,"review-options");const anchor=review?.selected??q.correct;const messages=movementMessages(review);for(const row of reviewRows(q,review,review?.order||S.optionOrder)){const el=add(rows,"div",undefined,"review-option "+row.state);add(el,"span",row.letter,"answer-letter");const body=add(el,"div",undefined,"review-text");add(body,"span",row.text);if(row.state==="correct")add(body,"small",review?.selected===row.index?"✓ Correcta · tu respuesta":"✓ Respuesta correcta");else if(row.state==="wrong")add(body,"small","✕ Tu respuesta");else if(row.state==="discarded")add(body,"small","Descartada");if(row.index===anchor){if(review?.timedOut)add(body,"small","Se terminó el tiempo.","review-movement");else if(review&&review.selected===null&&!review.correct)add(body,"small","Sin respuesta.","review-movement");for(const message of messages)add(body,"small",message,"review-movement")}}if(!messages.length&&S.result)add(host,"p",S.result,"help legacy-result")}
 
-function renderContent(){host.replaceChildren();renderBoard();if(!S){setup();return}if(S.phase==="order"){add(host,"h3","Tirada inicial");for(let p of S.players)add(host,"p",p.name+": "+p.initialRoll+(p.tieRoll?" · desempate "+p.tieRoll:""));const directions=initialDirections(S.players.length);add(host,"p",S.players[S.starter].name+(directions.length===1?" comienza. Los turnos se alternan.":" comienza y elige el sentido."));let a=actions();for(const [d,t] of directions)btn(a,t,()=>startInDirection(d),true);return}
+function renderContent(){host.replaceChildren();renderBoard();if(!S){if(mp.roomCode){add(host,"h3","Tenés una sala multijugador abierta");add(host,"p","La sala "+mp.roomCode+" permanece guardada. Podés volver al lobby o salir de la sesión para iniciar una partida local.");const open=add(actions(),"button","Volver a la sala", "primary");open.onclick=()=>$("onlineOpen")?.click();const leave=add(actions(),"button","Salir de la sesión online");leave.onclick=leaveOnlineSession;}else setup();return}if(S.phase==="order"){add(host,"h3","Tirada inicial");for(let p of S.players)add(host,"p",p.name+": "+p.initialRoll+(p.tieRoll?" · desempate "+p.tieRoll:""));const directions=initialDirections(S.players.length);add(host,"p",S.players[S.starter].name+(directions.length===1?" comienza. Los turnos se alternan.":" comienza y elige el sentido."));let a=actions();for(const [d,t] of directions)btn(a,t,()=>startInDirection(d),true);return}
 if(S.phase==="win"){add(host,"h3",S.winners.length===1?"¡Llegó al Cielo!":"¡Llegaron al Cielo!");add(host,"p",S.winners.map(id=>S.players[id].name).join(", "));if(mp.roomCode){add(host,"p","La partida online terminó. El resultado queda guardado para todos.","help");btn(actions(),"Cerrar partida online",leaveOnlineSession,true)}else btn(actions(),"Nueva partida",()=>{S=null},true);return}
 if(S.phase==="exhausted"){add(host,"h3","Se agotaron las 258 preguntas.");if(mp.roomCode)btn(actions(),"Cerrar partida online",leaveOnlineSession,true);else btn(actions(),"Nueva partida",()=>{S=null});return}
 let turnHead=add(host,"div",undefined,"turn-heading");let heading=add(turnHead,"div");add(heading,"p","RONDA "+S.round,"turn-kicker");add(heading,"h3","Turno de "+active().name);let p=respondent();if(p.id!==active().id)add(heading,"p","Contesta: "+p.name,"respondent-label");else add(heading,"p","Contesta: "+p.name,"help");let token=add(turnHead,"span",String(p.id+1),"pawn turn-pawn");token.style.setProperty("--pawn",playerColor(p));token.setAttribute("aria-label",p.name+" · "+colorNames[playerColorIndex(p)]);let dice=add(host,"div",undefined,"dice");for(let i=0;i<3;i++){let d=add(dice,"span",S.rolls[i]?["","⚀","⚁","⚂","⚃","⚄","⚅"][S.rolls[i]]:"–","die"+(S.rolls[i]?" rolled":""));d.setAttribute("aria-label",S.rolls[i]?"Dado "+(i+1)+": "+S.rolls[i]:"Dado "+(i+1)+" pendiente")}
@@ -227,7 +227,9 @@ function renderOnlineLobby(room){
   else if(mp.lastCloudGame!==room.game||!S)applyRemoteGame(room);
   else{mp.lastCloudGame=room.game;mp.revision=room.revision;}
   const status=$("onlineGameStatus");
-  if(status)status.textContent=mp.mode==="async"?"Partida asincrónica · sin límite de tiempo":"Partida en tiempo real · preguntas de 60 segundos";
+  const message=room.phase==="finished"?"Partida finalizada · resultado guardado":mp.mode==="async"?"Partida asincrónica · sin límite de tiempo":"Partida en tiempo real · preguntas de 60 segundos";
+  if(status)status.textContent=message;
+  setOnlineStatus(message+" · sala "+room.code+".");
  }
 }
 function handleOnlineRoom(room){
@@ -337,9 +339,11 @@ function wireMultiplayerUI(){
   if(mp.roomCode){try{const client=await ensureMultiplayer();if(client.currentCode!==mp.roomCode)await client.resumeRoom(mp.roomCode);}catch(error){setOnlineStatus(error.message);}}
  });
  $("onlineClose")?.addEventListener("click",()=>dialog.close());
+ $("onlineCode")?.addEventListener("input",event=>{event.target.value=event.target.value.toUpperCase().replace(/[^A-HJ-NP-Z2-9]/g,"").slice(0,8);});
  $("onlineCreate")?.addEventListener("click",async()=>{
   const name=$("onlineName")?.value||"",mode=$("onlineMode")?.value||"realtime";
   try{
+   if(mp.roomCode)throw Error("Ya tenés una sala activa. Volvé a ella o salí de esa sesión antes de crear otra.");
    setOnlineStatus("Creando la sala…");
    const client=await ensureMultiplayer(),result=await client.createRoom(name,mode);
    mp.uid=result.uid;mp.roomCode=result.code;mp.hostUid=result.uid;mp.mode=mode;mp.phase="waiting";
@@ -349,6 +353,7 @@ function wireMultiplayerUI(){
  $("onlineJoin")?.addEventListener("click",async()=>{
   const name=$("onlineName")?.value||"",code=$("onlineCode")?.value||"";
   try{
+   if(mp.roomCode&&mp.roomCode!==String(code).trim().toUpperCase())throw Error("Ya estás en otra sala. Salí de esa sesión antes de unirte a una distinta.");
    setOnlineStatus("Buscando la sala…");
    const client=await ensureMultiplayer(),result=await client.joinRoom(code,name);
    mp.uid=result.uid;mp.roomCode=result.code;saveRoomReference();if(mp.room)renderOnlineLobby(mp.room);
