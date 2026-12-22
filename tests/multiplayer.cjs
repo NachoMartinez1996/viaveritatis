@@ -27,6 +27,22 @@ const assert = require("node:assert/strict");
     phase: "playing", hostUid: "host", players: [{}, {}]
   }, "host"), false);
 
+  assert.equal(mp.mayExpireAnswer({
+    mode: "realtime", phase: "answer", deadline: 100, now: 100,
+    responderUid: "answering-player", uid: "answering-player"
+  }), true);
+  assert.equal(mp.mayExpireAnswer({
+    mode: "realtime", phase: "answer", deadline: 100, now: 101,
+    responderUid: "answering-player", uid: "other-player"
+  }), false);
+  assert.equal(mp.mayExpireAnswer({
+    mode: "async", phase: "answer", deadline: 100, now: 101,
+    responderUid: "answering-player", uid: "answering-player"
+  }), false);
+  assert.equal(mp.mayExpireAnswer({
+    mode: "realtime", phase: "answer", deadline: 100, now: 99,
+    responderUid: "answering-player", uid: "answering-player"
+  }), false);
   const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
   const deterministic = { getRandomValues(bytes) { bytes.fill(31); return bytes; } };
   assert.equal(mp.createRoomCode(deterministic), alphabet[31].repeat(8));
