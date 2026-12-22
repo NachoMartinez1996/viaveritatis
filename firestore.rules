@@ -20,6 +20,16 @@ service cloud.firestore {
         ]);
     }
 
+    function validPlayer(p) {
+      return p.keys().hasAll(['uid', 'name'])
+        && p.keys().hasOnly(['uid', 'name'])
+        && p.uid is string
+        && p.uid.size() > 0
+        && p.name is string
+        && p.name.size() >= 1
+        && p.name.size() <= 35;
+    }
+
     function sameExistingPlayers(oldPlayers, newPlayers) {
       return newPlayers.size() == oldPlayers.size() + 1
         && newPlayers[0] == oldPlayers[0]
@@ -69,10 +79,8 @@ service cloud.firestore {
         && next.memberUids[position] == request.auth.uid
         && next.players.size() == position + 1
         && sameExistingPlayers(old.players, next.players)
+        && validPlayer(next.players[position])
         && next.players[position].uid == request.auth.uid
-        && next.players[position].name is string
-        && next.players[position].name.size() >= 1
-        && next.players[position].name.size() <= 35
         && validTimestampAndRevision();
     }
 
@@ -122,10 +130,8 @@ service cloud.firestore {
         && request.resource.data.memberUids[0] == request.auth.uid
         && request.resource.data.players is list
         && request.resource.data.players.size() == 1
+        && validPlayer(request.resource.data.players[0])
         && request.resource.data.players[0].uid == request.auth.uid
-        && request.resource.data.players[0].name is string
-        && request.resource.data.players[0].name.size() >= 1
-        && request.resource.data.players[0].name.size() <= 35
         && request.resource.data.mode in ['realtime', 'async']
         && request.resource.data.phase == 'waiting'
         && request.resource.data.revision == 1
