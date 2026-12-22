@@ -181,7 +181,7 @@ function leaveOnlineSession(){
  render();
 }
 function saveRoomReference(){
- try{localStorage.setItem(ROOM_KEY,JSON.stringify({code:mp.roomCode,mode:mp.mode,uid:mp.uid,hostUid:mp.hostUid}));}catch{}
+ try{localStorage.setItem(ROOM_KEY,JSON.stringify({code:mp.roomCode,mode:mp.mode}));}catch{}
 }
 function clearRoomReference(){
  try{localStorage.removeItem(ROOM_KEY);localStorage.removeItem(ONLINE_KEY);localStorage.removeItem(PENDING_KEY);}catch{}
@@ -400,6 +400,7 @@ function wireMultiplayerUI(){
  const inviteCode=new URLSearchParams(location.search).get("sala");
  if(inviteCode&&$("onlineCode")){$("onlineCode").value=inviteCode.toUpperCase();dialog.showModal();}
  window.addEventListener("online",()=>{if(mp.syncError)retryOnlineSave();else restoreOnlineRoom();});
+ document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&mp.roomCode){if(mp.syncError)retryOnlineSave();else restoreOnlineRoom();}});
 }
 (async()=>{try{const [q,c]=await Promise.all([fetch("data/questions.json"),fetch("data/cards.json")]);if(!q.ok||!c.ok)throw Error("No se pudieron cargar los datos");Q=await q.json();let data=await c.json();C=data.providencia;J=data.comodines;wireGameBackup();wireMultiplayerUI();try{
  const savedRoom=JSON.parse(localStorage.getItem(ROOM_KEY));
