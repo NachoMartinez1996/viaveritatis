@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id), host=$("game"), KEY="vv-game-v2";
 const ONLINE_KEY="vv-game-online-v1", ROOM_KEY="vv-online-room-v1", PENDING_KEY="vv-online-pending-v1", CONFLICT_KEY="vv-online-conflict-v1";
-let mpClient=null, mp={
+let mpClient=null, mpMayExpireAnswer=()=>false, mp={
  roomCode:null, uid:null, hostUid:null, mode:"realtime", phase:null, revision:0,
  players:[], busy:false, saving:false, savingSerialized:null, lastCloudGame:null,
  applying:false, syncError:false, pendingSerialized:null, queuedRoom:null, statusText:"", conflict:false
@@ -27,7 +27,7 @@ function currentActorId(){
 function mayAct(){
  if(!mp.roomCode)return true;
  if(!mp.uid||mp.busy||mp.syncError||typeof navigator!=="undefined"&&navigator.onLine===false)return false;
- if(S?.phase==="answer"&&mp.mode==="realtime"&&S.deadline!==null&&Date.now()>=S.deadline)return true;
+ if(mpMayExpireAnswer({mode:mp.mode,phase:S?.phase,deadline:S?.deadline,now:Date.now(),responderUid:S?.players?.[S.responder]?.uid,uid:mp.uid}))return true;
  const id=currentActorId();
  return id>=0&&S?.players?.[id]?.uid===mp.uid;
 }
@@ -255,6 +255,7 @@ function handleOnlineRoom(room){
 async function ensureMultiplayer(){
  if(mpClient)return mpClient;
  const module=await import("./multiplayer.mjs");
+ mpMayExpireAnswer=module.mayExpireAnswer;
  mpClient=module.createClient({
   onRoom:handleOnlineRoom,
   onStatus:setOnlineStatus
