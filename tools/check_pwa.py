@@ -65,6 +65,7 @@ if sw:
         if release_file.is_file():
             require(json.loads(release_file.read_text(encoding='utf-8')).get('version')==version,'Publicación y worker no coinciden')
         require(bool(re.search(r'<meta\s+name=["\x27]pwa-version["\x27]\s+content=["\x27]'+re.escape(version)+r'["\x27]',(ROOT/'index.html').read_text(encoding='utf-8-sig'))),'Meta de versión incoherente')
+        require(bool(version and ('<meta name="vv-version" content="'+version+'">' in source)), 'El service worker no exige el mismo HTML que la versión publicada')
         history=notes.get('history',[])
         require(isinstance(history,list) and bool(history) and all(isinstance(x,list) and len(x)==2 and isinstance(x[0],str) and isinstance(x[1],str) and x[1].strip() for x in history),'Historial de novedades inválido')
         require(bool(history and history[-1]==[version,notes.get('notes')]),'Historial no termina en la versión actual')
