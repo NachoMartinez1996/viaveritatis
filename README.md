@@ -1,11 +1,11 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.11.13 para 2 a 6 jugadores, local y online.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.11.14 para 2 a 6 jugadores, local y online.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
 - Cinco comodines iniciales (uno de cada tipo); máximo confirmado de dos copias por tipo simultáneamente. Se pueden combinar sin límite de usos por turno, respetando su momento de activación. Pasa-respuesta solo admite una transferencia en la secuencia de pregunta y reemplazos del turno, conserva ayudas activadas y es incompatible con Martirio. Martirio se declara antes de ver la primera pregunta. Tiempo Extra añade 60 segundos por copia; Pasa-pregunta conserva Tiempo Extra y Martirio, reinicia el reloj y restablece las cuatro opciones. Descarta-dos solo puede usarse una vez por pregunta (también si se transfiere); al cambiar de pregunta puede usarse otra copia. Partida local persistente.
-- 16 tarjetas de Providencia y efectos inmediatos/reservados, pila circular; se interpretan las tres casillas con logo del tablero como 5, 11 y 17. Se toma tarjeta al caer, también por otro efecto. Gracia protege de penalizaciones de otras tarjetas. Las cartas adjuntas prevalecen. Sin catálogo en el inicio; las tarjetas aparecen cuando se obtienen o en el inventario de la partida.
+- 15 tarjetas activas de Providencia (16 definiciones conservadas; Asombro por el Creador temporalmente fuera del mazo) y efectos inmediatos/reservados, pila circular; se interpretan las tres casillas con logo del tablero como 5, 11 y 17. Se toma tarjeta al caer, también por otro efecto. Gracia protege de penalizaciones de otras tarjetas. Las cartas adjuntas prevalecen. Sin catálogo en el inicio; las tarjetas aparecen cuando se obtienen o en el inventario de la partida.
 - Decisiones provisionales: recompensa de tipo saturado o agotado permite elegir otro disponible (provisional); turno extra inmediato; avanzar hasta Cielo sin exigir llegada exacta; aplicación de cartas reservadas automáticamente. El Word no resuelve esos detalles por completo.
 - Los 28 recursos gráficos definitivos del autor están en assets/; sus blobs fueron cotejados con el ZIP preparado. El tablero ilustrado conserva el recorrido y los peones, y el service worker guarda todos los recursos junto al núcleo.
 - Pendiente de pruebas de partida reales, revisión de interacciones y publicación Pages. No es una versión final.
@@ -55,3 +55,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.11.13 para 2 a 6 jugadores
 
 
 - v0.11.13: Acceso a cuenta Google desde el menú, perfiles separados y respaldo de partida local, cuadernillo, jugadores y tema; Generosidad Compartida omite la elección cuando hay un único destinatario posible. Las reglas de Firebase deben publicarse antes de probar la nube.
+
+- v0.11.14: Asombro por el Creador queda temporalmente fuera del juego (15 tarjetas activas); se conserva su ilustración y definición para una futura revisión. También se excluye de los mazos de partidas guardadas al robar.

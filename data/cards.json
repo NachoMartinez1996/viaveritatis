@@ -26,6 +26,7 @@
     },
     {
       "id": "asombro",
+      "enabled": false,
       "title": "Asombro por el Creador",
       "text": "Te quedaste tanto admirando la belleza de la creación, que te olvidaste de contestar la pregunta. (El turno pasa directamente al siguiente jugador).",
       "effect": "endTurn",

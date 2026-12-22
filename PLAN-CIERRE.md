@@ -34,3 +34,8 @@
 - [ ] Publicar reglas actualizadas en Firebase y verificar proveedor Google/dominio autorizado; probar login y dos dispositivos reales, cierre/reapertura, cambio de cuenta, offline y conflictos. No probado en Firebase real.
 - Asombro conserva la regla existente: cancela turnos extra del destinatario, no pierde el próximo turno.
 - Pruebas ejecutadas: regresión Node (21 tipos de tarjetas y nuevos casos), cuadernillo, multijugador y reconciliación de nube; control estático PWA aprobado. Prueba de navegador local intentada: Chromium no dispone del ejecutable real; no se certifica navegador ni Firebase.
+
+## 0.11.14 — Asombro por el Creador
+- [x] Desactivar temporalmente sin borrar ilustración, texto ni efecto histórico; mazo nuevo de 15 cartas.
+- [x] Filtrar cartas deshabilitadas al robar en partidas guardadas y online; si se había recibido antes de actualizar y quedaba pendiente, no aplica penalización ni vuelve al mazo.
+- [ ] Rediseñar la tarjeta visual y su efecto antes de reactivarla.
