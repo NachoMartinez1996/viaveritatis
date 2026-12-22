@@ -185,6 +185,9 @@ export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
         throw new Error("La sala tiene un formato incompatible.");
       }
       if (room.memberUids.includes(userId)) return;
+      if (room.players.some(player => String(player?.name ?? "").trim().toLocaleLowerCase() === playerName.toLocaleLowerCase())) {
+        throw new Error("Ese nombre ya está en uso en esta sala. Elegí otro para distinguir a los participantes.");
+      }
       if (room.players.length >= 6) throw new Error("La sala ya alcanzó el máximo de seis participantes.");
       const nextRevision = Number(room.revision || 0) + 1;
       tx.update(ref, {
