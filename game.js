@@ -3,7 +3,7 @@ const ONLINE_KEY="vv-game-online-v1", ROOM_KEY="vv-online-room-v1", PENDING_KEY=
 let mpClient=null, mp={
  roomCode:null, uid:null, hostUid:null, mode:"realtime", phase:null, revision:0,
  players:[], busy:false, saving:false, savingSerialized:null, lastCloudGame:null,
- applying:false, syncError:false, pendingSerialized:null, queuedRoom:null
+ applying:false, syncError:false, pendingSerialized:null, queuedRoom:null, statusText:"", conflict:false
 };
 const colors=["#ffffff","#e74b4b","#55b46a","#9471dc","#f2a0c2","#79bcff"], colorNames=["Blanco","Rojo","Verde","Morado","Rosa","Azul"], special=[5,11,17], die=()=>1+Math.floor(Math.random()*6), shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 let Q,C,J,S=null;const findQ=id=>Q.find(q=>q.id===id), card=id=>C.find(c=>c.id===id), joker=id=>J.find(j=>j.id===id), active=()=>S.players[S.order[S.index]], respondent=()=>S.players[S.responder], allowed=()=>J.map(j=>j.id), stock=id=>6-S.players.reduce((n,p)=>n+p.jokers.filter(j=>j===id).length,0);
@@ -101,7 +101,7 @@ function sceneKey(){return S?[S.round,S.index,S.phase,S.responder,S.qid].join("|
 function showBoard(){if(!S||pending())return;boardOnly=true;syncTurnWindow()}
 function showTurn(){boardOnly=false;syncTurnWindow()}
 function syncTurnWindow(){const d=$("turnDialog"),slot=$("setupSlot"),stage=$("boardSection"),resume=$("resumeTurn");if(!d||!slot)return;document.body.classList.toggle("in-game",!!S);$("play").hidden=!!S;stage.hidden=!S;if(!S){if(d.open)d.close();if(host.parentNode!==slot)slot.append(host);return}if(host.parentNode!==d)d.append(host);const status=$("stageStatus");if(status)status.textContent=S.phase==="order"?"Preparando partida":S.phase==="win"?"¡Llegaron al Cielo!":S.phase==="exhausted"?"Partida terminada":"Ronda "+S.round+" · "+(active()?.name||"");if(resume){resume.hidden=!boardOnly;resume.textContent=S.phase==="answer"?"Volver a la pregunta":S.phase==="result"?"Volver al resultado":"Volver al turno";resume.onclick=showTurn}d.oncancel=e=>{e.preventDefault();if(!pending())showBoard()};if(boardOnly&&!pending()){if(d.open)d.close()}else if(!d.open)d.showModal()}
-function render(){const key=sceneKey(),sceneChanged=key!==lastScene,rollKey=rollVisualKey(S),rollChanged=rollKey!==lastRollKey;if(sceneChanged){lastScene=key;boardOnly=false}lastRollKey=rollKey;if(pending())boardOnly=false;const d=$("turnDialog"),slot=$("setupSlot");if(d&&slot){const dest=S?d:slot;if(host.parentNode!==dest)dest.append(host)}renderContent();if(S){const toolbar=add(host,"div",undefined,"turn-tools");const b=btn(toolbar,"Ver tablero",showBoard,false,!!pending());b.classList.add("view-board");if(S.phase==="answer"&&!(mp.roomCode&&mp.mode==="async"))add(toolbar,"span","El reloj sigue corriendo.","help");if(mp.roomCode){const exit=add(toolbar,"button","Salir de la sala");exit.type="button";exit.onclick=leaveOnlineSession;}host.prepend(toolbar)}syncTurnWindow();renderPending();if(S&&sceneChanged){animateVisual(host,[{opacity:.45,transform:"translateY(8px)"},{opacity:1,transform:"translateY(0)"}],{duration:200,easing:"ease-out"});if(d?.open)d.scrollTop=0}if(S&&rollChanged&&S.rolls?.length){const rolled=host.querySelectorAll?.(".die.rolled");const last=rolled?.[rolled.length-1];animateVisual(last,[{transform:"rotate(-13deg) scale(.83)"},{transform:"rotate(8deg) scale(1.08)"},{transform:"rotate(0) scale(1)"}],{duration:360,easing:"ease-out"})}}
+function render(){const key=sceneKey(),sceneChanged=key!==lastScene,rollKey=rollVisualKey(S),rollChanged=rollKey!==lastRollKey;if(sceneChanged){lastScene=key;boardOnly=false}lastRollKey=rollKey;if(pending())boardOnly=false;const d=$("turnDialog"),slot=$("setupSlot");if(d&&slot){const dest=S?d:slot;if(host.parentNode!==dest)dest.append(host)}renderContent();if(S){const toolbar=add(host,"div",undefined,"turn-tools");const b=btn(toolbar,"Ver tablero",showBoard,false,!!pending());b.classList.add("view-board");if(S.phase==="answer"&&!(mp.roomCode&&mp.mode==="async"))add(toolbar,"span","El reloj sigue corriendo.","help");if(mp.roomCode){const status=add(toolbar,"span",mp.statusText||"Partida online","online-turn-status");status.id="onlineTurnStatus";status.setAttribute("role","status");status.setAttribute("aria-live","polite");if(mp.syncError){const retry=add(toolbar,"button","Reintentar sincronización");retry.type="button";retry.onclick=retryOnlineSave;}if(mp.conflict){const backup=add(toolbar,"button","Descargar cambio");backup.type="button";backup.onclick=downloadOnlineConflict;}const exit=add(toolbar,"button","Salir de la sala");exit.type="button";exit.onclick=leaveOnlineSession;}host.prepend(toolbar)}syncTurnWindow();renderPending();if(S&&sceneChanged){animateVisual(host,[{opacity:.45,transform:"translateY(8px)"},{opacity:1,transform:"translateY(0)"}],{duration:200,easing:"ease-out"});if(d?.open)d.scrollTop=0}if(S&&rollChanged&&S.rolls?.length){const rolled=host.querySelectorAll?.(".die.rolled");const last=rolled?.[rolled.length-1];animateVisual(last,[{transform:"rotate(-13deg) scale(.83)"},{transform:"rotate(8deg) scale(1.08)"},{transform:"rotate(0) scale(1)"}],{duration:360,easing:"ease-out"})}}
 function remainingSeconds(){if(!S)return 0;return Math.max(0,Math.ceil((S.deadline===null?(pending()?.left??0):S.deadline-Date.now())/1000))}
 function paintClock(){const left=remainingSeconds();const clock=$("clock"),fill=$("clockFill");if(clock){clock.textContent=left+" s";clock.classList.toggle("urgent",left<=10)}if(fill){fill.style.width=Math.min(100,100*left/(60*(1+(S.extraMinutes||0))))+"%";fill.classList.toggle("urgent",left<=10)}const resume=$("resumeTurn");if(resume&&boardOnly&&S.phase==="answer")resume.textContent="Volver a la pregunta · "+left+" s"}
 function renderClock(parent){const wrap=add(parent,"div",undefined,"clock-wrap");add(wrap,"span","Tiempo restante","turn-kicker");add(wrap,"strong","","timer").id="clock";const track=add(wrap,"div",undefined,"clock-track");add(track,"div",undefined,"clock-fill").id="clockFill";paintClock()}
@@ -155,12 +155,21 @@ function createGameState(entries,palette){
 }
 
 function setOnlineStatus(message){
+ mp.statusText=message||"";
  const status=$("onlineStatus");
- if(status)status.textContent=message||"";
+ if(status)status.textContent=mp.statusText;
+ const turnStatus=$("onlineTurnStatus");
+ if(turnStatus)turnStatus.textContent=mp.statusText;
+ const retry=$("onlineRetry");
+ if(retry)retry.hidden=!mp.syncError;
 }
 function leaveOnlineSession(){
  const code=mp.roomCode;
  if(!code)return;
+ if(mp.saving){setOnlineStatus("Hay una escritura en curso. Esperá la confirmación antes de salir.");return;}
+ let unsynced=mp.pendingSerialized;
+ if(!unsynced){try{const saved=JSON.parse(localStorage.getItem(PENDING_KEY));if(saved?.code===code)unsynced=saved.game;}catch{}}
+ if(unsynced)storeOnlineConflict(unsynced);
  try{
   localStorage.removeItem(ROOM_KEY);localStorage.removeItem(ONLINE_KEY);localStorage.removeItem(PENDING_KEY);
  }catch{}
@@ -168,7 +177,7 @@ function leaveOnlineSession(){
  mp.roomCode=null;mp.uid=null;mp.hostUid=null;mp.phase=null;mp.revision=0;mp.players=[];
  mp.lastCloudGame=null;mp.pendingSerialized=null;mp.syncError=false;mp.queuedRoom=null;mp.saving=false;mp.busy=false;
  S=null;
- setOnlineStatus("Saliste de la partida. La sala permanece guardada en la nube; código: "+code+".");
+ setOnlineStatus(unsynced?"Saliste de la partida. Un cambio pendiente quedó guardado para descargar. Código: "+code+".":"Saliste de la partida. La sala permanece guardada en la nube; código: "+code+".");
  render();
 }
 function saveRoomReference(){
@@ -179,6 +188,7 @@ function clearRoomReference(){
 }
 function storeOnlineConflict(serialized){
  try{localStorage.setItem(CONFLICT_KEY,JSON.stringify({code:mp.roomCode,at:new Date().toISOString(),game:serialized}));}catch{}
+ mp.conflict=true;
  const button=$("onlineConflictDownload");if(button)button.hidden=false;
 }
 function downloadOnlineConflict(){
@@ -385,7 +395,7 @@ function wireMultiplayerUI(){
  $("onlineRetry")?.addEventListener("click",retryOnlineSave);
  $("onlineConflictDownload")?.addEventListener("click",downloadOnlineConflict);
  const savedConflict=localStorage.getItem(CONFLICT_KEY);
- if(savedConflict&&$("onlineConflictDownload"))$("onlineConflictDownload").hidden=false;
+ if(savedConflict){mp.conflict=true;if($("onlineConflictDownload"))$("onlineConflictDownload").hidden=false;}
  const inviteCode=new URLSearchParams(location.search).get("sala");
  if(inviteCode&&$("onlineCode")){$("onlineCode").value=inviteCode.toUpperCase();dialog.showModal();}
  window.addEventListener("online",()=>{if(mp.syncError)retryOnlineSave();else restoreOnlineRoom();});
