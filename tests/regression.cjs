@@ -97,10 +97,12 @@ try{Math.random=()=>0;const a=engine.initialJokers();Math.random=()=>0.999999;co
 const commandments=[["246","Amarás a Dios sobre todas las cosas"],["214","No tomarás el nombre de Dios en vano"],["225","Santificarás las fiestas"],["241","Honrarás a tu padre y a tu madre"],["236","No matarás"],["126","No cometerás actos impuros"],["124","No robarás"],["151","No darás falso testimonio ni mentirás"],["136","No consentirás pensamientos ni deseos impuros"],["152","No codiciarás los bienes ajenos"]];for(const [id,expected] of commandments){const q=Q.find(q=>q.id===id);assert.equal(q.options[q.correct],expected);assert.ok(q.options.every(s=>commandments.some(([,f])=>s===f)));assert.ok(q.text.startsWith('Según la fórmula catequética católica'));assert.ok(q.reference.includes('Compendio del CIC'))}
 console.log('Reparto aleatorio equitativo y diez mandamientos según el Compendio: pruebas satisfactorias.');
 
-// La modalidad asincrónica mantiene abierta la respuesta y adapta los comodines de tiempo.
-s=ready();engine.setOnlineMode("async");engine.startAnswer();assert.equal(s.deadline,null);
+// Async: the response turn has a clock; Pasa-respuesta transfers the remaining time.
+s=ready();engine.setOnlineMode("async");engine.startAnswer();assert.ok(s.deadline>Date.now()&&s.deadline<=Date.now()+60000);
 assert.ok(engine.canUseJoker(s.players[0],"descarta-dos"));
-assert.equal(engine.canUseJoker(s.players[0],"tiempo-extra"),false);
-assert.ok(engine.jokerAction("pasa-respuesta"));assert.ok(engine.resolvePending(1));
-assert.equal(s.deadline,null);
-console.log("Reloj asincrónico y comodines compatibles: pruebas satisfactorias.");
+assert.ok(engine.canUseJoker(s.players[0],"tiempo-extra"));
+s.deadline=Date.now()+40000;
+assert.ok(engine.jokerAction("pasa-respuesta"));assert.equal(s.deadline,null);
+assert.ok(engine.resolvePending(1));assert.ok(s.deadline>Date.now());
+assert.ok(s.deadline<=Date.now()+40000&&s.deadline>Date.now()+39000);
+console.log("Async answer timer and remaining-time transfer: tests passed.");
