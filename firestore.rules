@@ -20,8 +20,8 @@ service cloud.firestore {
         ]);
     }
 
-    function samePlayers(oldPlayers, newPlayers) {
-      return newPlayers.size() == oldPlayers.size()
+    function sameExistingPlayers(oldPlayers, newPlayers) {
+      return newPlayers.size() == oldPlayers.size() + 1
         && newPlayers[0] == oldPlayers[0]
         && (oldPlayers.size() < 2 || newPlayers[1] == oldPlayers[1])
         && (oldPlayers.size() < 3 || newPlayers[2] == oldPlayers[2])
@@ -68,7 +68,7 @@ service cloud.firestore {
         && next.memberUids.hasAll(old.memberUids)
         && next.memberUids[position] == request.auth.uid
         && next.players.size() == position + 1
-        && samePlayers(old.players, next.players)
+        && sameExistingPlayers(old.players, next.players)
         && next.players[position].uid == request.auth.uid
         && next.players[position].name is string
         && next.players[position].name.size() >= 1
