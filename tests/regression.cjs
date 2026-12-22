@@ -1,5 +1,12 @@
 const assert=require("node:assert/strict");const fs=require("node:fs");const path=require("node:path");const root=path.resolve(__dirname,"..");const read=p=>fs.readFileSync(path.join(root,p),"utf8");const Q=JSON.parse(read("data/questions.json")),cards=JSON.parse(read("data/cards.json"));
 assert.equal(Q.length,258);assert.equal(new Set(Q.map(q=>q.id)).size,258);assert.ok(Q.every(q=>q.options.length===4&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<4&&q.explanation&&q.reference));
+// Convención editorial de reverencia: referente divino, no sustituciones indiscriminadas.
+const explicacion=id=>Q.find(q=>q.id===id).explanation;
+assert.ok(explicacion("224").includes("Uno reconoce su culpa y recibe la promesa de estar con Él en el paraíso."));
+assert.ok(explicacion("323").includes("escuchar Su palabra, y los discípulos creen en Él."));
+assert.ok(explicacion("366").includes("persigue a Sus discípulos. Su conversión lo transforma"));
+assert.ok(explicacion("662").includes("en su propio sepulcro nuevo. La sepultura manifiesta la realidad de Su muerte."));
+assert.ok(explicacion("541").includes("la comunidad ora por él"));
 const stored=new Map();const storage={getItem:k=>stored.get(k)??null,setItem:(k,v)=>stored.set(k,v),removeItem:k=>stored.delete(k)};
 const engine=new Function("document","localStorage","prompt","confirm","questions","cards",read("game.js").split("(async()=>{try{const [q,c]")[0]+ "Q=questions;C=cards.providencia;J=cards.comodines;return {set:s=>S=s,setOnlineMode:mode=>{mp.roomCode=mode?'test':null;mp.mode=mode||'realtime'},initialJokers,initialProvidenceDeck,createGameState,shuffle,begin,startAnswer,jokerAction,canUseJoker,answer,resolvePending,pending,draw,discern,next,reviewRows,unusedAnnex,movementMessages,playerColorIndex,playerColor,normalizeColors,chooseColor,swapColors,initialDirections,startInDirection,roll,loadPlayers,rememberPlayers,persist,resolveCard,stock,selectJoker};")({getElementById:()=>({})},storage,()=>"1",()=>true,Q,cards);
 function ready(){engine.setOnlineMode(null);let s={players:[0,1].map(id=>({id,name:"P"+id,pos:1,jokers:["descarta-dos","descarta-dos","pasa-pregunta","pasa-respuesta","tiempo-extra","tiempo-extra","martirio"],held:[],skip:0,extra:0})),order:[0,1],index:0,round:1,winners:[],used:[],deck:cards.providencia.map(x=>x.id),asombroReactivated:true,log:[],seconds:60};engine.set(s);engine.begin();s.qid="111";engine.startAnswer();return s}

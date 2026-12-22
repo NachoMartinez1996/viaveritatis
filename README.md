@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.11.15 para 2 a 6 jugadores, local y online.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.11.16 para 2 a 6 jugadores, local y online.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -59,3 +59,5 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.11.15 para 2 a 6 jugadores
 - v0.11.14: Asombro por el Creador queda temporalmente fuera del juego (15 tarjetas activas); se conserva su ilustración y definición para una futura revisión. También se excluye de los mazos de partidas guardadas al robar.
 
 - v0.11.15: Asombro por el Creador vuelve al mazo con su texto e ilustración actualizados: permite avanzar una casilla al inicio del próximo turno jugable, antes de tirar los dados. Si se obtiene durante un Pasa-respuesta, se reserva hasta el próximo turno propio; los turnos extra cuentan, los perdidos por Arrepentimiento no. Si el avance alcanza una casilla de Providencia, se roba normalmente; si llega al Cielo, termina el turno sin pregunta.
+
+- v0.11.16: Revisamos las 258 explicaciones de Para saber más y unificamos las mayúsculas de reverencia en los pronombres y posesivos referidos a Dios, Jesucristo y el Espíritu Santo, respetando las citas y las referencias a otras personas.
