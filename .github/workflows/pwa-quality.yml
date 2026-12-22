@@ -22,3 +22,5 @@ jobs:
           node tests/regression.cjs
           node tests/booklet.cjs
           node tests/multiplayer.cjs
+          node tests/cloud.cjs
+

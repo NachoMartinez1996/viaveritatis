@@ -25,3 +25,12 @@
 - [ ] Confirmar CI de la última revisión y verificación en navegador; no declarar probado por el mero control estático.
 - Límite conocido: el cliente arbitra las reglas de juego. Las reglas de Firestore aíslan salas y participantes, pero esta etapa no es antitrampas ni implementa un árbitro de servidor.
 - Implementación en rama `feature/multijugador-tiempo-real-asincronico`, PR #1 en borrador. No se modificó `main` ni la configuración de Firebase.
+
+
+## 0.11.13 — Cuenta y Generosidad Compartida
+- [x] Panel de acceso Google, recuperación sin ventanas, datos por UID, modo invitado conservado.
+- [x] Copia personal Firestore con comparación de versiones y selección explícita ante conflictos; estado local, confirmación remota y reintento.
+- [x] Generosidad: salto de selección de destinatario único, conservando límites de comodines.
+- [ ] Publicar reglas actualizadas en Firebase y verificar proveedor Google/dominio autorizado; probar login y dos dispositivos reales, cierre/reapertura, cambio de cuenta, offline y conflictos. No probado en Firebase real.
+- Asombro conserva la regla existente: cancela turnos extra del destinatario, no pierde el próximo turno.
+- Pruebas ejecutadas: regresión Node (21 tipos de tarjetas y nuevos casos), cuadernillo, multijugador y reconciliación de nube; control estático PWA aprobado. Prueba de navegador local intentada: Chromium no dispone del ejecutable real; no se certifica navegador ni Firebase.

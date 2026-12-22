@@ -1,6 +1,6 @@
 # Via Veritatis
 
-Juego catequético de Ignacio Ariel Martínez. Beta 0.11.11 para 2 a 6 jugadores locales.
+Juego catequético de Ignacio Ariel Martínez. Beta 0.11.13 para 2 a 6 jugadores, local y online.
 
 - 258 preguntas importadas del Word (216 dados + 42 anexo); respuesta correcta obtenida del subrayado. Todas las preguntas son de opción múltiple; acierto ordinario = un casillero. Las opciones se barajan una sola vez por pregunta y el orden se conserva al recargar o usar un comodín. Correcciones editoriales: 646, 112, A28, 352 y 512. Se añade el campo opcional explanation y reference para ampliaciones catequísticas tras resolver la pregunta (258/258 notas con referencias, primera revisión editorial; no todas las citas fueron cotejadas externamente).
 - Tres dados concatenados, sin avance por tirada; orden por menor dado, sentido a elección, empate con nueva tirada; victoria compartida al final de la ronda.
@@ -52,3 +52,6 @@ Juego catequético de Ignacio Ariel Martínez. Beta 0.11.11 para 2 a 6 jugadores
 - v0.11.8: actualiza el aviso de novedades para reflejar las revisiones catequísticas 0.11.5–0.11.7. Sin cambios en el banco ni el motor.
 
 - v0.11.11: reparto inicial de comodines barajado por participante, siempre uno de cada tipo; preguntas y Providencia ya se reiniciaban y barajaban según las reglas vigentes. Se unifican las diez preguntas del Decálogo con la fórmula catequética del Compendio del CIC. No cambia ninguna clave, cantidad, regla de recompensa ni partida guardada.
+
+
+- v0.11.13: Acceso a cuenta Google desde el menú, perfiles separados y respaldo de partida local, cuadernillo, jugadores y tema; Generosidad Compartida omite la elección cuando hay un único destinatario posible. Las reglas de Firebase deben publicarse antes de probar la nube.

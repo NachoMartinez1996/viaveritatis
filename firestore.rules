@@ -114,6 +114,18 @@ service cloud.firestore {
         && validTimestampAndRevision();
     }
 
+    // Copia personal privada: una cuenta solo puede leer y escribir su documento.
+    match /vvProfiles/{userId} {
+      allow get: if signedIn() && request.auth.uid == userId;
+      allow list, delete: if false;
+      allow create, update: if signedIn() && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['payload', 'updatedAt'])
+        && request.resource.data.keys().hasAll(['payload', 'updatedAt'])
+        && request.resource.data.payload is string
+        && request.resource.data.payload.size() <= 850000
+        && request.resource.data.updatedAt == request.time;
+    }
+
     match /vvRooms/{roomId} {
       allow get: if signedIn()
         && (resource == null
@@ -148,3 +160,4 @@ service cloud.firestore {
     }
   }
 }
+

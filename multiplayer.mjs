@@ -83,7 +83,7 @@ export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
     }
     await boot;
 
-    if (interactive && !persistenceConfigured) {
+    if (!persistenceConfigured) {
       try {
         await f.setPersistence(auth, f.browserLocalPersistence);
       } catch {
@@ -99,6 +99,7 @@ export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
     }
 
     await auth.authStateReady();
+    if (!interactive) await f.getRedirectResult(auth);
     if (!auth.currentUser && interactive) {
       const redirectResult = await f.getRedirectResult(auth);
       if (!redirectResult?.user && !auth.currentUser) {
@@ -112,7 +113,7 @@ export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
             "auth/cancelled-popup-request",
             "auth/operation-not-supported-in-this-environment"
           ]);
-          if (!fallbackCodes.has(error?.code) || !f.browserSupportsRedirects?.()) throw error;
+          if (!fallbackCodes.has(error?.code) || !f.browserSupportsRedirects?.() || error?.code === "auth/popup-closed-by-user" || error?.code === "auth/cancelled-popup-request") throw error;
           report("Abriendo Google para autenticar la partida…");
           await f.signInWithRedirect(auth, provider);
           return null;
@@ -306,10 +307,40 @@ export function createClient({ onRoom = () => {}, onStatus = () => {} } = {}) {
     });
   }
 
+
+  async function account(interactive=false) {
+    const id=await connect(interactive);
+    return id ? {uid:id, name:auth.currentUser.displayName||auth.currentUser.email||"Google", persistenceLimited} : null;
+  }
+  async function logout() {
+    await connect(false);
+    stopWatching();
+    await f.signOut(auth);
+    uid=null;
+  }
+  // Transaction reads the server; the caller decides using the exact previous payload.
+  async function syncProfile(expectedUid, decide) {
+    const id=await connect(false);
+    if(!id || id!==expectedUid) throw Error("La cuenta activa no corresponde a este perfil.");
+    const ref=f.doc(db,"vvProfiles",id);
+    return f.runTransaction(db,async tx=>{
+      const snapshot=await tx.get(ref);
+      if(auth.currentUser?.uid!==expectedUid) throw Error("La cuenta cambió.");
+      const remote=snapshot.exists()?snapshot.data().payload:null;
+      const result=decide(remote);
+      if(result.action==="upload"){
+        if(new TextEncoder().encode(result.payload).length>MAX_GAME_BYTES)throw Error("La copia supera el tamaño permitido.");
+        tx.set(ref,{payload:result.payload,updatedAt:f.serverTimestamp()});
+      }
+      return {...result,remote};
+    });
+  }
+
   return {
-    createRoom, joinRoom, resumeRoom, startGame, saveGame, cancelWaitingRoom,
+    account, logout, syncProfile, createRoom, joinRoom, resumeRoom, startGame, saveGame, cancelWaitingRoom,
     stopWatching, get uid() { return uid; },
     get currentCode() { return currentCode; },
     get persistenceLimited() { return persistenceLimited; }
   };
 }
+

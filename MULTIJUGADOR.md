@@ -41,3 +41,7 @@ Las reglas protegen las salas y sus integrantes, pero el motor sigue ejecutándo
 ## Compatibilidad y pruebas
 
 Los modos sin conexión no dependen de Firebase. Una partida en línea conserva una copia local; para enviar o recibir cambios necesita conexión. No se informa sincronización hasta que Firestore confirma la escritura. Las pruebas de código no sustituyen la prueba de reglas en Firebase Emulator/Rules Playground ni una prueba real con dos dispositivos.
+
+
+## Perfil personal (0.11.13)
+El panel **Cuenta y nube** permite ingresar sin crear sala. La copia privada `vvProfiles/{uid}` contiene la partida digital local, últimos jugadores/colores, progreso del cuadernillo y tema; las salas online ya están en `vvRooms` y se recuperan por código. La cuenta local separa sus claves de invitado y otras cuentas. La casilla de migración copia los datos de invitado solo si el espacio de cuenta en el dispositivo está vacío; si también existe una copia remota distinta, exige elegir. La copia de invitado original no se borra. Los cambios simultáneos requieren elegir la copia activa y conservan la otra para descargar. Se sincroniza al abrir, reconectar, volver al foco y periódicamente. No confundir copia personal con sala online. Publicar las reglas de este repositorio en el proyecto Firebase indicado antes de probar el servicio. El modo offline usa la copia local del perfil seleccionado, sin confirmar sincronización.

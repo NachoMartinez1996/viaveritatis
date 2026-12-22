@@ -1,5 +1,6 @@
 // Cuadernillo físico: estado propio, sin intervenir en la partida digital.
-const BOOKLET_KEY="vv-booklet-v1";
+const bookletKey=key=>typeof vvKey==="function"?vvKey(key):key;
+const BOOKLET_KEY=bookletKey("vv-booklet-v1");
 function bookletShuffle(array){const a=[...array];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function blankBooklet(){return {used:[],current:null}}
 function pickBookletQuestion(bank,used,raw){const code=String(raw).trim();if(!/^[1-6]{3}$/.test(code))return {error:"Ingresá tres cifras del 1 al 6, en el orden de las tiradas (por ejemplo, 235)."};const q=bank.find(x=>x.id===code);if(!q)return {error:"No existe esa pregunta."};if(!used.includes(code))return {question:q,repeated:false};const annex=bank.filter(x=>/^A\d+$/.test(x.id)&&!used.includes(x.id));if(annex.length)return {question:annex[Math.floor(Math.random()*annex.length)],repeated:true};return {error:bank.every(x=>used.includes(x.id))?"Ya se utilizaron las 258 preguntas. Podés iniciar un nuevo registro.":"El anexo se agotó. Volvé a tirar el dado hasta obtener una pregunta nueva."}}
@@ -39,6 +40,7 @@ add(host,"p",x.selected===q.correct?"Acierto: aplicá el avance correspondiente 
 async function open(){resetting=false;if(!dlg.open)dlg.showModal();if(bank){render();return}if(loading)return;loading=true;render();try{const r=await fetch("data/questions.json");if(!r.ok)throw Error();bank=await r.json();let raw=null;try{raw=localStorage.getItem(BOOKLET_KEY)}catch{}state=restoreBooklet(raw,bank)}catch{bank=null}finally{loading=false;render()}}
 $("bookletOpen").onclick=open;$("bookletClose").onclick=()=>{resetting=false;dlg.close()};
 // El acceso directo del QR puede usarse cuando no hay una partida digital activa.
-if(location.hash==="#cuadernillo"){let active=false;try{active=!!JSON.parse(localStorage.getItem("vv-game-v2"))}catch{}if(!active)open()}
+if(location.hash==="#cuadernillo"){let active=false;try{active=!!JSON.parse(localStorage.getItem(bookletKey("vv-game-v2")))}catch{}if(!active)open()}
 }
 if(typeof document!=="undefined")initBooklet();
+
