@@ -39,3 +39,9 @@
 - [x] Desactivar temporalmente sin borrar ilustración, texto ni efecto histórico; mazo nuevo de 15 cartas.
 - [x] Filtrar cartas deshabilitadas al robar en partidas guardadas y online; si se había recibido antes de actualizar y quedaba pendiente, no aplica penalización ni vuelve al mazo.
 - [ ] Rediseñar la tarjeta visual y su efecto antes de reactivarla.
+
+## 0.11.15 — Asombro, contemplación que hace avanzar
+- [x] Texto visual y datos coincidentes; se preservó paisaje y borde original, reemplazando la zona de descripción.
+- [x] Mazo de 16 tarjetas; efecto reservado y avance obligatorio antes de la pregunta. Migración de mazos antiguos sin duplicación.
+- [x] Regresión automatizada de mazo, Pasa-respuesta, turno extra, turno perdido, casilla especial, recuperación pendiente y Cielo.
+- [ ] Verificación visual/funcional del flujo en navegador real y multijugador Firebase.

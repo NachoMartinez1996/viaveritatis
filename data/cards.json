@@ -26,10 +26,10 @@
     },
     {
       "id": "asombro",
-      "enabled": false,
       "title": "Asombro por el Creador",
-      "text": "Te quedaste tanto admirando la belleza de la creación, que te olvidaste de contestar la pregunta. (El turno pasa directamente al siguiente jugador).",
-      "effect": "endTurn",
+      "text": "Te quedaste admirando la belleza de la creación, y te sirvió para apreciarla más (en el próximo turno, antes de contestar la pregunta, avanzarás una casilla).",
+      "effect": "nextTurnMove",
+      "value": 1,
       "image": "assets/providencia/asombro.webp"
     },
     {
