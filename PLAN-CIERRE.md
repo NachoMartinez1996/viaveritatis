@@ -13,13 +13,13 @@
 
 
 ## Multijugador online — 0.11.12 (22/12/2026)
-- [x] Cliente modular Firestore y autenticación anónima, separado del motor local.
+- [x] Cliente modular Firestore y autenticación con Google, separado del motor local.
 - [x] Salas de 2 a 6 participantes con código y enlace de invitación.
-- [x] Modalidad en tiempo real y modalidad asincrónica sin vencimiento de preguntas.
+- [x] Modalidad en tiempo real y asincrónica con reloj por turno de respuesta y tiempo remanente transferible.
 - [x] Estado local independiente, recuperación de sesión autenticada y transacciones con revisión para conflictos.
 - [x] Reglas Firestore de mínimo privilegio en `firestore.rules`; la publicación en Firebase queda pendiente.
 - [x] Recursos nuevos, versión, caché offline, historial de novedades y tests incorporados.
-- [ ] Activar proveedor Anónimo y autorizar `nachomartinez1996.github.io` en Firebase Authentication.
+- [ ] Activar proveedor Google y autorizar `nachomartinez1996.github.io` en Firebase Authentication.
 - [ ] Crear Cloud Firestore en `southamerica-east1`, probar y publicar las reglas.
 - [ ] Verificar con dos o más dispositivos: crear/unirse, inicio, turnos, reloj real, espera asincrónica, concurrencia, recarga y reconexión.
 - [ ] Confirmar CI de la última revisión y verificación en navegador; no declarar probado por el mero control estático.
