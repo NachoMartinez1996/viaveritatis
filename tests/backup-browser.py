@@ -15,6 +15,11 @@ try:
   page=ctx.new_page()
   url=f'http://127.0.0.1:{server.server_port}/'
   page.goto(url)
+  assert page.locator('#pwa-dock').evaluate("e=>getComputedStyle(e).position==='fixed' && Math.abs(e.getBoundingClientRect().bottom-innerHeight)<1 && e.getBoundingClientRect().width<=innerWidth")
+  for selector in ('#shareOpen','#update','#pwa-settings-open'): expect(page.locator('#pwa-dock '+selector)).to_be_visible()
+  page.locator('#pwa-settings-open').click();expect(page.locator('#pwa-settings-menu #theme')).to_be_visible();expect(page.locator('#pwa-settings-menu #pwa-offline-readiness')).to_be_visible()
+  page.locator('#pwa-settings-close').click();expect(page.locator('#pwa-settings-open')).to_be_focused()
+  page.locator('#shareOpen').click();expect(page.locator('#shareDialog')).to_be_visible();page.locator('#shareClose').click()
   page.locator('.setup-names input').nth(0).fill('Jugador A')
   page.locator('.setup-names input').nth(1).fill('Jugador B')
   page.get_by_role('button',name='Comenzar partida').click()

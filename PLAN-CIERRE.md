@@ -45,3 +45,7 @@
 - [x] Mazo de 16 tarjetas; efecto reservado y avance obligatorio antes de la pregunta. Migración de mazos antiguos sin duplicación.
 - [x] Regresión automatizada de mazo, Pasa-respuesta, turno extra, turno perdido, casilla especial, recuperación pendiente y Cielo.
 - [ ] Verificación visual/funcional del flujo en navegador real y multijugador Firebase.
+
+## 24/12/2026 · 0.11.17
+- Migración al pie fijo de PWA-Standards 1.6: versión, compartir y búsqueda manual; preferencias, instalación, contacto y diagnóstico sin conexión en un diálogo independiente. Se reutilizan los controles anteriores y se reserva la altura real del pie.
+- Pruebas: revisión de estructura y versión; verificar CI y comprobación visual en navegador antes de certificar. No modificado el almacenamiento ni el motor.
